@@ -51,6 +51,11 @@ import com.apoorvdarshan.calorietracker.models.MealShareLinkStyle
 import com.apoorvdarshan.calorietracker.models.SpeechProvider
 import com.apoorvdarshan.calorietracker.models.UpdateAsk
 import com.apoorvdarshan.calorietracker.models.UserProfile
+import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
+import com.apoorvdarshan.calorietracker.models.DailyBiometrics
+import com.apoorvdarshan.calorietracker.models.PromisEntry
+import com.apoorvdarshan.calorietracker.models.Rapid3Entry
+import com.apoorvdarshan.calorietracker.models.SymptomCheckIn
 import com.apoorvdarshan.calorietracker.models.WeightEntry
 import com.apoorvdarshan.calorietracker.models.WidgetSnapshot
 import com.apoorvdarshan.calorietracker.models.WaterEntry
@@ -1893,6 +1898,35 @@ class PreferencesStore(
         }
     }
 
+    // -- Autoimmune symptom tracking --------------------------------------
+    val symptomCheckIns: Flow<List<SymptomCheckIn>> = jsonListFlow(Keys.SYMPTOM_CHECK_INS, SymptomCheckIn.serializer())
+    suspend fun updateSymptomCheckIns(transform: (List<SymptomCheckIn>) -> List<SymptomCheckIn>): List<SymptomCheckIn> =
+        updateJsonList(Keys.SYMPTOM_CHECK_INS, SymptomCheckIn.serializer(), transform)
+    val rapid3Entries: Flow<List<Rapid3Entry>> = jsonListFlow(Keys.RAPID3_ENTRIES, Rapid3Entry.serializer())
+    suspend fun updateRapid3Entries(transform: (List<Rapid3Entry>) -> List<Rapid3Entry>): List<Rapid3Entry> =
+        updateJsonList(Keys.RAPID3_ENTRIES, Rapid3Entry.serializer(), transform)
+    val promisEntries: Flow<List<PromisEntry>> = jsonListFlow(Keys.PROMIS_ENTRIES, PromisEntry.serializer())
+    suspend fun updatePromisEntries(transform: (List<PromisEntry>) -> List<PromisEntry>): List<PromisEntry> =
+        updateJsonList(Keys.PROMIS_ENTRIES, PromisEntry.serializer(), transform)
+    val biometricDays: Flow<List<DailyBiometrics>> = jsonListFlow(Keys.BIOMETRIC_DAYS, DailyBiometrics.serializer())
+    suspend fun updateBiometricDays(transform: (List<DailyBiometrics>) -> List<DailyBiometrics>): List<DailyBiometrics> =
+        updateJsonList(Keys.BIOMETRIC_DAYS, DailyBiometrics.serializer(), transform)
+
+    /** The running elimination test as JSON, or null. Decoded by [SymptomRepository]. */
+    val eliminationTestRaw: Flow<String?> = ds.data.map { it[Keys.ELIMINATION_TEST] }
+    suspend fun setEliminationTestRaw(raw: String?) {
+        ds.edit { if (raw == null) it.remove(Keys.ELIMINATION_TEST) else it[Keys.ELIMINATION_TEST] = raw }
+    }
+
+    /** The user's primary condition, or null before they pick one. */
+    val autoimmuneCondition: Flow<AutoimmuneCondition?> =
+        ds.data.map { AutoimmuneCondition.fromKey(it[Keys.AUTOIMMUNE_CONDITION]) }
+    suspend fun setAutoimmuneCondition(condition: AutoimmuneCondition?) {
+        ds.edit { if (condition == null) it.remove(Keys.AUTOIMMUNE_CONDITION) else it[Keys.AUTOIMMUNE_CONDITION] = condition.storageKey }
+    }
+    /** Low-glare, high-contrast dark theme with large touch targets for flare days. */
+    val flareMode: Flow<Boolean> = ds.data.map { it[Keys.FLARE_MODE] ?: false }
+    suspend fun setFlareMode(enabled: Boolean) { ds.edit { it[Keys.FLARE_MODE] = enabled } }
     // -- Weight entries ---------------------------------------------------
     val weightEntries: Flow<List<WeightEntry>> = jsonListFlow(Keys.WEIGHT_ENTRIES, WeightEntry.serializer())
 
@@ -2305,6 +2339,13 @@ class PreferencesStore(
         val FAVORITE_ENTRIES = stringPreferencesKey("favoriteFoodEntries")
         val PENDING_FOOD_ANALYSIS_DRAFT = stringPreferencesKey("pendingFoodAnalysisDraft")
         val WEIGHT_ENTRIES = stringPreferencesKey("weightEntries")
+        val SYMPTOM_CHECK_INS = stringPreferencesKey("symptomCheckIns")
+        val RAPID3_ENTRIES = stringPreferencesKey("rapid3Entries")
+        val PROMIS_ENTRIES = stringPreferencesKey("promisEntries")
+        val BIOMETRIC_DAYS = stringPreferencesKey("biometricDays")
+        val ELIMINATION_TEST = stringPreferencesKey("eliminationTest")
+        val AUTOIMMUNE_CONDITION = stringPreferencesKey("autoimmuneCondition")
+        val FLARE_MODE = booleanPreferencesKey("flareMode")
         val BODY_FAT_ENTRIES = stringPreferencesKey("bodyFatEntries")
         val BODY_MEASUREMENTS = stringPreferencesKey("bodyMeasurements")
         val CHAT_HISTORY = stringPreferencesKey("coachChatHistory")

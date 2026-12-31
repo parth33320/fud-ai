@@ -200,6 +200,16 @@ class FoodRepository(
         return result
     }
 
+    /** Demo meals: stored on this phone only, never written to Health Connect. Same ids are replaced. */
+    suspend fun addLocalOnly(entries: List<FoodEntry>) {
+        val ids = entries.mapTo(mutableSetOf()) { it.id }
+        prefs.updateFoodEntries { current -> current.filterNot { it.id in ids } + entries }
+    }
+
+    suspend fun removeLocalOnly(ids: Set<UUID>) {
+        prefs.updateFoodEntries { current -> current.filterNot { it.id in ids } }
+    }
+
     suspend fun replaceAll(entries: List<FoodEntry>) {
         ensureFavoritesMigrated()
         prefs.setFoodEntries(entries)

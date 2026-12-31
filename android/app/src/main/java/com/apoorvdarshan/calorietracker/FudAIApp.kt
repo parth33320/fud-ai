@@ -20,6 +20,9 @@ import com.apoorvdarshan.calorietracker.data.KeyStore
 import com.apoorvdarshan.calorietracker.data.PreferencesStore
 import com.apoorvdarshan.calorietracker.data.ProfileRepository
 import com.apoorvdarshan.calorietracker.data.RepeatingFoodRepository
+import com.apoorvdarshan.calorietracker.data.BiometricRepository
+import com.apoorvdarshan.calorietracker.data.DemoDataManager
+import com.apoorvdarshan.calorietracker.data.SymptomRepository
 import com.apoorvdarshan.calorietracker.data.WeightRepository
 import com.apoorvdarshan.calorietracker.data.WaterRepository
 import com.apoorvdarshan.calorietracker.data.WorkoutHealthSync
@@ -460,6 +463,9 @@ class AppContainer(app: FudAIApp) {
     /** Foods that log themselves on a schedule (#805). */
     val repeatingFoods = RepeatingFoodRepository.create(app, prefs, foodRepository)
     val weightRepository = WeightRepository(prefs, profileRepository, health)
+    val symptomRepository = SymptomRepository(prefs)
+    val biometricRepository = BiometricRepository(prefs, health)
+    val demoData = DemoDataManager(app, foodRepository, biometricRepository, symptomRepository)
     val bodyFatRepository = BodyFatRepository(prefs, profileRepository, health)
 
     /** Bluetooth Low Energy for [bluetoothScale]. Left alone under instrumentation. */

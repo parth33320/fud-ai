@@ -32,6 +32,7 @@ import java.util.Locale
 import java.util.concurrent.TimeUnit
 import kotlin.math.roundToInt
 import com.apoorvdarshan.calorietracker.models.OpenRouterReasoningEffort
+import com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers
 import com.apoorvdarshan.calorietracker.models.CanonicalFoodAllergens
 
 internal fun multiPhotoAnalysisPrompt(
@@ -470,7 +471,7 @@ class FoodAnalysisService(
     ): ParsedFoodResponse {
         val referenceFoodRequest = ReferenceFoodRequest()
         return callAi(
-            withFoodRules(prompt, appLanguage()),
+            AiPrompts.joined(withFoodRules(prompt, appLanguage()), AutoimmuneTriggers.prompt),
             images,
             aminoAcidInstruction = AminoAcidEstimates.foodPromptInstruction,
             referenceFoodRequest = referenceFoodRequest,

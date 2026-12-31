@@ -35,7 +35,7 @@ class FudAIRoutesTest {
     fun hiddenTabsLeaveHomeAndSettingsInTheBar() {
         assertEquals(FudAIRoutes.bottomTabs, FudAIRoutes.visibleBottomTabs(emptySet()))
         assertEquals(
-            listOf(FudAIRoutes.HOME, FudAIRoutes.PROGRESS, FudAIRoutes.SETTINGS),
+            listOf(FudAIRoutes.HOME, FudAIRoutes.PROGRESS, FudAIRoutes.SETTINGS, FudAIRoutes.FLARE),
             FudAIRoutes.visibleBottomTabs(setOf(FudAIRoutes.COACH, FudAIRoutes.WORKOUTS))
         )
         val everything = FudAIRoutes.bottomTabs.toSet()
@@ -60,7 +60,7 @@ class FudAIRoutesTest {
     @Test
     fun hiddenTabStorageMatchesTheTabRoutes() {
         assertEquals(
-            listOf(FudAIRoutes.PROGRESS, FudAIRoutes.COACH, FudAIRoutes.WORKOUTS),
+            listOf(FudAIRoutes.PROGRESS, FudAIRoutes.COACH, FudAIRoutes.WORKOUTS, FudAIRoutes.FLARE),
             TabBarSettings.Hideable
         )
         assertEquals(emptySet<String>(), TabBarSettings.decode(null))

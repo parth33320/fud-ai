@@ -87,6 +87,7 @@ internal fun FoodAnalysis.toFoodEntry(
         progressiveMeal = analysis.progressiveMeal,
         ingredients = analysis.ingredients.map { it.scaled(scale) },
         productMetadata = analysis.productMetadata,
-        aiAllergens = analysis.aiAllergens
+        aiAllergens = analysis.aiAllergens,
+        triggerFlags = analysis.triggerFlags
     )
 }

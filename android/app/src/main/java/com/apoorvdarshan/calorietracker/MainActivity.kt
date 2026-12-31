@@ -380,7 +380,8 @@ open class MainActivity : AppCompatActivity() {
             val nutrientColors by container.prefs.nutrientColors.collectAsState(initial = startup.nutrientColors)
             val energyUnit by container.prefs.energyUnit.collectAsState(initial = startup.energyUnit)
             val systemDark = isSystemInDarkTheme()
-            val darkTheme = when (appearance) {
+            val flareMode by container.prefs.flareMode.collectAsState(initial = false)
+            val darkTheme = flareMode || when (appearance) {
                 "light" -> false
                 "dark", "darkGray" -> true
                 else -> systemDark
@@ -393,7 +394,7 @@ open class MainActivity : AppCompatActivity() {
                     isAppearanceLightNavigationBars = !darkTheme
                 }
             }
-            FudAITheme(darkTheme = darkTheme, themeColor = themeColor, grayDarkTheme = appearance == "darkGray") {
+            FudAITheme(darkTheme = darkTheme, themeColor = themeColor, grayDarkTheme = appearance == "darkGray", flareMode = flareMode) {
                 var seenIntro by remember { mutableStateOf(startSeenIntro) }
                 if (!seenIntro && intent.action == Intent.ACTION_MAIN && pendingVoiceLaunch == null &&
                     pendingQuickAction == null && pendingSharedMeals.isEmpty() && pendingSettingsPage == null

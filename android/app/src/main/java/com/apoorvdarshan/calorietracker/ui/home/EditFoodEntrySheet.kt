@@ -49,6 +49,9 @@ import androidx.compose.ui.unit.sp
 import com.apoorvdarshan.calorietracker.R
 import com.apoorvdarshan.calorietracker.models.AminoAcid
 import com.apoorvdarshan.calorietracker.models.FoodEmoji
+
+import com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers
+import com.apoorvdarshan.calorietracker.ui.components.TriggerFlagPills
 import com.apoorvdarshan.calorietracker.models.FoodEntry
 import com.apoorvdarshan.calorietracker.models.MealIngredient
 import com.apoorvdarshan.calorietracker.models.MealMicronutrientSnapshot
@@ -153,6 +156,8 @@ fun EditFoodEntrySheet(
     }
     var recipeServings by remember(currentBaseEntry) { mutableStateOf(keptRecipeSplit?.servings ?: 1) }
     var name by remember(currentBaseEntry) { mutableStateOf(currentBaseEntry.name) }
+    // Kept apart from the entry so a toggle does not reset the other edited fields.
+    var triggerFlags by remember(entry.id) { mutableStateOf(entry.triggerFlags) }
     // Kept beside the entry: an estimate must not reset the other fields the way a new entry does.
     var nutrients by remember(currentBaseEntry) { mutableStateOf(MealMicronutrientSnapshot.from(currentBaseEntry)) }
     var supplementsExpanded by remember(currentBaseEntry) { mutableStateOf(nutrients.hasSupplements) }
@@ -237,6 +242,7 @@ fun EditFoodEntrySheet(
         ) entry.timestamp else loggedDate.atTime(loggedTime).atZone(zone).toInstant(),
         emoji = emoji,
         mealType = mealType,
+        triggerFlags = triggerFlags,
         customNote = noteText.trim().takeIf { it.isNotEmpty() },
         servingSizeGrams = servingGrams.takeIf { servingSizeIsKnown },
         servingUnitOptions = if (servingSizeIsKnown) servingUnitOptions else emptyList(),
@@ -264,6 +270,7 @@ fun EditFoodEntrySheet(
             try {
                 val newAnalysis = onReprocess(buildUpdated(), noteText, addedPhoto)
                 keptRecipeSplit = null
+                triggerFlags = newAnalysis.triggerFlags
                 if (!didPickEmoji) emoji = newAnalysis.emoji
                 offersRecalculation = false
                 currentBaseEntry = currentBaseEntry.withMicros(MealMicronutrientSnapshot.from(newAnalysis)).copy(
@@ -295,7 +302,8 @@ fun EditFoodEntrySheet(
                     },
                     customNote = noteText.trim().takeIf { it.isNotEmpty() },
                     ingredients = newAnalysis.ingredients,
-                    aiAllergens = newAnalysis.aiAllergens
+                    aiAllergens = newAnalysis.aiAllergens,
+                    triggerFlags = newAnalysis.triggerFlags
                 )
             } catch (e: Exception) {
                 errorText = (e as? com.apoorvdarshan.calorietracker.services.ai.AiError)?.userMessage(context) ?: reprocessingFailed
@@ -433,6 +441,15 @@ fun EditFoodEntrySheet(
                         )
                     }
                 }
+            }
+
+            item { SheetSectionHeader("Autoimmune triggers") }
+            item {
+                TriggerFlagPills(
+                    flags = triggerFlags,
+                    showAll = true,
+                    onToggle = { triggerFlags = AutoimmuneTriggers.toggled(triggerFlags, it) }
+                )
             }
 
             item { SheetSectionHeader(stringResource(R.string.sheet_serving)) }

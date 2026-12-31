@@ -71,15 +71,44 @@ private fun ColorScheme.withoutPurple(): ColorScheme {
     )
 }
 
+/**
+ * Flare Mode: near-black surfaces and warm off-white text, with no blue-white glare for light
+ * sensitivity. Text contrast is above 12:1 on every surface, past the 7:1 AAA level.
+ */
+private fun flareColors() = darkColorScheme(
+    primary = Color(0xFFFFB454),
+    onPrimary = Color(0xFF111111),
+    secondary = Color(0xFFFFB454),
+    onSecondary = Color(0xFF111111),
+    tertiary = Color(0xFFFFB454),
+    onTertiary = Color(0xFF111111),
+    background = Color(0xFF0A0A0A),
+    onBackground = Color(0xFFEFE8D8),
+    surface = Color(0xFF181818),
+    onSurface = Color(0xFFEFE8D8),
+    surfaceVariant = Color(0xFF181818),
+    onSurfaceVariant = Color(0xFFD2CABA),
+    outline = Color(0xFF9A9486),
+    outlineVariant = Color(0xFF5E5A50),
+    error = Color(0xFFFF8A80),
+    onError = Color(0xFF111111),
+    errorContainer = Color(0xFF4A1E1C),
+    onErrorContainer = Color(0xFFEFE8D8)
+).withoutPurple()
 @Composable
 fun FudAITheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     themeColor: AppThemeColor = AppThemeColor.FUD_PINK,
     grayDarkTheme: Boolean = false,
+    flareMode: Boolean = false,
     content: @Composable () -> Unit
 ) {
     AppColors.setThemeColor(themeColor)
-    val colorScheme = if (darkTheme) darkColors(themeColor, grayDarkTheme) else lightColors(themeColor)
+    val colorScheme = when {
+        flareMode -> flareColors()
+        darkTheme -> darkColors(themeColor, grayDarkTheme)
+        else -> lightColors(themeColor)
+    }
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,

@@ -49,5 +49,6 @@ fun FoodEntry.toReviewAnalysis(): FoodAnalysis = FoodAnalysis(
     progressiveMeal = progressiveMeal,
     ingredients = ingredients,
     productMetadata = productMetadata,
-    aiAllergens = aiAllergens
+    aiAllergens = aiAllergens,
+    triggerFlags = triggerFlags
 )
