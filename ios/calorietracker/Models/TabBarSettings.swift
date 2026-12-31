@@ -5,6 +5,7 @@ enum HideableTab: String, CaseIterable, Identifiable {
     case progress
     case coach
     case workouts
+    case flare
 
     var id: String { rawValue }
 }
@@ -13,10 +14,17 @@ enum TabBarSettings {
     /// Comma-separated `HideableTab` values ("coach,workouts"), the same format Android stores.
     static let hiddenTabsKey = "hiddenTabs"
 
-    /// Unknown values (including Home and Settings) are ignored, so a missing key shows every tab.
+    /// Hidden until the user turns them on: the lean default bar is Home, Flare, Progress, Coach, Settings.
+    static let defaultHidden: Set<HideableTab> = [.workouts]
+    /// What @AppStorage starts with when the key was never written.
+    static let defaultRaw = "workouts"
+
+    /// Unknown values (including Home and Settings) are ignored. A missing key (never changed) gives
+    /// defaultHidden; an empty stored value means the user turned every tab on.
     static func decode(_ raw: String?) -> Set<HideableTab> {
-        Set(
-            (raw ?? "")
+        guard let raw else { return defaultHidden }
+        return Set(
+            raw
                 .split(separator: ",")
                 .compactMap { HideableTab(rawValue: $0.trimmingCharacters(in: .whitespaces)) }
         )

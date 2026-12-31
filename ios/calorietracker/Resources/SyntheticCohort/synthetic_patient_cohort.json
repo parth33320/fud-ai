@@ -1,0 +1,1400 @@
+{
+  "patient_profile": {
+    "cohort_id": "NIH-NOURISH-DEMO-001",
+    "primary_condition": "Rheumatoid Arthritis & Secondary Sjogren's",
+    "baseline_hrv_ms": 58,
+    "baseline_rhr_bpm": 61,
+    "planted_ground_truth": {
+      "true_trigger": "NIGHTSHADES",
+      "lag_window_hours": "24-72",
+      "confounder_days": [
+        9,
+        21
+      ],
+      "safe_tested_foods": [
+        "DAIRY",
+        "GLUTEN"
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "day": 1,
+      "date": "2026-12-01",
+      "biometrics": {
+        "hrv_rmssd_ms": 54,
+        "resting_hr_bpm": 64,
+        "sleep_hours": 7.8
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 1,
+        "gut_symptoms_0_10": 0,
+        "rapid3_0_30": 2.9,
+        "promis29_fatigue_t_score": 46.5,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.2,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-01T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-01T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-01T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 2,
+      "date": "2026-12-02",
+      "biometrics": {
+        "hrv_rmssd_ms": 63,
+        "resting_hr_bpm": 62,
+        "sleep_hours": 7.7
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 1,
+        "fatigue_0_10": 1,
+        "gut_symptoms_0_10": 0,
+        "rapid3_0_30": 3.2,
+        "promis29_fatigue_t_score": 48.5,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.2,
+        "esr_mm_hr": 6
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-02T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-02T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-02T19:00:00",
+          "name": "Turkey sandwich on sourdough with lettuce",
+          "calories": 540,
+          "protein_g": 32,
+          "trigger_flags": [
+            "GLUTEN"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 3,
+      "date": "2026-12-03",
+      "biometrics": {
+        "hrv_rmssd_ms": 64,
+        "resting_hr_bpm": 64,
+        "sleep_hours": 7.3
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 0,
+        "rapid3_0_30": 3.8,
+        "promis29_fatigue_t_score": 47.4,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.4,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-03T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-03T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-03T19:00:00",
+          "name": "Plain Greek yogurt bowl with sliced banana",
+          "calories": 290,
+          "protein_g": 22,
+          "trigger_flags": [
+            "DAIRY"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 4,
+      "date": "2026-12-04",
+      "biometrics": {
+        "hrv_rmssd_ms": 56,
+        "resting_hr_bpm": 64,
+        "sleep_hours": 7.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 3.0,
+        "promis29_fatigue_t_score": 50.8,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.7,
+        "esr_mm_hr": 8
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-04T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-04T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-04T19:00:00",
+          "name": "Roasted tomato and bell pepper gluten-free pasta with olive oil",
+          "calories": 610,
+          "protein_g": 18,
+          "trigger_flags": [
+            "NIGHTSHADES"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 5,
+      "date": "2026-12-05",
+      "biometrics": {
+        "hrv_rmssd_ms": 38,
+        "resting_hr_bpm": 70,
+        "sleep_hours": 6.6
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 4,
+        "fatigue_0_10": 5,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 9.3,
+        "promis29_fatigue_t_score": 57.1,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 6.2,
+        "esr_mm_hr": 18
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-05T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-05T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-05T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "24-hour autonomic prodrome (HRV dip + RHR rise)."
+    },
+    {
+      "day": 6,
+      "date": "2026-12-06",
+      "biometrics": {
+        "hrv_rmssd_ms": 35,
+        "resting_hr_bpm": 76,
+        "sleep_hours": 7.1
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 9,
+        "fatigue_0_10": 8,
+        "gut_symptoms_0_10": 7,
+        "rapid3_0_30": 17.0,
+        "promis29_fatigue_t_score": 66.4,
+        "is_flare_day": true
+      },
+      "biomarkers": {
+        "crp_mg_l": 11.1,
+        "esr_mm_hr": 30
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-06T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-06T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-06T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "48-hour post-nightshade inflammatory flare."
+    },
+    {
+      "day": 7,
+      "date": "2026-12-07",
+      "biometrics": {
+        "hrv_rmssd_ms": 55,
+        "resting_hr_bpm": 60,
+        "sleep_hours": 8.0
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 1,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 3.9,
+        "promis29_fatigue_t_score": 50.2,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.4,
+        "esr_mm_hr": 7
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-07T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-07T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-07T19:00:00",
+          "name": "Plain Greek yogurt bowl with sliced banana",
+          "calories": 290,
+          "protein_g": 22,
+          "trigger_flags": [
+            "DAIRY"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 8,
+      "date": "2026-12-08",
+      "biometrics": {
+        "hrv_rmssd_ms": 64,
+        "resting_hr_bpm": 61,
+        "sleep_hours": 7.5
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 3,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 2.7,
+        "promis29_fatigue_t_score": 49.2,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.9,
+        "esr_mm_hr": 8
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-08T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-08T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-08T19:00:00",
+          "name": "Turkey sandwich on sourdough with lettuce",
+          "calories": 540,
+          "protein_g": 32,
+          "trigger_flags": [
+            "GLUTEN"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 9,
+      "date": "2026-12-09",
+      "biometrics": {
+        "hrv_rmssd_ms": 32,
+        "resting_hr_bpm": 75,
+        "sleep_hours": 4.1
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 7,
+        "fatigue_0_10": 9,
+        "gut_symptoms_0_10": 4,
+        "rapid3_0_30": 16.4,
+        "promis29_fatigue_t_score": 67.4,
+        "is_flare_day": true
+      },
+      "biomarkers": {
+        "crp_mg_l": 4.5,
+        "esr_mm_hr": 14
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-09T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-09T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-09T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Severe sleep disruption (<4.5 hrs); confounder flare."
+    },
+    {
+      "day": 10,
+      "date": "2026-12-10",
+      "biometrics": {
+        "hrv_rmssd_ms": 57,
+        "resting_hr_bpm": 59,
+        "sleep_hours": 8.0
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 2.7,
+        "promis29_fatigue_t_score": 50.6,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.0,
+        "esr_mm_hr": 8
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-10T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-10T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-10T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 11,
+      "date": "2026-12-11",
+      "biometrics": {
+        "hrv_rmssd_ms": 57,
+        "resting_hr_bpm": 64,
+        "sleep_hours": 7.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 3.9,
+        "promis29_fatigue_t_score": 47.3,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.5,
+        "esr_mm_hr": 7
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-11T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-11T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-11T19:00:00",
+          "name": "Roasted tomato and bell pepper gluten-free pasta with olive oil",
+          "calories": 610,
+          "protein_g": 18,
+          "trigger_flags": [
+            "NIGHTSHADES"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 12,
+      "date": "2026-12-12",
+      "biometrics": {
+        "hrv_rmssd_ms": 40,
+        "resting_hr_bpm": 72,
+        "sleep_hours": 6.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 4,
+        "fatigue_0_10": 5,
+        "gut_symptoms_0_10": 3,
+        "rapid3_0_30": 8.0,
+        "promis29_fatigue_t_score": 59.0,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 5.4,
+        "esr_mm_hr": 16
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-12T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-12T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-12T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "24-hour autonomic prodrome (HRV dip + RHR rise)."
+    },
+    {
+      "day": 13,
+      "date": "2026-12-13",
+      "biometrics": {
+        "hrv_rmssd_ms": 31,
+        "resting_hr_bpm": 71,
+        "sleep_hours": 6.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 7,
+        "fatigue_0_10": 9,
+        "gut_symptoms_0_10": 5,
+        "rapid3_0_30": 20.0,
+        "promis29_fatigue_t_score": 68.5,
+        "is_flare_day": true
+      },
+      "biomarkers": {
+        "crp_mg_l": 8.7,
+        "esr_mm_hr": 24
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-13T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-13T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-13T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "48-hour post-nightshade inflammatory flare."
+    },
+    {
+      "day": 14,
+      "date": "2026-12-14",
+      "biometrics": {
+        "hrv_rmssd_ms": 61,
+        "resting_hr_bpm": 63,
+        "sleep_hours": 7.5
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 3,
+        "gut_symptoms_0_10": 0,
+        "rapid3_0_30": 4.5,
+        "promis29_fatigue_t_score": 46.6,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.4,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-14T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-14T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-14T19:00:00",
+          "name": "Plain Greek yogurt bowl with sliced banana",
+          "calories": 290,
+          "protein_g": 22,
+          "trigger_flags": [
+            "DAIRY"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 15,
+      "date": "2026-12-15",
+      "biometrics": {
+        "hrv_rmssd_ms": 64,
+        "resting_hr_bpm": 61,
+        "sleep_hours": 7.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 1,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 3.0,
+        "promis29_fatigue_t_score": 46.0,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.2,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-15T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-15T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-15T19:00:00",
+          "name": "Turkey sandwich on sourdough with lettuce",
+          "calories": 540,
+          "protein_g": 32,
+          "trigger_flags": [
+            "GLUTEN"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 16,
+      "date": "2026-12-16",
+      "biometrics": {
+        "hrv_rmssd_ms": 62,
+        "resting_hr_bpm": 60,
+        "sleep_hours": 7.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 1,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 3.4,
+        "promis29_fatigue_t_score": 49.2,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.1,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-16T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-16T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-16T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 17,
+      "date": "2026-12-17",
+      "biometrics": {
+        "hrv_rmssd_ms": 56,
+        "resting_hr_bpm": 63,
+        "sleep_hours": 7.3
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 1,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 3.5,
+        "promis29_fatigue_t_score": 46.1,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.5,
+        "esr_mm_hr": 10
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-17T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-17T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-17T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 18,
+      "date": "2026-12-18",
+      "biometrics": {
+        "hrv_rmssd_ms": 58,
+        "resting_hr_bpm": 60,
+        "sleep_hours": 8.1
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 1,
+        "fatigue_0_10": 1,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 5.3,
+        "promis29_fatigue_t_score": 46.4,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.9,
+        "esr_mm_hr": 8
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-18T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-18T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-18T19:00:00",
+          "name": "Roasted tomato and bell pepper gluten-free pasta with olive oil",
+          "calories": 610,
+          "protein_g": 18,
+          "trigger_flags": [
+            "NIGHTSHADES"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 19,
+      "date": "2026-12-19",
+      "biometrics": {
+        "hrv_rmssd_ms": 42,
+        "resting_hr_bpm": 69,
+        "sleep_hours": 6.6
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 5,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 8.2,
+        "promis29_fatigue_t_score": 58.5,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 5.2,
+        "esr_mm_hr": 16
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-19T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-19T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-19T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "24-hour autonomic prodrome (HRV dip + RHR rise)."
+    },
+    {
+      "day": 20,
+      "date": "2026-12-20",
+      "biometrics": {
+        "hrv_rmssd_ms": 34,
+        "resting_hr_bpm": 76,
+        "sleep_hours": 7.0
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 8,
+        "fatigue_0_10": 8,
+        "gut_symptoms_0_10": 7,
+        "rapid3_0_30": 19.2,
+        "promis29_fatigue_t_score": 68.6,
+        "is_flare_day": true
+      },
+      "biomarkers": {
+        "crp_mg_l": 10.5,
+        "esr_mm_hr": 29
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-20T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-20T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-20T19:00:00",
+          "name": "Plain Greek yogurt bowl with sliced banana",
+          "calories": 290,
+          "protein_g": 22,
+          "trigger_flags": [
+            "DAIRY"
+          ]
+        }
+      ],
+      "notes": "48-hour post-nightshade inflammatory flare."
+    },
+    {
+      "day": 21,
+      "date": "2026-12-21",
+      "biometrics": {
+        "hrv_rmssd_ms": 30,
+        "resting_hr_bpm": 72,
+        "sleep_hours": 4.0
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 7,
+        "fatigue_0_10": 7,
+        "gut_symptoms_0_10": 4,
+        "rapid3_0_30": 16.4,
+        "promis29_fatigue_t_score": 66.9,
+        "is_flare_day": true
+      },
+      "biomarkers": {
+        "crp_mg_l": 3.2,
+        "esr_mm_hr": 11
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-21T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-21T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-21T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Severe sleep disruption (<4.5 hrs); confounder flare."
+    },
+    {
+      "day": 22,
+      "date": "2026-12-22",
+      "biometrics": {
+        "hrv_rmssd_ms": 54,
+        "resting_hr_bpm": 60,
+        "sleep_hours": 7.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 1,
+        "fatigue_0_10": 1,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 2.7,
+        "promis29_fatigue_t_score": 47.2,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.1,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-22T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-22T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-22T19:00:00",
+          "name": "Turkey sandwich on sourdough with lettuce",
+          "calories": 540,
+          "protein_g": 32,
+          "trigger_flags": [
+            "GLUTEN"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 23,
+      "date": "2026-12-23",
+      "biometrics": {
+        "hrv_rmssd_ms": 56,
+        "resting_hr_bpm": 64,
+        "sleep_hours": 7.3
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 3,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 3.2,
+        "promis29_fatigue_t_score": 48.4,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.8,
+        "esr_mm_hr": 8
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-23T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-23T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-23T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 24,
+      "date": "2026-12-24",
+      "biometrics": {
+        "hrv_rmssd_ms": 64,
+        "resting_hr_bpm": 62,
+        "sleep_hours": 7.2
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 3.9,
+        "promis29_fatigue_t_score": 49.6,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.1,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-24T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-24T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-24T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 25,
+      "date": "2026-12-25",
+      "biometrics": {
+        "hrv_rmssd_ms": 55,
+        "resting_hr_bpm": 59,
+        "sleep_hours": 8.2
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 3,
+        "gut_symptoms_0_10": 1,
+        "rapid3_0_30": 4.9,
+        "promis29_fatigue_t_score": 46.5,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.5,
+        "esr_mm_hr": 7
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-25T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-25T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-25T19:00:00",
+          "name": "Roasted tomato and bell pepper gluten-free pasta with olive oil",
+          "calories": 610,
+          "protein_g": 18,
+          "trigger_flags": [
+            "NIGHTSHADES"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 26,
+      "date": "2026-12-26",
+      "biometrics": {
+        "hrv_rmssd_ms": 39,
+        "resting_hr_bpm": 71,
+        "sleep_hours": 6.9
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 5,
+        "gut_symptoms_0_10": 3,
+        "rapid3_0_30": 8.1,
+        "promis29_fatigue_t_score": 58.7,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 5.3,
+        "esr_mm_hr": 16
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-26T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-26T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-26T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "24-hour autonomic prodrome (HRV dip + RHR rise)."
+    },
+    {
+      "day": 27,
+      "date": "2026-12-27",
+      "biometrics": {
+        "hrv_rmssd_ms": 32,
+        "resting_hr_bpm": 71,
+        "sleep_hours": 7.5
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 9,
+        "fatigue_0_10": 9,
+        "gut_symptoms_0_10": 5,
+        "rapid3_0_30": 20.8,
+        "promis29_fatigue_t_score": 71.6,
+        "is_flare_day": true
+      },
+      "biomarkers": {
+        "crp_mg_l": 11.8,
+        "esr_mm_hr": 32
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-27T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-27T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-27T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "48-hour post-nightshade inflammatory flare."
+    },
+    {
+      "day": 28,
+      "date": "2026-12-28",
+      "biometrics": {
+        "hrv_rmssd_ms": 61,
+        "resting_hr_bpm": 62,
+        "sleep_hours": 7.3
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 1,
+        "fatigue_0_10": 2,
+        "gut_symptoms_0_10": 0,
+        "rapid3_0_30": 3.0,
+        "promis29_fatigue_t_score": 46.0,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 1.7,
+        "esr_mm_hr": 8
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-28T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-28T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-28T19:00:00",
+          "name": "Plain Greek yogurt bowl with sliced banana",
+          "calories": 290,
+          "protein_g": 22,
+          "trigger_flags": [
+            "DAIRY"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 29,
+      "date": "2026-12-29",
+      "biometrics": {
+        "hrv_rmssd_ms": 61,
+        "resting_hr_bpm": 61,
+        "sleep_hours": 8.1
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 2,
+        "fatigue_0_10": 3,
+        "gut_symptoms_0_10": 2,
+        "rapid3_0_30": 5.5,
+        "promis29_fatigue_t_score": 48.8,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 2.2,
+        "esr_mm_hr": 9
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-29T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-29T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-29T19:00:00",
+          "name": "Roasted tomato and bell pepper gluten-free pasta with olive oil",
+          "calories": 610,
+          "protein_g": 18,
+          "trigger_flags": [
+            "NIGHTSHADES"
+          ]
+        }
+      ],
+      "notes": "Baseline low-symptom day."
+    },
+    {
+      "day": 30,
+      "date": "2026-12-30",
+      "biometrics": {
+        "hrv_rmssd_ms": 40,
+        "resting_hr_bpm": 69,
+        "sleep_hours": 6.6
+      },
+      "clinical_scores": {
+        "joint_pain_0_10": 3,
+        "fatigue_0_10": 4,
+        "gut_symptoms_0_10": 3,
+        "rapid3_0_30": 7.6,
+        "promis29_fatigue_t_score": 57.3,
+        "is_flare_day": false
+      },
+      "biomarkers": {
+        "crp_mg_l": 5.4,
+        "esr_mm_hr": 16
+      },
+      "meals": [
+        {
+          "timestamp": "2026-12-30T09:00:00",
+          "name": "Oatmeal with blueberries and walnuts",
+          "calories": 380,
+          "protein_g": 12,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-30T13:00:00",
+          "name": "Grilled chicken breast with white rice and steamed broccoli",
+          "calories": 520,
+          "protein_g": 45,
+          "trigger_flags": []
+        },
+        {
+          "timestamp": "2026-12-30T19:00:00",
+          "name": "Baked salmon with quinoa and asparagus",
+          "calories": 580,
+          "protein_g": 42,
+          "trigger_flags": []
+        }
+      ],
+      "notes": "24-hour autonomic prodrome (HRV dip + RHR rise)."
+    }
+  ]
+}

@@ -35,7 +35,7 @@ class FudAIRoutesTest {
     fun hiddenTabsLeaveHomeAndSettingsInTheBar() {
         assertEquals(FudAIRoutes.bottomTabs, FudAIRoutes.visibleBottomTabs(emptySet()))
         assertEquals(
-            listOf(FudAIRoutes.HOME, FudAIRoutes.PROGRESS, FudAIRoutes.SETTINGS, FudAIRoutes.FLARE),
+            listOf(FudAIRoutes.HOME, FudAIRoutes.FLARE, FudAIRoutes.PROGRESS, FudAIRoutes.SETTINGS),
             FudAIRoutes.visibleBottomTabs(setOf(FudAIRoutes.COACH, FudAIRoutes.WORKOUTS))
         )
         val everything = FudAIRoutes.bottomTabs.toSet()
@@ -63,7 +63,9 @@ class FudAIRoutesTest {
             listOf(FudAIRoutes.PROGRESS, FudAIRoutes.COACH, FudAIRoutes.WORKOUTS, FudAIRoutes.FLARE),
             TabBarSettings.Hideable
         )
-        assertEquals(emptySet<String>(), TabBarSettings.decode(null))
+        // Never changed: the lean default hides Workouts. Stored empty text means everything is on.
+        assertEquals(setOf(FudAIRoutes.WORKOUTS), TabBarSettings.decode(null))
+        assertEquals(emptySet<String>(), TabBarSettings.decode(""))
         assertEquals(setOf(FudAIRoutes.PROGRESS), TabBarSettings.decode("home, settings,kitchen , progress"))
         assertEquals("coach,workouts", TabBarSettings.encode(setOf(FudAIRoutes.WORKOUTS, FudAIRoutes.COACH)))
         assertEquals(setOf(FudAIRoutes.COACH, FudAIRoutes.WORKOUTS), TabBarSettings.decode("coach,workouts"))
@@ -74,7 +76,9 @@ class FudAIRoutesTest {
         // Coach was hidden by a restore after Settings loaded "": hiding Workouts must keep it.
         assertEquals("coach,workouts", TabBarSettings.withTabHidden("coach", FudAIRoutes.WORKOUTS, hidden = true))
         assertEquals("coach", TabBarSettings.withTabHidden("coach,workouts", FudAIRoutes.WORKOUTS, hidden = false))
-        assertEquals("", TabBarSettings.withTabHidden(null, FudAIRoutes.PROGRESS, hidden = false))
+        assertEquals("workouts", TabBarSettings.withTabHidden(null, FudAIRoutes.PROGRESS, hidden = false))
+        assertEquals("", TabBarSettings.withTabHidden(null, FudAIRoutes.WORKOUTS, hidden = false))
+        assertEquals("coach,workouts", TabBarSettings.withTabHidden(null, FudAIRoutes.COACH, hidden = true))
         assertEquals("progress", TabBarSettings.withTabHidden("progress", FudAIRoutes.PROGRESS, hidden = true))
         // Home and Settings can't be hidden; unknown stored values are dropped.
         assertEquals("coach", TabBarSettings.withTabHidden("coach,kitchen", FudAIRoutes.HOME, hidden = true))

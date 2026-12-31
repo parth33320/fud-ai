@@ -46,6 +46,8 @@ struct GeminiService {
         var ingredients: [MealIngredient] = []
         var productMetadata: FoodProductMetadata? = nil
         var aiAllergens: [String] = []
+        /// AutoimmuneTriggers IDs the AI found in the food.
+        var triggerFlags: [String] = []
         /// For a single food: the USDA description its values came from (#762).
         /// Ingredients carry their own; see `MealIngredient.referenceFood`.
         var referenceFood: String? = nil
@@ -271,6 +273,7 @@ struct GeminiService {
             prompt,
             foodNameInstruction(),
             CanonicalFoodAllergens.prompt,
+            AutoimmuneTriggers.prompt,
             referenceFoods ? ReferenceFoodSettings.promptInstruction : nil,
             aminoAcids ? AminoAcidEstimates.foodPromptInstruction : nil
         )
@@ -1581,7 +1584,8 @@ struct GeminiService {
             servingSizeIsKnown: responseServingSizeGrams != nil,
             requiresServingUnitFallback: parsedUnitOptions.requiresFallback,
             ingredients: ingredients,
-            aiAllergens: allergenIDs(from: json["allergens"])
+            aiAllergens: allergenIDs(from: json["allergens"]),
+            triggerFlags: AutoimmuneTriggers.clean((json["trigger_flags"] as? [Any] ?? []).compactMap { $0 as? String })
         )
         guard let referenceFoods else { return analysis.withIngredientMacroTotals() }
         return applyingReferenceFoods(

@@ -158,11 +158,13 @@ def generate_cohort():
         "timeline": days
     }
 
-    os.makedirs("android/app/src/main/assets", exist_ok=True)
-    out_path = "android/app/src/main/assets/synthetic_patient_cohort.json"
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2)
-    print(f"Generated {out_path} with {len(days)} days of longitudinal data.")
+    # One file, two apps: Android reads it from assets, iOS from its bundled resources.
+    for out_dir in ("android/app/src/main/assets", "ios/calorietracker/Resources/SyntheticCohort"):
+        os.makedirs(out_dir, exist_ok=True)
+        out_path = f"{out_dir}/synthetic_patient_cohort.json"
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(output, f, indent=2)
+        print(f"Generated {out_path} with {len(days)} days of longitudinal data.")
 
 if __name__ == "__main__":
     generate_cohort()

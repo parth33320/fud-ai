@@ -1,8 +1,8 @@
 import SwiftUI
 
-/// Settings > App Settings > Tab Bar: show or hide Progress, Coach and Workouts.
+/// Settings > App Settings > Tab Bar: show or hide Flare, Progress, Coach and Workouts.
 struct TabBarSettingsView: View {
-    @AppStorage(TabBarSettings.hiddenTabsKey) private var hiddenTabsRaw = ""
+    @AppStorage(TabBarSettings.hiddenTabsKey) private var hiddenTabsRaw = TabBarSettings.defaultRaw
     @Environment(ProfileStore.self) private var profileStore
     @AppStorage(WorkoutTabMode.storageKey) private var workoutTabModeRaw = WorkoutTabMode.defaultMode.rawValue
 
@@ -48,6 +48,7 @@ struct TabBarSettingsView: View {
         case .progress: "Progress"
         case .coach: "Coach"
         case .workouts: "Workouts"
+        case .flare: "Flare & Scores"
         }
     }
 
@@ -56,6 +57,7 @@ struct TabBarSettingsView: View {
         switch tab {
         case .progress: "chart.bar.fill"
         case .coach: "bubble.left.and.bubble.right.fill"
+        case .flare: "waveform.path.ecg"
         case .workouts:
             WorkoutTabMode.mode(for: workoutTabModeRaw, trainsOutsideApp: profileStore.profile.trainsOutsideApp).tabIcon
         }

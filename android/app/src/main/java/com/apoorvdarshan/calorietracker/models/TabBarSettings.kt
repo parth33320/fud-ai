@@ -8,9 +8,15 @@ object TabBarSettings {
     const val STORAGE_KEY = "hiddenTabs"
     val Hideable = listOf("progress", "coach", "workouts", "flare")
 
-    /** Unknown values (including Home and Settings) are ignored, so a missing key shows every tab. */
+    /** Hidden until the user turns them on: the lean default bar is Home, Flare, Progress, Coach, Settings. */
+    val DefaultHidden = setOf("workouts")
+
+    /**
+     * Unknown values (including Home and Settings) are ignored. A missing key (never changed)
+     * gives [DefaultHidden]; an empty stored value means the user turned every tab on.
+     */
     fun decode(raw: String?): Set<String> =
-        raw.orEmpty().split(',').map { it.trim() }.filter { it in Hideable }.toSet()
+        if (raw == null) DefaultHidden else raw.split(',').map { it.trim() }.filter { it in Hideable }.toSet()
 
     fun encode(hidden: Set<String>): String = Hideable.filter { it in hidden }.joinToString(",")
 

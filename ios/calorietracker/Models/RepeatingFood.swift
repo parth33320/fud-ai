@@ -446,7 +446,8 @@ enum RepeatingFoodRules {
             progressiveMeal: source.progressiveMeal,
             ingredients: source.ingredients,
             productMetadata: source.productMetadata,
-            aiAllergens: source.aiAllergens
+            aiAllergens: source.aiAllergens,
+            triggerFlags: source.triggerFlags
         )
     }
 }

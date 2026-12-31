@@ -940,6 +940,7 @@ struct ProfileView: View {
                 .listRowBackground(AppColors.appCard)
 
                 .id(SettingsTarget.deletion)
+                AutoimmuneDemoSection()
                 StorageSettingsSection()
                     .id(SettingsTarget.storage)
                 }

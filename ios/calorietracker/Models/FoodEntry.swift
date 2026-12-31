@@ -411,6 +411,9 @@ struct FoodEntry: Identifiable, nonisolated Codable {
     var productMetadata: FoodProductMetadata?
     /// Possible allergens inferred by AI, not manufacturer declarations.
     var aiAllergens: [String]
+    /// Autoimmune trigger tags (AutoimmuneTriggers.ids), set by the AI and editable by hand.
+    /// A new key with a default, so entries saved by older builds still read.
+    var triggerFlags: [String]
     /// The repeating food (#805) that logged this entry on its schedule, nil for every
     /// other entry. It stays with the entry when an edit moves it to another day, so the
     /// entry still shows that it repeats; a copy (Log Again, Copy From Day, a favorite)
@@ -496,7 +499,8 @@ struct FoodEntry: Identifiable, nonisolated Codable {
         ingredients: [MealIngredient] = [],
         productMetadata: FoodProductMetadata? = nil,
         aiAllergens: [String] = [],
-        repeatingFoodID: UUID? = nil
+        repeatingFoodID: UUID? = nil,
+        triggerFlags: [String] = []
     ) {
         self.id = id
         self.name = name
@@ -546,6 +550,7 @@ struct FoodEntry: Identifiable, nonisolated Codable {
         self.productMetadata = productMetadata
         self.aiAllergens = aiAllergens
         self.repeatingFoodID = repeatingFoodID
+        self.triggerFlags = AutoimmuneTriggers.clean(triggerFlags)
     }
 
     private nonisolated enum CodingKeys: String, CodingKey {
@@ -563,6 +568,7 @@ struct FoodEntry: Identifiable, nonisolated Codable {
         case servingUnitOptions, selectedServingUnit, selectedServingQuantity, customNote, progressiveMeal, ingredients
         case productMetadata, aiAllergens
         case repeatingFoodID = "repeatingFoodId"
+        case triggerFlags
     }
 
     private nonisolated static func decodeDouble(
@@ -639,6 +645,7 @@ struct FoodEntry: Identifiable, nonisolated Codable {
         // Lenient: an unreadable link (an Android id that is not a UUID) only drops the link,
         // never the entry.
         repeatingFoodID = try? container.decodeIfPresent(UUID.self, forKey: .repeatingFoodID)
+        triggerFlags = AutoimmuneTriggers.clean((try? container.decode([String].self, forKey: .triggerFlags)) ?? [])
     }
 
     nonisolated func encode(to encoder: Encoder) throws {
@@ -701,6 +708,7 @@ struct FoodEntry: Identifiable, nonisolated Codable {
         try container.encodeIfPresent(productMetadata, forKey: .productMetadata)
         if !aiAllergens.isEmpty { try container.encode(aiAllergens, forKey: .aiAllergens) }
         try container.encodeIfPresent(repeatingFoodID, forKey: .repeatingFoodID)
+        if !triggerFlags.isEmpty { try container.encode(triggerFlags, forKey: .triggerFlags) }
     }
 
     var timeString: String {
@@ -797,7 +805,8 @@ struct FoodEntry: Identifiable, nonisolated Codable {
             progressiveMeal: progressiveMeal,
             ingredients: ingredients,
             productMetadata: productMetadata,
-            aiAllergens: aiAllergens
+            aiAllergens: aiAllergens,
+            triggerFlags: triggerFlags
         )
     }
 }
@@ -870,7 +879,8 @@ extension FoodEntry {
             ingredients: ingredients,
             productMetadata: productMetadata,
             aiAllergens: aiAllergens,
-            repeatingFoodID: repeatingFoodID
+            repeatingFoodID: repeatingFoodID,
+            triggerFlags: triggerFlags
         )
     }
 }
@@ -919,7 +929,8 @@ extension FoodEntry {
             progressiveMeal: progressiveMeal,
             ingredients: ingredients,
             productMetadata: productMetadata,
-            aiAllergens: aiAllergens
+            aiAllergens: aiAllergens,
+            triggerFlags: triggerFlags
         )
     }
 }
