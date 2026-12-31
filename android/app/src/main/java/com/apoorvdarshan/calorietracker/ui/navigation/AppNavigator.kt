@@ -101,6 +101,8 @@ class AppNavigator(
 
     /** Progress should scroll to the Weight Forecast card once it has loaded. */
     val weightForecastRequested = MutableStateFlow(false)
+    /** Set by the Home card; Flare & Scores opens Trigger Radar and clears it. */
+    val triggerRadarRequested = MutableStateFlow(false)
     val progressScreen = MutableStateFlow(FudAIRoutes.PROGRESS)
     val workoutScreen = MutableStateFlow(FudAIRoutes.WORKOUTS)
 

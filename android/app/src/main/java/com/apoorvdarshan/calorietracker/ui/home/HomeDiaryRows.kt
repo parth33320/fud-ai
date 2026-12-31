@@ -66,6 +66,8 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.apoorvdarshan.calorietracker.R
 import com.apoorvdarshan.calorietracker.models.FastingSession
+import com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers
+import com.apoorvdarshan.calorietracker.ui.components.TriggerFlagPills
 import com.apoorvdarshan.calorietracker.models.FoodEntry
 import com.apoorvdarshan.calorietracker.models.ServingUnitOption
 import com.apoorvdarshan.calorietracker.models.WaterEntry
@@ -613,6 +615,17 @@ internal fun FoodRow(
                 MacroAmount(stringResource(R.string.macro_abbrev_carbs), entry.carbs)
                 MacroAmount(stringResource(R.string.macro_abbrev_fat), entry.fat)
             }
+            // Tapping a pill clears that flag; the edit sheet adds one the AI missed.
+            if (!selectionMode) TriggerFlagPills(
+                flags = entry.triggerFlags,
+                onToggle = { id ->
+                    scope.launch {
+                        container.foodRepository.updateEntry(
+                            entry.copy(triggerFlags = AutoimmuneTriggers.toggled(entry.triggerFlags, id))
+                        )
+                    }
+                }
+            )
         }
     }
     if (isLoadingPreview) {

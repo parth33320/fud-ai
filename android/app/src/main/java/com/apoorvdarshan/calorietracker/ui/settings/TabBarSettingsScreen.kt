@@ -3,6 +3,7 @@ package com.apoorvdarshan.calorietracker.ui.settings
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.Forum
+import androidx.compose.material.icons.filled.MonitorHeart
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -26,7 +27,8 @@ fun TabBarSettingsScreen(
     val tabs = listOf(
         Triple(FudAIRoutes.PROGRESS, R.string.nav_progress, Icons.Filled.BarChart),
         Triple(FudAIRoutes.COACH, R.string.nav_coach, Icons.Filled.Forum),
-        Triple(FudAIRoutes.WORKOUTS, R.string.nav_workouts, workoutsTabIcon(workoutMode))
+        Triple(FudAIRoutes.WORKOUTS, R.string.nav_workouts, workoutsTabIcon(workoutMode)),
+        Triple(FudAIRoutes.FLARE, R.string.nav_flare, Icons.Filled.MonitorHeart)
     )
 
     SettingsSubPage(stringResource(R.string.settings_tab_bar), onBack) {

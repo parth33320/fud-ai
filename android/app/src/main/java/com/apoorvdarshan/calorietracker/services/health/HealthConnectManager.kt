@@ -15,11 +15,18 @@ import androidx.health.connect.client.records.ActiveCaloriesBurnedRecord
 import androidx.health.connect.client.records.BodyFatRecord
 import androidx.health.connect.client.records.DistanceRecord
 import androidx.health.connect.client.records.ExerciseSessionRecord
+import androidx.health.connect.client.records.HeartRateVariabilityRmssdRecord
 import androidx.health.connect.client.records.HydrationRecord
 import androidx.health.connect.client.units.Volume
+import com.apoorvdarshan.calorietracker.models.BiometricDayBuilder
+import com.apoorvdarshan.calorietracker.models.BiometricSample
+import com.apoorvdarshan.calorietracker.models.DailyBiometrics
+import com.apoorvdarshan.calorietracker.models.SleepSample
 import com.apoorvdarshan.calorietracker.models.WaterEntry
 import androidx.health.connect.client.records.MealType as HCMealType
 import androidx.health.connect.client.records.NutritionRecord
+import androidx.health.connect.client.records.RestingHeartRateRecord
+import androidx.health.connect.client.records.SleepSessionRecord
 import androidx.health.connect.client.records.StepsRecord
 import androidx.health.connect.client.records.TotalCaloriesBurnedRecord
 import androidx.health.connect.client.records.WeightRecord
@@ -37,6 +44,7 @@ import com.apoorvdarshan.calorietracker.models.CardioDistance
 import com.apoorvdarshan.calorietracker.models.FoodEntry
 import com.apoorvdarshan.calorietracker.models.FoodNutrient
 import com.apoorvdarshan.calorietracker.models.WeightEntry
+import java.time.Duration
 import java.time.Instant
 import java.time.LocalDate
 import java.time.Period
@@ -291,6 +299,56 @@ class HealthConnectManager(
         }
     }
 
+    /** Recovery readings for the Early Flare Watch. Optional, like water: no connect flow asks for them. */
+    val biometricReadPermissions: Set<String> = setOf(
+        HealthPermission.getReadPermission(HeartRateVariabilityRmssdRecord::class),
+        HealthPermission.getReadPermission(RestingHeartRateRecord::class),
+        HealthPermission.getReadPermission(SleepSessionRecord::class)
+    )
+    suspend fun hasBiometricRead(): Boolean = granted().containsAll(biometricReadPermissions)
+
+    /**
+     * Overnight HRV, resting heart rate and sleep from [from] to [to], one entry per wake-up day.
+     * Null when any page cannot be read, so a failed read never looks like a quiet week.
+     */
+    suspend fun readBiometricDays(from: Instant, to: Instant): List<DailyBiometrics>? {
+        val c = client ?: return null
+        val range = TimeRangeFilter.between(from, to)
+        val hrv = readAllPages { pageToken ->
+            val response = c.readRecords(
+                ReadRecordsRequest(HeartRateVariabilityRmssdRecord::class, range, pageToken = pageToken)
+            )
+            response.records.map { BiometricSample(it.time, it.heartRateVariabilityMillis) } to response.pageToken
+        } ?: return null
+        val resting = readAllPages { pageToken ->
+            val response = c.readRecords(
+                ReadRecordsRequest(RestingHeartRateRecord::class, range, pageToken = pageToken)
+            )
+            response.records.map { BiometricSample(it.time, it.beatsPerMinute.toDouble()) } to response.pageToken
+        } ?: return null
+        val sleeps = readAllPages { pageToken ->
+            val response = c.readRecords(
+                ReadRecordsRequest(SleepSessionRecord::class, range, pageToken = pageToken)
+            )
+            response.records.map { it.toSleepSample() } to response.pageToken
+        } ?: return null
+        return BiometricDayBuilder.build(hrv, resting, sleeps)
+    }
+
+    private fun SleepSessionRecord.toSleepSample(): SleepSample {
+        val awake = setOf(
+            SleepSessionRecord.STAGE_TYPE_AWAKE,
+            SleepSessionRecord.STAGE_TYPE_AWAKE_IN_BED,
+            SleepSessionRecord.STAGE_TYPE_OUT_OF_BED
+        )
+        val asleep = if (stages.isEmpty()) {
+            Duration.between(startTime, endTime)
+        } else {
+            stages.filter { it.stage !in awake }
+                .fold(Duration.ZERO) { sum, stage -> sum + Duration.between(stage.startTime, stage.endTime) }
+        }
+        return SleepSample(startTime, endTime, asleep)
+    }
     /** Requested only when Daily Summary is enabled. Keeping it out of [permissions]
      *  avoids asking every Health Connect user for background access. */
     val dailySummaryPermissions: Set<String>

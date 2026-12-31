@@ -31,6 +31,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.CloudUpload
 import androidx.compose.material.icons.outlined.DeleteForever
 import androidx.compose.material.icons.outlined.DeleteSweep
+import androidx.compose.material.icons.outlined.RestartAlt
+import androidx.compose.material.icons.outlined.Science
 import androidx.compose.material.icons.outlined.Download
 import androidx.compose.material.icons.outlined.Favorite
 import androidx.compose.material.icons.outlined.FitnessCenter
@@ -892,8 +894,31 @@ fun SettingsScreen(
                     showDeleteDialog = true
                 }
             }
-            StorageSettingsCard(container.storageMaintenance)
+            var demoBusy by remember { mutableStateOf(false) }
+            var demoStatus by remember { mutableStateOf<String?>(null) }
+            SectionCard(
+                title = "Autoimmune demo data",
+                footer = demoStatus ?: "Adds 30 days of meals, watch data, check-ins and scores that end today. Reset removes only the demo entries."
+            ) {
+                SettingsActionRow("Load 30-Day Synthetic Patient Cohort", Icons.Outlined.Science, busy = demoBusy, enabled = !demoBusy) {
+                    demoBusy = true
+                    settingsScope.launch {
+                        demoStatus = runCatching { container.demoData.load() }
+                            .fold({ "Loaded ${it.checkIns.size} days, ending today." }, { "Could not load the cohort: ${it.message}" })
+                        demoBusy = false
+                    }
+                }
+                SettingsDivider()
+                SettingsActionRow("Reset Demo Data", Icons.Outlined.RestartAlt, destructive = true, enabled = !demoBusy) {
+                    demoBusy = true
+                    settingsScope.launch {
+                        demoStatus = runCatching { container.demoData.reset() }
+                            .fold({ "Demo data removed." }, { "Could not reset: ${it.message}" })
+                        demoBusy = false
+                    }
+                }
             }
+            StorageSettingsCard(container.storageMaintenance)            }
 
             // App information and support actions are first-class Settings destinations.
             selectedCategory?.aboutCategory?.let { aboutCategory ->

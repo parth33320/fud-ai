@@ -28,6 +28,7 @@ import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Forum
 import androidx.compose.material.icons.rounded.Home
+import androidx.compose.material.icons.rounded.MonitorHeart
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.SportsGymnastics
 import androidx.compose.material3.Icon
@@ -117,7 +118,8 @@ val BottomTabs = listOf(
     BottomTab(FudAIRoutes.PROGRESS, TabBarIcons.Bars, R.string.nav_progress),
     BottomTab(FudAIRoutes.COACH, Icons.Rounded.Forum, R.string.nav_coach),
     BottomTab(FudAIRoutes.SETTINGS, Icons.Rounded.Settings, R.string.nav_settings),
-    BottomTab(FudAIRoutes.WORKOUTS, TabBarIcons.Dumbbell, R.string.nav_workouts)
+    BottomTab(FudAIRoutes.WORKOUTS, TabBarIcons.Dumbbell, R.string.nav_workouts),
+    BottomTab(FudAIRoutes.FLARE, Icons.Rounded.MonitorHeart, R.string.nav_flare)
 )
 
 /** The Workouts tab icon for the current mode; Settings > Tab Bar shows the same one. */

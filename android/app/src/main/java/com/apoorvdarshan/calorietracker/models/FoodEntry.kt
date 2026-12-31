@@ -62,6 +62,11 @@ data class FoodEntry(
     /** Possible allergens inferred by AI, not manufacturer declarations. */
     val aiAllergens: List<String> = emptyList(),
     /**
+     * Autoimmune trigger tags ([AutoimmuneTriggers.ids]), set by the AI and editable by hand.
+     * A new key with a default, so entries saved by older builds still read.
+     */
+    val triggerFlags: List<String> = emptyList(),
+    /**
      * Id of the [RepeatingFood] that logged this entry on its schedule (#805), null for
      * every other entry. A new key rather than a new [FoodSource] value: older builds
      * skip a key they do not know, but drop an entry whose source they cannot read.
@@ -143,7 +148,8 @@ data class FoodEntry(
         progressiveMeal = progressiveMeal,
         ingredients = ingredients,
         productMetadata = productMetadata,
-        aiAllergens = aiAllergens
+        aiAllergens = aiAllergens,
+        triggerFlags = triggerFlags
     )
 
     val allImageFilenames: List<String>

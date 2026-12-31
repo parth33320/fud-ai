@@ -68,6 +68,7 @@ import com.apoorvdarshan.calorietracker.ui.settings.OptionalNutrientGoalsScreen
 import com.apoorvdarshan.calorietracker.ui.settings.SettingsCategory
 import com.apoorvdarshan.calorietracker.ui.settings.SettingsScreen
 import com.apoorvdarshan.calorietracker.ui.settings.SettingsViewModel
+import com.apoorvdarshan.calorietracker.ui.flare.FlareScoresScreen
 import com.apoorvdarshan.calorietracker.ui.workouts.WorkoutsScreen
 import com.apoorvdarshan.calorietracker.models.WorkoutTabMode
 import com.apoorvdarshan.calorietracker.models.QuickActionRequest
@@ -474,6 +475,7 @@ internal fun FudAINavHost(
                     BluetoothScaleSettingsScreen(container = container, onBack = { nav.popBackStack() })
                 }
                 composable(FudAIRoutes.WORKOUTS) { TabInset { WorkoutsScreen(container = container) } }
+                composable(FudAIRoutes.FLARE) { TabInset { FlareScoresScreen(container = container) } }
             }
             // One-time post-update prompts for existing users; never during (or right after)
             // a fresh onboarding — those users are marked as "seen" on completion.

@@ -613,6 +613,18 @@ DisposableEffect(lifecycleOwner, vm) {
                 }
             }
 
+            item(key = "early-flare-watch") {
+                com.apoorvdarshan.calorietracker.ui.flare.EarlyFlareWatchCard(container)
+            }
+
+            item(key = "trigger-radar-card") {
+                com.apoorvdarshan.calorietracker.ui.flare.TriggerRadarHomeCard(container)
+            }
+
+            item(key = "flare-mode-row") {
+                com.apoorvdarshan.calorietracker.ui.flare.FlareModeHomeRow(container)
+            }
+
             // Calorie hero + macros + View More — grouped so the day-swipe gesture covers only
             // this top region, not the food log below "View More". Swipe left/right to change day;
             // the horizontal-only detector lets the LazyColumn keep scrolling vertically.

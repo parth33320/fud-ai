@@ -55,6 +55,8 @@ import com.apoorvdarshan.calorietracker.R
 import com.apoorvdarshan.calorietracker.models.AminoAcid
 import com.apoorvdarshan.calorietracker.models.CurrentMealSchedule
 import com.apoorvdarshan.calorietracker.models.DiaryDay
+import com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers
+import com.apoorvdarshan.calorietracker.ui.components.TriggerFlagPills
 import com.apoorvdarshan.calorietracker.models.FoodEntry
 import com.apoorvdarshan.calorietracker.models.FoodSource
 import com.apoorvdarshan.calorietracker.models.HomeTopNutrient
@@ -168,6 +170,7 @@ fun FoodResultSheet(
             )
         )
     }
+    var triggerFlags by rememberSaveable(analysis) { mutableStateOf(analysis.triggerFlags) }
     var baseServingGrams by rememberSaveable(analysis) { mutableStateOf(analysis.servingSizeGrams) }
     var servingGrams by rememberSaveable(analysis) { mutableStateOf(analysis.servingSizeGrams) }
     var servingQuantityText by rememberSaveable(analysis, preferGramsByDefault) {
@@ -315,7 +318,8 @@ fun FoodResultSheet(
         servingSizeIsKnown = servingSizeIsKnown,
         ingredients = editableIngredients,
         productMetadata = analysis.productMetadata,
-        aiAllergens = analysis.aiAllergens
+        aiAllergens = analysis.aiAllergens,
+        triggerFlags = triggerFlags
     )
     fun previewEntry() = FoodEntry(
         name = name.trim().ifEmpty { analysis.name },
@@ -342,7 +346,8 @@ fun FoodResultSheet(
         },
         ingredients = scaledIngredients(),
         productMetadata = analysis.productMetadata,
-        aiAllergens = analysis.aiAllergens
+        aiAllergens = analysis.aiAllergens,
+        triggerFlags = triggerFlags
     ).withMicros(shownNutrients())
     val nutrientEstimation = rememberNutrientEstimation(
         listOf(
@@ -454,6 +459,15 @@ fun FoodResultSheet(
                         )
                     }
                 }
+            }
+
+            item { SheetSectionHeader("Autoimmune triggers") }
+            item {
+                TriggerFlagPills(
+                    flags = triggerFlags,
+                    showAll = true,
+                    onToggle = { triggerFlags = AutoimmuneTriggers.toggled(triggerFlags, it) }
+                )
             }
 
             item { SheetSectionHeader(stringResource(R.string.sheet_serving)) }

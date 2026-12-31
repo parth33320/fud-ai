@@ -1,6 +1,7 @@
 package com.apoorvdarshan.calorietracker.services.ai
 
 import com.apoorvdarshan.calorietracker.models.AminoAcidEstimates
+import com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers
 import com.apoorvdarshan.calorietracker.models.CanonicalFoodAllergens
 import com.apoorvdarshan.calorietracker.models.FoodNutrient
 import com.apoorvdarshan.calorietracker.models.ServingUnitOption
@@ -70,6 +71,8 @@ data class FoodAnalysis(
     val ingredients: List<MealIngredient> = emptyList(),
     val productMetadata: FoodProductMetadata? = null,
     val aiAllergens: List<String> = emptyList(),
+    /** [com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers] IDs the AI found in the food. */
+    val triggerFlags: List<String> = emptyList(),
     /**
      * For a single food (no ingredients): the USDA FoodData Central description whose values
      * replaced the model's estimate (#762). Shown on the fresh review only, never stored.
@@ -372,6 +375,11 @@ internal object FoodJsonParser {
             selectedServingQuantity = if (responseServingSizeGrams == null) 1.0 else selectedOption?.quantityFor(servingSizeGrams),
             servingSizeIsKnown = responseServingSizeGrams != null,
             aiAllergens = allergenIds(json.optJSONArray("allergens")),
+            triggerFlags = AutoimmuneTriggers.clean(
+                json.optJSONArray("trigger_flags")
+                    ?.let { array -> (0 until array.length()).mapNotNull { array.opt(it) as? String } }
+                    .orEmpty()
+            ),
             referenceFood = singleFood?.food?.description
         ).withIngredientMacroTotals().withReferenceSupplementalNutrients(referenceNutrients)
         return ParsedFoodResponse(
