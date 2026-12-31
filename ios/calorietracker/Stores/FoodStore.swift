@@ -402,6 +402,34 @@ class FoodStore {
         return true
     }
 
+    /// Demo meals: kept on this phone only. No Apple Health write, no review prompt and no fast
+    /// check. Entries with the same ids are replaced, so loading the cohort twice never duplicates it.
+    @discardableResult
+    func addDemoEntries(_ demo: [FoodEntry]) -> Bool {
+        guard !isPersistenceBlocked else { return false }
+        let ids = Set(demo.map(\.id))
+        let previous = entries
+        entries = entries.filter { !ids.contains($0.id) } + demo
+        guard saveEntries() else {
+            entries = previous
+            return false
+        }
+        onEntriesChanged?()
+        return true
+    }
+    /// Removes exactly the entries with these ids and nothing else.
+    @discardableResult
+    func removeDemoEntries(ids: Set<UUID>) -> Bool {
+        guard !isPersistenceBlocked else { return false }
+        let previous = entries
+        entries = entries.filter { !ids.contains($0.id) }
+        guard saveEntries() else {
+            entries = previous
+            return false
+        }
+        onEntriesChanged?()
+        return true
+    }
     private func exportLoggedMealPhotos(_ photoData: [Data]) {
         guard !photoData.isEmpty else { return }
         for data in photoData {

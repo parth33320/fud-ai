@@ -21,7 +21,8 @@ struct ContentView: View {
     @State private var assistantNavigator = VoiceAssistantNavigator.shared
     @AppStorage(AppThemeColor.storageKey) private var appThemeColorRaw = AppThemeColor.defaultColor.rawValue
     @ObservedSetting(WorkoutTabMode.storageKey) private var workoutTabModeRaw = WorkoutTabMode.defaultMode.rawValue
-    @AppStorage(TabBarSettings.hiddenTabsKey) private var hiddenTabsRaw = ""
+    @AppStorage(TabBarSettings.hiddenTabsKey) private var hiddenTabsRaw = TabBarSettings.defaultRaw
+    @Environment(FlareStore.self) private var flareStore
     @AppStorage("confirmedStoreUpdateVersion") private var confirmedStoreUpdateVersion = ""
     @AppStorage("readStoreUpdateVersion") private var readStoreUpdateVersion = ""
     private var unreadStoreUpdate: String? {
@@ -142,6 +143,10 @@ struct ContentView: View {
             }
             .onChange(of: visibleAssistantScreen, initial: true) { _, screen in
                 assistantNavigator.currentScreen = screen
+            }
+            .onChange(of: flareStore.flareTabRequest) { _, _ in
+                // A Home card asked for Flare & Scores.
+                if !hiddenTabs.contains(.flare) { selectedTab = .flare }
             }
             .onChange(of: hiddenTabsRaw, initial: true) { _, _ in
                 // A tab hidden while it is selected falls back to Home.
@@ -267,7 +272,7 @@ struct ContentView: View {
 
     private var visibleAssistantScreen: VoiceAssistantScreen {
         switch selectedTab {
-        case .home: .home
+        case .home, .flare: .home
         case .progress: progressOverviewMode == .weeklyChallenge ? .weeklyChallenge : .progress
         case .coach: .coach
         case .settings: .settings
@@ -294,6 +299,14 @@ struct ContentView: View {
                     Text("Home")
                 }
 
+            if !hiddenTabs.contains(.flare) {
+                FlareScoresView()
+                    .tag(AppTab.flare)
+                    .tabItem {
+                        Image(systemName: "waveform.path.ecg")
+                        Text("Flare")
+                    }
+            }
             if !hiddenTabs.contains(.progress) {
                 ProgressTabView(progressOverviewMode: $progressOverviewMode)
                     .tag(AppTab.progress)
@@ -339,6 +352,7 @@ struct ContentView: View {
 
     private enum AppTab: String, Hashable {
         case home
+        case flare
         case progress
         case coach
         case settings

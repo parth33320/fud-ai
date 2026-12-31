@@ -986,6 +986,12 @@ struct HomeView: View {
         @Bindable var navigator = assistantNavigator
         return NavigationStack {
             List {
+                // Early Flare Watch, Trigger Radar and the Flare Mode switch
+                Section {
+                    FlareHomeCards()
+                }
+                .listRowBackground(AppColors.appCard)
+                .listSectionSpacing(14)
                 // Week energy strip
                 Section {
                     diaryDateHeader
@@ -1353,6 +1359,7 @@ struct HomeView: View {
                             progressiveMeal: result.progressiveMeal,
                             productMetadata: result.productMetadata,
                             aiAllergens: result.aiAllergens,
+                            triggerFlags: result.triggerFlags,
                             referenceFood: result.referenceFood,
                             answeredBy: result.answeredBy,
                             usesSavedBarcodeLabel: currentFoodResultUsesSavedLabel,

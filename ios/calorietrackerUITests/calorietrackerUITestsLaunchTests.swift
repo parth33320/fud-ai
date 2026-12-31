@@ -16,9 +16,11 @@ final class calorietrackerUITestsLaunchTests: XCTestCase {
         app.launch()
 
         XCTAssertTrue(app.buttons["home.add"].waitForExistence(timeout: 15), app.debugDescription)
-        for tab in ["Home", "Progress", "Coach", "Settings", "Workouts"] {
+        // The lean default bar: Workouts stays hidden until it is turned on in Settings > Tab Bar.
+        for tab in ["Home", "Flare", "Progress", "Coach", "Settings"] {
             XCTAssertTrue(app.tabBars.buttons[tab].exists, "Missing tab: \(tab)")
         }
+        XCTAssertFalse(app.tabBars.buttons["Workouts"].exists)
         XCTAssertTrue(app.tabBars.buttons["Home"].isSelected)
         XCTAssertTrue(app.buttons["voiceAssistantButton"].isHittable)
         XCTAssertFalse(app.buttons["nav.camera"].exists)
@@ -31,7 +33,7 @@ final class calorietrackerUITestsLaunchTests: XCTestCase {
         attachment.lifetime = .keepAlways
         add(attachment)
 
-        for tab in ["Progress", "Coach", "Settings", "Workouts", "Home"] {
+        for tab in ["Flare", "Progress", "Coach", "Settings", "Home"] {
             let button = app.tabBars.buttons[tab]
             button.tap()
             XCTAssertTrue(button.isSelected, "Did not select \(tab) from the tab bar")

@@ -3,15 +3,18 @@ import Testing
 @testable import calorietracker
 
 struct TabBarSettingsTests {
-    @Test func missingOrEmptyStorageShowsEveryTab() {
-        #expect(TabBarSettings.decode(nil).isEmpty)
+    @Test func neverChangedHidesOnlyWorkoutsAndEmptyStorageShowsEveryTab() {
+        // The lean default bar is Home, Flare, Progress, Coach, Settings.
+        #expect(TabBarSettings.decode(nil) == [.workouts])
+        #expect(TabBarSettings.defaultRaw == TabBarSettings.encode([.workouts]))
+        // Stored empty text means the user turned every tab on.
         #expect(TabBarSettings.decode("").isEmpty)
     }
 
     @Test func hiddenTabsRoundTripInTabOrder() {
-        let encoded = TabBarSettings.encode([.workouts, .coach])
-        #expect(encoded == "coach,workouts")
-        #expect(TabBarSettings.decode(encoded) == [.coach, .workouts])
+        let encoded = TabBarSettings.encode([.flare, .workouts, .coach])
+        #expect(encoded == "coach,workouts,flare")
+        #expect(TabBarSettings.decode(encoded) == [.coach, .workouts, .flare])
     }
 
     @Test func homeSettingsAndUnknownValuesAreNeverHidden() {
@@ -28,8 +31,10 @@ struct TabBarSettingsTests {
         let store = UserDefaults(suiteName: suiteName)!
         defer { store.removePersistentDomain(forName: suiteName) }
 
-        #expect(TabBarSettings.hiddenTabs(in: store).isEmpty)
-        store.set("workouts", forKey: TabBarSettings.hiddenTabsKey)
         #expect(TabBarSettings.hiddenTabs(in: store) == [.workouts])
+        store.set("coach,flare", forKey: TabBarSettings.hiddenTabsKey)
+        #expect(TabBarSettings.hiddenTabs(in: store) == [.coach, .flare])
+        store.set("", forKey: TabBarSettings.hiddenTabsKey)
+        #expect(TabBarSettings.hiddenTabs(in: store).isEmpty)
     }
 }

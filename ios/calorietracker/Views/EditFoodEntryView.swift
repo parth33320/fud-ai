@@ -24,6 +24,7 @@ struct EditFoodEntryView: View {
     @State private var baseIngredients: [MealIngredient]
     @State private var nutrientsEstimator = MissingNutrientsEstimator()
     @State private var aiAllergens: [String]
+    @State private var triggerFlags: [String]
     @State private var servingUnitOptions: [ServingUnitOption]
     @State private var servingSizeIsKnown: Bool
     @State private var recipeServings = 1
@@ -126,6 +127,7 @@ struct EditFoodEntryView: View {
         self._baseNutrients = State(initialValue: MealMicronutrientSnapshot(from: entry))
         self._baseIngredients = State(initialValue: entry.ingredients)
         self._aiAllergens = State(initialValue: entry.aiAllergens)
+        self._triggerFlags = State(initialValue: entry.triggerFlags)
         self._servingUnitOptions = State(initialValue: normalizedServingUnitOptions)
         self._servingSizeIsKnown = State(initialValue: entry.hasKnownServingSize)
         self._emoji = State(initialValue: entry.emoji)
@@ -313,6 +315,14 @@ struct EditFoodEntryView: View {
                         .listRowBackground(AppColors.appCard)
                     }
 
+                    Section {
+                        TriggerFlagPills(flags: triggerFlags, showsAll: true) { id in
+                            triggerFlags = AutoimmuneTriggers.toggled(triggerFlags, id: id)
+                        }
+                    } header: {
+                        Text("Autoimmune triggers")
+                    }
+                    .listRowBackground(AppColors.appCard)
                     Section("Serving") {
                         ServingUnitEditor(
                             quantityText: $servingSizeText,
@@ -633,6 +643,7 @@ struct EditFoodEntryView: View {
                 baseNutrients = MealMicronutrientSnapshot(from: newAnalysis)
                 baseIngredients = newAnalysis.ingredients
                 aiAllergens = newAnalysis.aiAllergens
+                triggerFlags = newAnalysis.triggerFlags
                 if !didPickEmoji { emoji = newAnalysis.emoji }
                 offersRecalculation = false
                 answeredBy = newAnalysis.answeredBy
@@ -716,7 +727,8 @@ struct EditFoodEntryView: View {
             productMetadata: entry.productMetadata,
             aiAllergens: aiAllergens,
             // Moving the entry to another day keeps it linked to the food that logged it.
-            repeatingFoodID: entry.repeatingFoodID
+            repeatingFoodID: entry.repeatingFoodID,
+            triggerFlags: triggerFlags
         )
         edited.copyNutrients(from: scaledNutrients)
         return edited

@@ -53,6 +53,8 @@ struct calorietrackerApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @State private var foodStore: FoodStore
     @State private var repeatingFoodStore = RepeatingFoodStore()
+    @State private var flareStore = FlareStore()
+    @AppStorage(FlareStore.flareModeKey) private var flareMode = false
     @State private var weightStore = WeightStore()
     @State private var bodyFatStore = BodyFatStore()
     @State private var bodyMeasurementStore = BodyMeasurementStore()
@@ -311,6 +313,8 @@ struct calorietrackerApp: App {
             .environment(cloudBackupService)
             .environment(bluetoothScaleManager)
             .environment(repeatingFoodStore)
+            .environment(flareStore)
+            .foregroundStyle(flareMode ? AppColors.flareText : Color.primary)
     }
 
     var body: some Scene {
@@ -470,9 +474,12 @@ struct calorietrackerApp: App {
             }
             .tint(AppColors.calorie)
             .background(WindowTint(color: AppThemeColor.color(for: appThemeColorRaw).color))
-            .preferredColorScheme(colorScheme)
+            .preferredColorScheme(flareMode ? .dark : colorScheme)
             .onChange(of: appearanceMode, initial: true) { _, mode in
                 AppAppearancePalette.shared.usesGray = mode == "darkGray"
+            }
+            .onChange(of: flareMode, initial: true) { _, on in
+                AppAppearancePalette.shared.usesFlare = on
             }
             .onAppear {
                 guard !SimulatorTestEnvironment.isRunningTests else { return }

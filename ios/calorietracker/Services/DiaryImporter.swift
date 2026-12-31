@@ -422,7 +422,8 @@ enum DiaryImporter {
             productMetadata: old?.productMetadata,
             aiAllergens: old?.aiAllergens ?? [],
             // Only a row that keeps its old entry's id keeps that entry's repeating food.
-            repeatingFoodID: old?.id == id ? old?.repeatingFoodID : nil
+            repeatingFoodID: old?.id == id ? old?.repeatingFoodID : nil,
+            triggerFlags: old?.triggerFlags ?? []
         )
     }
 

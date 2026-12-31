@@ -1012,6 +1012,8 @@ final class VoiceAssistantHarness {
         calendar: Calendar = .current, hostedPlan: Bool = false
     ) {
         defaults = UserDefaults(suiteName: suite)!
+        // Every tab on, like before the lean default bar; tests that hide tabs set their own.
+        defaults.set("", forKey: TabBarSettings.hiddenTabsKey)
         food = FoodStore(observesExternalChanges: false, defaults: defaults, corruptBackupDirectory: corruptBackupDirectory)
         water = WaterStore(defaults: defaults)
         fasting = FastingStore(defaults: defaults)

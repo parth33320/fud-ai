@@ -115,11 +115,11 @@ data class BottomTab(val route: String, val icon: ImageVector, @get:StringRes va
 
 val BottomTabs = listOf(
     BottomTab(FudAIRoutes.HOME, Icons.Rounded.Home, R.string.nav_home),
+    BottomTab(FudAIRoutes.FLARE, Icons.Rounded.MonitorHeart, R.string.nav_flare),
     BottomTab(FudAIRoutes.PROGRESS, TabBarIcons.Bars, R.string.nav_progress),
     BottomTab(FudAIRoutes.COACH, Icons.Rounded.Forum, R.string.nav_coach),
     BottomTab(FudAIRoutes.SETTINGS, Icons.Rounded.Settings, R.string.nav_settings),
-    BottomTab(FudAIRoutes.WORKOUTS, TabBarIcons.Dumbbell, R.string.nav_workouts),
-    BottomTab(FudAIRoutes.FLARE, Icons.Rounded.MonitorHeart, R.string.nav_flare)
+    BottomTab(FudAIRoutes.WORKOUTS, TabBarIcons.Dumbbell, R.string.nav_workouts)
 )
 
 /** The Workouts tab icon for the current mode; Settings > Tab Bar shows the same one. */

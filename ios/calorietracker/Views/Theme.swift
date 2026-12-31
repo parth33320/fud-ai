@@ -187,16 +187,32 @@ enum AppThemeColor: String, CaseIterable, Identifiable {
 final class AppAppearancePalette {
     static let shared = AppAppearancePalette()
     var usesGray = UserDefaults.standard.string(forKey: "appearanceMode") == "darkGray"
+    /// Flare Mode: near-black surfaces, warm off-white text and an amber accent, for light sensitivity.
+    var usesFlare = UserDefaults.standard.bool(forKey: FlareStore.flareModeKey)
 }
 
 enum AppColors {
     // Calorie: Red → Pink
-    static var calorieGradient: [Color] { AppThemeColor.current.gradientColors }
-    static var calorie: Color { AppThemeColor.current.color }
+    static var calorieGradient: [Color] { AppAppearancePalette.shared.usesFlare ? [flareAmber, flareAmber] : AppThemeColor.current.gradientColors }
+    static var calorie: Color { AppAppearancePalette.shared.usesFlare ? flareAmber : AppThemeColor.current.color }
+    /// Flare Mode palette (WCAG AAA): the same values as Android's.
+    static let flareAmber = Color(hex: 0xFFB454)
+    static let flareInk = Color(hex: 0x111111)
+    static let flareText = Color(hex: 0xEFE8D8)
+    static let flareSecondaryText = Color(hex: 0xD2CABA)
+    static let flareOutline = Color(hex: 0x9A9486)
+    static let flareOutlineVariant = Color(hex: 0x5E5A50)
+    static let flareError = Color(hex: 0xFF8A80)
 
     // Background: warm cream in light, system dark in dark
-    static var appBackground: Color { AppAppearancePalette.shared.usesGray ? Color(hex: 0x202124) : Color("appBackground") }
-    static var appCard: Color { AppAppearancePalette.shared.usesGray ? Color(hex: 0x303136) : Color("appCard") }
+    static var appBackground: Color {
+        if AppAppearancePalette.shared.usesFlare { return Color(hex: 0x0A0A0A) }
+        return AppAppearancePalette.shared.usesGray ? Color(hex: 0x202124) : Color("appBackground")
+    }
+    static var appCard: Color {
+        if AppAppearancePalette.shared.usesFlare { return Color(hex: 0x181818) }
+        return AppAppearancePalette.shared.usesGray ? Color(hex: 0x303136) : Color("appCard")
+    }
 }
 
 extension Color {

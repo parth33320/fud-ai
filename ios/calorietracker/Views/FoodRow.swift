@@ -119,6 +119,8 @@ struct FoodRow: View {
             } else {
                 HStack(spacing: 10) { macros[0]; macros[1]; macros[2] }
             }
+            // Tap the row to open the editor, where a flag can be switched on or off.
+            TriggerFlagPills(flags: entry.triggerFlags)
         }
     }
 

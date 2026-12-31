@@ -25,7 +25,7 @@ object FudAIRoutes {
     const val ABOUT = "settings/about"
     const val SUPPORT = "settings/support"
 
-    val bottomTabs = listOf(HOME, PROGRESS, COACH, SETTINGS, WORKOUTS, FLARE)
+    val bottomTabs = listOf(HOME, FLARE, PROGRESS, COACH, SETTINGS, WORKOUTS)
 
     /** Whether [route] is a tab the user hid. Home and Settings are never hidden. */
     fun isHiddenTab(route: String?, hidden: Set<String>): Boolean =

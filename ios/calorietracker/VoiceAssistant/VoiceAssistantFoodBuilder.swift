@@ -85,7 +85,8 @@ enum VoiceAssistantFoodBuilder {
             progressiveMeal: base.progressiveMeal,
             ingredients: base.ingredients.map { $0.scaled(by: factor) },
             productMetadata: base.productMetadata,
-            aiAllergens: base.aiAllergens
+            aiAllergens: base.aiAllergens,
+            triggerFlags: base.triggerFlags
         )
     }
 
@@ -222,7 +223,8 @@ extension FoodEntry {
             productMetadata: productMetadata,
             aiAllergens: aiAllergens,
             // The same entry keeps its repeating food; a copy under a new id is a new entry.
-            repeatingFoodID: (id ?? self.id) == self.id ? repeatingFoodID : nil
+            repeatingFoodID: (id ?? self.id) == self.id ? repeatingFoodID : nil,
+            triggerFlags: triggerFlags
         )
     }
 }

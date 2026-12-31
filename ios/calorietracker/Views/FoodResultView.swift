@@ -21,6 +21,8 @@ struct FoodResultView: View {
     let progressiveMeal: Bool
     let productMetadata: FoodProductMetadata?
     let aiAllergens: [String]
+    /// Autoimmune trigger tags from the AI; the user's edits live in 	riggerFlags.
+    let initialTriggerFlags: [String]
     /// For a single food whose values came from USDA (#762): its description, and the
     /// calories and macros that came with it, so the note goes once any of them is edited.
     let referenceFood: String?
@@ -53,6 +55,7 @@ struct FoodResultView: View {
     @State private var editableFat: Double
     @State private var editableNutrients: MealMicronutrientSnapshot
     @State private var editableIngredients: [MealIngredient]
+    @State private var triggerFlags: [String]
     @State private var nutrientsEstimator = MissingNutrientsEstimator()
     @State private var recipeServings = 1
     @State private var ingredientEditor: IngredientEditorTarget?
@@ -105,6 +108,7 @@ struct FoodResultView: View {
         progressiveMeal: Bool = false,
         productMetadata: FoodProductMetadata? = nil,
         aiAllergens: [String] = [],
+        triggerFlags: [String] = [],
         referenceFood: String? = nil,
         answeredBy: AIProvider? = nil,
         usesSavedBarcodeLabel: Bool = false,
@@ -153,6 +157,8 @@ struct FoodResultView: View {
         self.progressiveMeal = progressiveMeal
         self.productMetadata = productMetadata
         self.aiAllergens = aiAllergens
+        self.initialTriggerFlags = triggerFlags
+        self._triggerFlags = State(initialValue: AutoimmuneTriggers.clean(triggerFlags))
         self.referenceFood = ingredients.isEmpty ? referenceFood : nil
         self.referenceMacros = MealIngredientTotals(
             grams: servingSizeGrams, calories: headerCalories, protein: headerProtein, carbs: headerCarbs, fat: headerFat
@@ -381,6 +387,14 @@ struct FoodResultView: View {
                         .listRowBackground(AppColors.appCard)
                     }
 
+                    Section {
+                        TriggerFlagPills(flags: triggerFlags, showsAll: true) { id in
+                            triggerFlags = AutoimmuneTriggers.toggled(triggerFlags, id: id)
+                        }
+                    } header: {
+                        Text("Autoimmune triggers")
+                    }
+                    .listRowBackground(AppColors.appCard)
                     Section("Serving") {
                         ServingUnitEditor(
                             quantityText: $servingSizeText,
@@ -559,7 +573,8 @@ struct FoodResultView: View {
             progressiveMeal: progressiveMeal,
             ingredients: scaledIngredients,
             productMetadata: productMetadata,
-            aiAllergens: aiAllergens
+            aiAllergens: aiAllergens,
+            triggerFlags: triggerFlags
         )
         entry.copyNutrients(from: scaledNutrients)
         return entry

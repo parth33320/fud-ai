@@ -18,6 +18,8 @@ final class calorietrackerUITests: XCTestCase {
             "--ui-testing", "--ui-testing-reset",
             "-AppleLanguages", "(en)", "-AppleLocale", "en_US",
             "-WorkoutVectorsBaseURL", "none",
+            // Every tab on, so tests can reach Workouts. The default bar hides it (see the launch test).
+            "-hiddenTabs", "",
             // The native first-meal review prompt is outside these local-flow tests.
             "-didPromptReviewAfterFirstLog", "YES",
         ]
