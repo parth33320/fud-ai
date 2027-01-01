@@ -446,7 +446,7 @@ DisposableEffect(lifecycleOwner, vm) {
     // The voice assistant opens a logged food's edit sheet here (open_food_entry).
     val voiceUi by container.voiceAssistant.ui.collectAsState()
     val shortcuts by container.prefs.homeFoodShortcuts.collectAsState(initial = com.apoorvdarshan.calorietracker.models.HomeFoodShortcuts.Default)
-    val hideVoiceShortcut by container.prefs.hideVoiceShortcut.collectAsState(initial = false)
+    val hideVoiceShortcut by container.prefs.hideVoiceShortcut.collectAsState(initial = com.apoorvdarshan.calorietracker.data.DEFAULT_HIDE_VOICE_SHORTCUT)
     val pendingVoiceEntry by container.navigator.pendingFoodEntry.collectAsState()
     LaunchedEffect(pendingVoiceEntry, allEntries) {
         val id = pendingVoiceEntry ?: return@LaunchedEffect

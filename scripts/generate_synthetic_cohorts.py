@@ -25,6 +25,9 @@ def generate_cohort():
                 "name": "Oatmeal with blueberries and walnuts",
                 "calories": 380,
                 "protein_g": 12,
+                "carbs_g": 52,
+                "fat_g": 14,
+                "fiber_g": 8,
                 "trigger_flags": []
             },
             {
@@ -32,6 +35,9 @@ def generate_cohort():
                 "name": "Grilled chicken breast with white rice and steamed broccoli",
                 "calories": 520,
                 "protein_g": 45,
+                "carbs_g": 55,
+                "fat_g": 11,
+                "fiber_g": 4,
                 "trigger_flags": []
             }
         ]
@@ -42,6 +48,9 @@ def generate_cohort():
                 "name": "Roasted tomato and bell pepper gluten-free pasta with olive oil",
                 "calories": 610,
                 "protein_g": 18,
+                "carbs_g": 92,
+                "fat_g": 20,
+                "fiber_g": 7,
                 "trigger_flags": ["NIGHTSHADES"]
             })
         elif day_idx in dairy_safe_days:
@@ -50,6 +59,9 @@ def generate_cohort():
                 "name": "Plain Greek yogurt bowl with sliced banana",
                 "calories": 290,
                 "protein_g": 22,
+                "carbs_g": 38,
+                "fat_g": 5,
+                "fiber_g": 3,
                 "trigger_flags": ["DAIRY"]
             })
         elif day_idx in gluten_safe_days:
@@ -58,6 +70,9 @@ def generate_cohort():
                 "name": "Turkey sandwich on sourdough with lettuce",
                 "calories": 540,
                 "protein_g": 32,
+                "carbs_g": 58,
+                "fat_g": 18,
+                "fiber_g": 4,
                 "trigger_flags": ["GLUTEN"]
             })
         else:
@@ -66,6 +81,9 @@ def generate_cohort():
                 "name": "Baked salmon with quinoa and asparagus",
                 "calories": 580,
                 "protein_g": 42,
+                "carbs_g": 45,
+                "fat_g": 25,
+                "fiber_g": 6,
                 "trigger_flags": []
             })
 

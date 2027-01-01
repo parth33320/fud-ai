@@ -85,11 +85,13 @@ nonisolated struct SyntheticCohort {
                     name: name,
                     calories: calories,
                     protein: protein,
-                    carbs: 0,
-                    fat: 0,
+                    // Older cohort files have no carbs, fat or fiber; they read as 0 / none.
+                    carbs: (meal["carbs_g"] as? NSNumber)?.doubleValue ?? 0,
+                    fat: (meal["fat_g"] as? NSNumber)?.doubleValue ?? 0,
                     timestamp: at,
                     source: .manual,
                     mealType: mealType(at, calendar: calendar),
+                    fiber: (meal["fiber_g"] as? NSNumber)?.doubleValue,
                     triggerFlags: AutoimmuneTriggers.clean((meal["trigger_flags"] as? [String]) ?? [])
                 ))
             }

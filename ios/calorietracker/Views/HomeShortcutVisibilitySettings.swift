@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct HomeShortcutVisibilitySettings: View {
-    @AppStorage("hideVoiceShortcut") private var hideVoiceShortcut = false
+    @AppStorage("hideVoiceShortcut") private var hideVoiceShortcut = true
     @AppStorage("hideBarcodePhoto") private var hideBarcodePhoto = false
 
     var body: some View {

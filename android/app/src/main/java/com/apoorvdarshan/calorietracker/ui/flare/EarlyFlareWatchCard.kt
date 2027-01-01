@@ -17,6 +17,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -54,7 +55,7 @@ fun EarlyFlareWatchCard(container: AppContainer, modifier: Modifier = Modifier) 
     LaunchedEffect(Unit) { runCatching { repo.syncFromHealthConnect() } }
     val prodrome = remember(days) { activeProdrome(days) } ?: return
     Card(
-        modifier = modifier.fillMaxWidth().padding(horizontal = AppLayout.SideMargin, vertical = 6.dp),
+        modifier = modifier.fillMaxWidth().padding(horizontal = AppLayout.SideMargin, vertical = 6.dp).testTag("home.earlyFlareWatch"),
         shape = RoundedCornerShape(AppLayout.CardCorner),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer)
     ) {

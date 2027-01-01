@@ -40,6 +40,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -106,7 +107,7 @@ fun TriggerRadarScreen(container: AppContainer, onBack: () -> Unit) {
     }
 
     LazyColumn(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier.fillMaxWidth().testTag("radar.list"),
         contentPadding = PaddingValues(
             start = AppLayout.SideMargin, end = AppLayout.SideMargin, top = 12.dp, bottom = BottomNavScrollPadding
         ),
@@ -181,7 +182,8 @@ fun TriggerRadarScreen(container: AppContainer, onBack: () -> Unit) {
                     Text(
                         json.take(PREVIEW_CHARS) + if (json.length > PREVIEW_CHARS) "\n... (${json.length} characters in the file)" else "",
                         fontFamily = FontFamily.Monospace,
-                        fontSize = 11.sp
+                        fontSize = 11.sp,
+                        modifier = Modifier.testTag("radar.fhirPreview")
                     )
                 }
             },
@@ -288,7 +290,8 @@ private fun CulpritCard(stats: TriggerAttributionEngine.TriggerStats) {
     val color = verdictColor(stats.verdict, stats.id)
     Card(
         shape = RoundedCornerShape(AppLayout.CardCorner),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        modifier = Modifier.testTag("radar.culprit.${stats.id}")
     ) {
         Column(Modifier.fillMaxWidth().padding(AppLayout.CardPadding), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -319,7 +322,7 @@ private fun LagTimeline(hoursBefore: List<Double>, color: Color) {
     val track = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.10f)
     val window = color.copy(alpha = 0.18f)
     val flareColor = MaterialTheme.colorScheme.error
-    Canvas(Modifier.fillMaxWidth().height(44.dp)) {
+    Canvas(Modifier.fillMaxWidth().height(44.dp).testTag("radar.lagChart")) {
         val barTop = size.height * 0.30f
         val barHeight = size.height * 0.40f
         fun x(hours: Double) = (size.width * (1.0 - hours / 72.0)).toFloat()

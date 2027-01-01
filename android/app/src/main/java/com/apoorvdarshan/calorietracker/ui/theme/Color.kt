@@ -41,18 +41,36 @@ enum class AppThemeColor(
 object AppColors {
     private var activeThemeColor: AppThemeColor = AppThemeColor.FUD_PINK
 
+    private var flareModeOn = false
+
     fun setThemeColor(themeColor: AppThemeColor) {
         activeThemeColor = themeColor
     }
+
+    /**
+     * Flare Mode replaces the theme colour everywhere it is used as the accent: the calorie ring,
+     * macro bars, the selected tab and the add, camera and microphone buttons. The chosen theme
+     * colour is kept and comes back when Flare Mode is turned off.
+     */
+    fun setFlareMode(on: Boolean) {
+        flareModeOn = on
+    }
+
+    val isFlareMode: Boolean
+        get() = flareModeOn
+
+    /** Flare Mode's warm amber accent and the near-black ink drawn on it (WCAG AAA). */
+    val FlareAmber = Color(0xFFFFB454)
+    val FlareInk = Color(0xFF111111)
 
     val ThemeColor: AppThemeColor
         get() = activeThemeColor
 
     val CalorieStart: Color
-        get() = activeThemeColor.start
+        get() = if (flareModeOn) FlareAmber else activeThemeColor.start
 
     val CalorieEnd: Color
-        get() = activeThemeColor.end
+        get() = if (flareModeOn) FlareAmber else activeThemeColor.end
 
     val Calorie: Color
         get() = CalorieStart

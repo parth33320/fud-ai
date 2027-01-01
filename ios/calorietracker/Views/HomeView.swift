@@ -253,7 +253,7 @@ struct HomeView: View {
     /// Observed so + menu edits in Settings refresh Home right away.
     @ObservedSetting(AddMenuConfig.storageKey) private var addMenuConfigData: Data? = nil
     @ObservedSetting(HomeFoodShortcuts.storageKey) private var shortcutRaw = ""
-    @AppStorage("hideVoiceShortcut") private var hideVoiceShortcut = false
+    @AppStorage("hideVoiceShortcut") private var hideVoiceShortcut = true
     @AppStorage("hideBarcodePhoto") private var hideBarcodePhoto = false
     @AppStorage("notificationsEnabled") private var notificationsEnabled = false
     @Environment(ProfileStore.self) private var profileStore

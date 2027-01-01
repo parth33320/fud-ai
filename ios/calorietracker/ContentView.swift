@@ -23,6 +23,7 @@ struct ContentView: View {
     @ObservedSetting(WorkoutTabMode.storageKey) private var workoutTabModeRaw = WorkoutTabMode.defaultMode.rawValue
     @AppStorage(TabBarSettings.hiddenTabsKey) private var hiddenTabsRaw = TabBarSettings.defaultRaw
     @Environment(FlareStore.self) private var flareStore
+    @AppStorage(FlareStore.flareModeKey) private var flareMode = false
     @AppStorage("confirmedStoreUpdateVersion") private var confirmedStoreUpdateVersion = ""
     @AppStorage("readStoreUpdateVersion") private var readStoreUpdateVersion = ""
     private var unreadStoreUpdate: String? {
@@ -60,7 +61,7 @@ struct ContentView: View {
 
     private var appTabs: some View {
         standardTabView
-            .tint(AppThemeColor.color(for: appThemeColorRaw).color)
+            .tint(flareMode ? AppColors.flareAmber : AppThemeColor.color(for: appThemeColorRaw).color)
             .background(VoiceAssistantWindowInstaller(controller: voiceAssistant))
             .task {
                 attachVoiceAssistant()

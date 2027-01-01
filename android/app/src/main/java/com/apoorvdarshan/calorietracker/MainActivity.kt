@@ -412,6 +412,7 @@ open class MainActivity : AppCompatActivity() {
                 CompositionLocalProvider(
                     LocalEnergyUnit provides energyUnit,
                     LocalNutrientColors provides nutrientColors,
+                    com.apoorvdarshan.calorietracker.ui.theme.LocalFlareMode provides flareMode,
                     LocalHapticFeedback provides appHaptics
                 ) {
                     Surface(

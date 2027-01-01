@@ -20,6 +20,8 @@ final class calorietrackerUITests: XCTestCase {
             "-WorkoutVectorsBaseURL", "none",
             // Every tab on, so tests can reach Workouts. The default bar hides it (see the launch test).
             "-hiddenTabs", "",
+            // The floating voice mascot is hidden by default; these tests use it.
+            "-hideVoiceShortcut", "NO",
             // The native first-meal review prompt is outside these local-flow tests.
             "-didPromptReviewAfterFirstLog", "YES",
         ]

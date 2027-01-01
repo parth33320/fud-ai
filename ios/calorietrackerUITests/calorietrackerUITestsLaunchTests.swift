@@ -12,6 +12,8 @@ final class calorietrackerUITestsLaunchTests: XCTestCase {
             "--ui-testing", "--ui-testing-reset", "--ui-testing-onboarded",
             "-AppleLanguages", "(en)", "-AppleLocale", "en_US",
             "-WorkoutVectorsBaseURL", "none",
+            // The floating voice mascot is hidden by default; this test checks it.
+            "-hideVoiceShortcut", "NO",
         ]
         app.launch()
 
