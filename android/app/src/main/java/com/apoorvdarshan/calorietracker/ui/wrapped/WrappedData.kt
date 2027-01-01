@@ -109,7 +109,8 @@ object WrappedLoader {
             hidden = saved.hidden,
             completed = saved.completed,
             nextFollowUpStep = WrappedFollowUp.nextStep(saved.followUpStep, saved.asked),
-            knownEligible = saved.eligible
+            knownEligible = saved.eligible,
+            launchPromptsEnabled = saved.launchPromptsEnabled
         )
         return when (plan) {
             WrappedLaunchPlan.Plan.Nothing -> WrappedLaunchStep.None

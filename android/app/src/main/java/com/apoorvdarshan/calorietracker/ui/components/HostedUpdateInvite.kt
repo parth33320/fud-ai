@@ -69,6 +69,8 @@ internal fun HostedUpdateInviteHost(
 
 private suspend fun shouldShowHostedUpdateInvite(container: AppContainer, isSafeToPresent: () -> Boolean): Boolean {
     val prefs = container.prefs
+    // Launch pop-ups off (the default, see LaunchPrompts): the invite never opens by itself.
+    if (!prefs.launchPromptsEnabled.first()) return false
     if (!isSafeToPresent() || !prefs.hasCompletedOnboarding.first() ||
         prefs.hasSeenHostedUpsellPrompt.first()
     ) return false

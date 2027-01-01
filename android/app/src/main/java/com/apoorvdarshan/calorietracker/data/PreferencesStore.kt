@@ -53,6 +53,7 @@ import com.apoorvdarshan.calorietracker.models.UpdateAsk
 import com.apoorvdarshan.calorietracker.models.UserProfile
 import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
 import com.apoorvdarshan.calorietracker.models.DailyBiometrics
+import com.apoorvdarshan.calorietracker.models.LaunchPrompts
 import com.apoorvdarshan.calorietracker.models.PromisEntry
 import com.apoorvdarshan.calorietracker.models.Rapid3Entry
 import com.apoorvdarshan.calorietracker.models.SymptomCheckIn
@@ -212,7 +213,9 @@ internal data class StartupPreferences(
     val hideVoiceShortcut: Boolean,
     val voiceMascots: VoiceMascotPreferences,
     val aiAccessMode: AiAccessMode,
-    val dayStartMinutes: Int
+    val dayStartMinutes: Int,
+    /** [LaunchPrompts]; read here so the welcome video is decided before the first frame. */
+    val launchPromptsEnabled: Boolean = LaunchPrompts.DEFAULT_ENABLED
 )
 
 /**
@@ -385,7 +388,8 @@ class PreferencesStore(
             hideVoiceShortcut = prefs[hideVoiceShortcutKey] ?: false,
             voiceMascots = VoiceMascotPreferences.decode(prefs[Keys.VOICE_MASCOTS]),
             aiAccessMode = AiAccessMode.fromStorage(prefs[Keys.AI_ACCESS_MODE]),
-            dayStartMinutes = DiaryDay.checked(prefs[Keys.DAY_START] ?: 0)
+            dayStartMinutes = DiaryDay.checked(prefs[Keys.DAY_START] ?: 0),
+            launchPromptsEnabled = LaunchPrompts.enabled(prefs[Keys.LAUNCH_PROMPTS_ENABLED])
         )
     }
 
@@ -449,6 +453,9 @@ class PreferencesStore(
      * Wrapped hidden for good, from the Progress banner's (x) or the Settings switch: no banner,
      * no automatic showing and no notification. Turning the switch back on brings the banner back.
      */
+    /** See [LaunchPrompts]: off unless the user turned it on. */
+    val launchPromptsEnabled: Flow<Boolean> = ds.data.map { LaunchPrompts.enabled(it[Keys.LAUNCH_PROMPTS_ENABLED]) }
+    suspend fun setLaunchPromptsEnabled(v: Boolean) { ds.edit { it[Keys.LAUNCH_PROMPTS_ENABLED] = v } }
     val wrapped2026Hidden: Flow<Boolean> = ds.data.map { it[Keys.WRAPPED_2026_HIDDEN] ?: false }
     suspend fun setWrapped2026Hidden(v: Boolean) { ds.edit { it[Keys.WRAPPED_2026_HIDDEN] = v } }
 
@@ -459,7 +466,9 @@ class PreferencesStore(
         val completed: Boolean,
         val followUpStep: Int,
         val asked: Set<UpdateAsk>,
-        val eligible: Boolean?
+        val eligible: Boolean?,
+        /** [LaunchPrompts]: off keeps Wrapped and its pop-ups from opening by themselves. */
+        val launchPromptsEnabled: Boolean = LaunchPrompts.DEFAULT_ENABLED
     )
 
     suspend fun wrapped2026LaunchPrefs(): Wrapped2026LaunchPrefs = ds.data.first().let {
@@ -469,7 +478,8 @@ class PreferencesStore(
             completed = it[Keys.WRAPPED_2026_COMPLETED] ?: false,
             followUpStep = it[Keys.WRAPPED_2026_FOLLOW_UP_STEP] ?: 0,
             asked = it.updateAsksMade(),
-            eligible = it[Keys.WRAPPED_2026_ELIGIBLE]
+            eligible = it[Keys.WRAPPED_2026_ELIGIBLE],
+            launchPromptsEnabled = LaunchPrompts.enabled(it[Keys.LAUNCH_PROMPTS_ENABLED])
         )
     }
 
@@ -2343,6 +2353,7 @@ class PreferencesStore(
         val RAPID3_ENTRIES = stringPreferencesKey("rapid3Entries")
         val PROMIS_ENTRIES = stringPreferencesKey("promisEntries")
         val BIOMETRIC_DAYS = stringPreferencesKey("biometricDays")
+        val LAUNCH_PROMPTS_ENABLED = booleanPreferencesKey(LaunchPrompts.STORAGE_KEY)
         val ELIMINATION_TEST = stringPreferencesKey("eliminationTest")
         val AUTOIMMUNE_CONDITION = stringPreferencesKey("autoimmuneCondition")
         val FLARE_MODE = booleanPreferencesKey("flareMode")

@@ -22,7 +22,7 @@ struct calorietrackerApp: App {
     @State private var showMascotCafe = PostUpdatePrompts.shouldInviteToMascotCafe(
         onboarded: UserDefaults.standard.bool(forKey: "hasCompletedOnboarding"),
         seen: UserDefaults.standard.bool(forKey: PostUpdatePrompts.mascotCafeSeenKey)
-    ) && !SimulatorTestEnvironment.isRunningTests
+    ) && LaunchPrompts.isEnabled() && !SimulatorTestEnvironment.isRunningTests
     @AppStorage(PostUpdatePrompts.outsideWorkoutsSeenKey) private var outsideWorkoutsSeen = false
     @State private var showOutsideWorkoutsIntro = false
     @AppStorage(PostUpdatePrompts.homeDeficitSeenKey) private var homeDeficitSeen = false
@@ -148,6 +148,9 @@ struct calorietrackerApp: App {
             wrappedPresentation = wrapped
             return
         }
+        // Launch pop-ups off (the default, see LaunchPrompts): none of the introductions or offers
+        // below open by themselves. Their "seen" state stays as it is.
+        guard LaunchPrompts.isEnabled() else { return }
         // The workouts are read in full when StrengthWorkoutStore is created, like the diary.
         let outsideWorkouts = PostUpdatePrompts.outsideWorkoutsOffer(
             seen: outsideWorkoutsSeen,
@@ -196,7 +199,8 @@ struct calorietrackerApp: App {
             eligible: WrappedSeason.isEligible(onboarded: hasCompletedOnboarding, loggedDays: loggedDays),
             hidden: WrappedSeason.isHidden,
             completed: completed,
-            hasPendingFollowUps: hasPending
+            hasPendingFollowUps: hasPending,
+            launchPromptsEnabled: LaunchPrompts.isEnabled()
         ) else { return nil }
         return wrappedPresentation(mode: mode, now: now, calendar: calendar)
     }
@@ -237,7 +241,8 @@ struct calorietrackerApp: App {
         let loggedDays = WrappedStats.loggedDays(foods: foodStore.loggedEntries.map(\.timestamp), now: now, calendar: .current)
         let eligible = WrappedSeason.isEligible(onboarded: hasCompletedOnboarding, loggedDays: loggedDays)
         let completed = UserDefaults.standard.bool(forKey: WrappedSeason.completedKey)
-        let hidden = WrappedSeason.isHidden
+        // Launch pop-ups off: no "Wrapped is ready" notification either, so it is cancelled.
+        let hidden = WrappedSeason.isHidden || !LaunchPrompts.isEnabled()
         Task { await WrappedNotification.refresh(eligible: eligible, completed: completed, hidden: hidden, now: now) }
     }
 

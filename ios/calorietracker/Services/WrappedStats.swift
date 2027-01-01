@@ -125,10 +125,13 @@ enum WrappedLaunchRules {
 
     /// The launch showing for the diary as loaded: the whole story until Close, then only
     /// the follow-ups a killed app left unfinished.
+    /// With launch pop-ups off (LaunchPrompts, the default) neither the story nor its
+    /// follow-ups open by themselves.
     static func automaticMode(
-        inSeason: Bool, eligible: Bool, hidden: Bool, completed: Bool, hasPendingFollowUps: Bool
+        inSeason: Bool, eligible: Bool, hidden: Bool, completed: Bool, hasPendingFollowUps: Bool,
+        launchPromptsEnabled: Bool = LaunchPrompts.defaultEnabled
     ) -> WrappedPresentation.Mode? {
-        guard inSeason, eligible, !hidden else { return nil }
+        guard launchPromptsEnabled, inSeason, eligible, !hidden else { return nil }
         if !completed { return .automatic }
         return hasPendingFollowUps ? .followUpsOnly : nil
     }

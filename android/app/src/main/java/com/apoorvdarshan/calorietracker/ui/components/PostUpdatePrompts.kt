@@ -87,6 +87,13 @@ object PostUpdatePromptRules {
      */
     fun mascotCafeSeen(saved: Boolean, startsOnboarding: Boolean): Boolean = saved || startsOnboarding
 
+    /**
+     * Whether the welcome video plays on this launch. Unlike [mascotCafeSeen] this is not saved:
+     * with launch pop-ups off ([com.apoorvdarshan.calorietracker.models.LaunchPrompts]) it is only
+     * skipped, so turning them on later still shows it once.
+     */
+    fun showsMascotCafe(seen: Boolean, launchPromptsEnabled: Boolean): Boolean = !seen && launchPromptsEnabled
+
     /** What happens when the turn of the "I work out outside Fud AI" offer comes. */
     enum class OutsideWorkouts {
         SHOW,
@@ -284,10 +291,11 @@ fun PostUpdatePromptsHost(
             taskLaunch = !wrappedLaunchAllowed,
             onboarded = prefs.hasCompletedOnboarding.first(),
             interruptible = canInterrupt() && !container.analyzingFood.value,
-            onScreen = onScreen()
+            onScreen = onScreen(),
+            launchPromptsEnabled = prefs.launchPromptsEnabled.first()
         )
         when (decision) {
-            WrappedLaunchGate.Decision.ALREADY_SHOWING -> wrappedCheckedLaunch = launchId
+            WrappedLaunchGate.Decision.ALREADY_SHOWING, WrappedLaunchGate.Decision.SUPPRESSED -> wrappedCheckedLaunch = launchId
             WrappedLaunchGate.Decision.CHECK -> {
                 val step = WrappedLoader.launchStep(container)
                 // Something took the screen while the year was read (food analysis included): the
@@ -389,6 +397,9 @@ fun PostUpdatePromptsHost(
         // Let the first frame settle before interrupting.
         delay(2_500)
         if (!prefs.hasCompletedOnboarding.first()) return@LaunchedEffect
+        // Launch pop-ups off (the default, see LaunchPrompts): none of the introductions, offers
+        // or developer pop-ups below open by themselves. Their "seen" state stays as it is.
+        if (!prefs.launchPromptsEnabled.first()) return@LaunchedEffect
         // Wrapped first, alone on its launch: when it (or its pop-ups) is due, the check
         // above opens it and nothing else here shows.
         if (WrappedLoader.launchStep(container) != WrappedLaunchStep.None) return@LaunchedEffect
@@ -513,6 +524,8 @@ fun PostUpdatePromptsHost(
                     // Done only now, so a killed app shows the stories again next launch.
                     prefs.setWrapped2026Completed(true)
                     WrappedNotifications.onCompleted(context)
+                    // The "Follow Fud AI", support, plans and rating pop-ups only with launch pop-ups on.
+                    if (!prefs.launchPromptsEnabled.first()) return@launch
                     val step = WrappedFollowUp.nextStep(prefs.wrapped2026FollowUpStep.first(), prefs.updateAsksMade())
                     if (step != null) {
                         delay(350)

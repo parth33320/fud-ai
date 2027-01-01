@@ -1,5 +1,7 @@
 package com.apoorvdarshan.calorietracker.services.wrapped
 
+import com.apoorvdarshan.calorietracker.models.LaunchPrompts
+
 /**
  * Whether a launch of the app looks for Wrapped (shared/wrapped/README.md: it opens by itself
  * on app launch, before every other launch pop-up, and not over a voice or shortcut launch).
@@ -20,7 +22,9 @@ object WrappedLaunchGate {
         /** Not on this launch; the next launch looks again. */
         NEXT_LAUNCH,
         /** This launch has already looked. */
-        DONE
+        DONE,
+        /** Launch pop-ups are off ([LaunchPrompts]): Wrapped never opens by itself. */
+        SUPPRESSED
     }
 
     fun decide(
@@ -29,10 +33,13 @@ object WrappedLaunchGate {
         taskLaunch: Boolean,
         onboarded: Boolean,
         interruptible: Boolean,
-        onScreen: Boolean
+        onScreen: Boolean,
+        /** [LaunchPrompts]: off by default, so the app opens without Wrapped. */
+        launchPromptsEnabled: Boolean = LaunchPrompts.DEFAULT_ENABLED
     ): Decision = when {
         launchId == checkedLaunchId -> Decision.DONE
         onScreen -> Decision.ALREADY_SHOWING
+        !launchPromptsEnabled -> Decision.SUPPRESSED
         taskLaunch || !onboarded || !interruptible -> Decision.NEXT_LAUNCH
         else -> Decision.CHECK
     }
