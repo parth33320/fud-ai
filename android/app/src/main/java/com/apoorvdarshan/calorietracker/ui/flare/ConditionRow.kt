@@ -30,6 +30,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -53,7 +54,8 @@ internal fun ConditionRow(condition: AutoimmuneCondition?, target: Dp, onPick: (
     Card(
         shape = RoundedCornerShape(AppLayout.CardCorner),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = if (condition != null) BorderStroke(1.5.dp, accent) else null
+        border = if (condition != null) BorderStroke(1.5.dp, accent) else null,
+        modifier = Modifier.testTag("flare.condition")
     ) {
         Row(
             Modifier.fillMaxWidth().padding(horizontal = AppLayout.CardPadding, vertical = 10.dp),
@@ -81,7 +83,8 @@ internal fun ConditionRow(condition: AutoimmuneCondition?, target: Dp, onPick: (
             }
             OutlinedButton(
                 onClick = { picking = true },
-                modifier = Modifier.heightIn(min = target).semantics { contentDescription = "Change condition" },
+                modifier = Modifier.heightIn(min = target).testTag("flare.condition.change")
+                    .semantics { contentDescription = "Change condition" },
                 border = BorderStroke(1.dp, accent)
             ) { Text("Change", color = accent) }
         }
@@ -112,6 +115,7 @@ private fun ConditionPicker(
                         Modifier
                             .fillMaxWidth()
                             .heightIn(min = 48.dp)
+                            .testTag("flare.condition.option.${option.storageKey}")
                             .selectable(selected = chosen, role = Role.RadioButton) { onPick(option) }
                             .padding(vertical = 4.dp),
                         verticalAlignment = Alignment.CenterVertically

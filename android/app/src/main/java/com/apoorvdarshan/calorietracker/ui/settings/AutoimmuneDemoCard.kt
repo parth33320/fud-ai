@@ -14,6 +14,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import com.apoorvdarshan.calorietracker.AppContainer
 import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
@@ -33,6 +34,8 @@ import java.time.format.FormatStyle
 internal fun AutoimmuneDemoCard(container: AppContainer, scope: CoroutineScope) {
     var busy by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<String?>(null) }
+    /** The result of the last Reset, until the next Load. */
+    var notice by remember { mutableStateOf<String?>(null) }
     val checkIns by container.symptomRepository.checkIns.collectAsState(initial = emptyList())
     val hiddenTabs by container.prefs.hiddenTabs.collectAsState(initial = TabBarSettings.DefaultHidden)
     val condition by container.symptomRepository.condition.collectAsState(initial = null)
@@ -45,6 +48,7 @@ internal fun AutoimmuneDemoCard(container: AppContainer, scope: CoroutineScope) 
         SettingsActionRow("Load 30-Day Synthetic Patient Cohort", Icons.Outlined.Science, busy = busy, enabled = !busy) {
             busy = true
             scope.launch {
+                notice = null
                 error = runCatching { container.demoData.load() }.exceptionOrNull()?.let { "Could not load the cohort: ${it.message}" }
                 busy = false
             }
@@ -52,11 +56,12 @@ internal fun AutoimmuneDemoCard(container: AppContainer, scope: CoroutineScope) 
         Text(
             when {
                 error != null -> error!!
+                notice != null && loaded == null -> notice!!
                 loaded != null -> "Loaded: ${loaded.first} days ending ${dateText.format(loaded.second)}" +
                     " · ${(condition ?: AutoimmuneCondition.RHEUMATOID_ARTHRITIS).label}"
                 else -> "Not loaded"
             },
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp).testTag("settings.demo.summary"),
             style = MaterialTheme.typography.bodyMedium,
             color = if (error != null) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant
         )
@@ -72,6 +77,7 @@ internal fun AutoimmuneDemoCard(container: AppContainer, scope: CoroutineScope) 
             busy = true
             scope.launch {
                 error = runCatching { container.demoData.reset() }.exceptionOrNull()?.let { "Could not reset: ${it.message}" }
+                if (error == null) notice = "Demo data removed."
                 busy = false
             }
         }

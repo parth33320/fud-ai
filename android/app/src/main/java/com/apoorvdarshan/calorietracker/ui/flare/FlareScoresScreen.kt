@@ -38,6 +38,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -139,7 +140,7 @@ private fun FlareScoresMain(container: AppContainer, onOpenRadar: () -> Unit) {
     }
 
     LazyColumn(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier.fillMaxWidth().testTag("flare.list"),
         contentPadding = PaddingValues(
             start = AppLayout.SideMargin, end = AppLayout.SideMargin, top = 12.dp, bottom = BottomNavScrollPadding
         ),
@@ -326,7 +327,7 @@ private fun Rapid3Card(history: List<Rapid3Entry>, target: Dp, onSave: (Rapid3En
                             selected = items[index] == answer,
                             onClick = { items[index] = answer },
                             label = { Text("$answer", fontSize = 16.sp) },
-                            modifier = Modifier.weight(1f).heightIn(min = target)
+                            modifier = Modifier.weight(1f).heightIn(min = target).testTag("rapid3.item.$index.$answer")
                         )
                     }
                 }
@@ -366,7 +367,7 @@ private fun PromisCard(history: List<PromisEntry>, target: Dp, onSave: (PromisEn
                 val before = previous?.tScores?.get(domain.name)
                 val change = before?.let { Promis29.worsening(domain, it, t) }
                 val flagged = before != null && Promis29.isMeaningfulWorsening(domain, before, t)
-                Row(Modifier.fillMaxWidth()) {
+                Row(Modifier.fillMaxWidth().testTag("promis.t.${domain.name}")) {
                     Text(domain.label, Modifier.weight(1f))
                     Text(
                         "T $t" + if (flagged) "  worse by ${"%.1f".format(change)}: meaningful" else "",
@@ -399,7 +400,7 @@ private fun PromisCard(history: List<PromisEntry>, target: Dp, onSave: (PromisEn
                                 selected = answers[domain to index] == answer,
                                 onClick = { answers[domain to index] = answer },
                                 label = { Text("$answer", fontSize = 16.sp) },
-                                modifier = Modifier.weight(1f).heightIn(min = target)
+                                modifier = Modifier.weight(1f).heightIn(min = target).testTag("promis.${domain.name}.$index.$answer")
                             )
                         }
                     }
