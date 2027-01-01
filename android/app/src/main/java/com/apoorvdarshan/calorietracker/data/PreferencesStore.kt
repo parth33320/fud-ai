@@ -52,6 +52,7 @@ import com.apoorvdarshan.calorietracker.models.SpeechProvider
 import com.apoorvdarshan.calorietracker.models.UpdateAsk
 import com.apoorvdarshan.calorietracker.models.UserProfile
 import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
+import com.apoorvdarshan.calorietracker.models.BaselineExtras
 import com.apoorvdarshan.calorietracker.models.DailyBiometrics
 import com.apoorvdarshan.calorietracker.models.LaunchPrompts
 import com.apoorvdarshan.calorietracker.models.PromisEntry
@@ -222,6 +223,12 @@ internal data class StartupPreferences(
  * DataStore key of the Bluetooth scale chosen on this phone. Named here because the Drive
  * backup leaves it out by name.
  */
+/**
+ * The floating mascot above the add button is hidden until the user turns it on (Settings > App
+ * Settings), so it never covers food rows or macro bars. The voice assistant itself stays available.
+ */
+const val DEFAULT_HIDE_VOICE_SHORTCUT = true
+
 const val BLUETOOTH_SCALE_PAIRED_KEY = "bluetoothScalePairedScale"
 
 /** The same for the last kitchen scale used. */
@@ -385,7 +392,7 @@ class PreferencesStore(
             energyUnit = EnergyUnit.fromStorage(prefs[Keys.ENERGY_UNIT]),
             profile = if (startOnboarding) null else decodeProfile(prefs[Keys.USER_PROFILE]),
             hiddenTabs = TabBarSettings.decode(prefs[Keys.HIDDEN_TABS]),
-            hideVoiceShortcut = prefs[hideVoiceShortcutKey] ?: false,
+            hideVoiceShortcut = prefs[hideVoiceShortcutKey] ?: DEFAULT_HIDE_VOICE_SHORTCUT,
             voiceMascots = VoiceMascotPreferences.decode(prefs[Keys.VOICE_MASCOTS]),
             aiAccessMode = AiAccessMode.fromStorage(prefs[Keys.AI_ACCESS_MODE]),
             dayStartMinutes = DiaryDay.checked(prefs[Keys.DAY_START] ?: 0),
@@ -453,6 +460,13 @@ class PreferencesStore(
      * Wrapped hidden for good, from the Progress banner's (x) or the Settings switch: no banner,
      * no automatic showing and no notification. Turning the switch back on brings the banner back.
      */
+    /** See [BaselineExtras]: whether the switch itself is on (the pages also show with launch pop-ups on). */
+    val showBaselineExtras: Flow<Boolean> = ds.data.map { it[Keys.SHOW_BASELINE_EXTRAS] ?: BaselineExtras.DEFAULT_SHOWN }
+    suspend fun setShowBaselineExtras(v: Boolean) { ds.edit { it[Keys.SHOW_BASELINE_EXTRAS] = v } }
+    /** The ChatGPT, Computer and Support pages in Settings: see [BaselineExtras]. */
+    val baselineExtrasShown: Flow<Boolean> = ds.data.map {
+        BaselineExtras.shown(it[Keys.SHOW_BASELINE_EXTRAS], LaunchPrompts.enabled(it[Keys.LAUNCH_PROMPTS_ENABLED]))
+    }
     /** See [LaunchPrompts]: off unless the user turned it on. */
     val launchPromptsEnabled: Flow<Boolean> = ds.data.map { LaunchPrompts.enabled(it[Keys.LAUNCH_PROMPTS_ENABLED]) }
     suspend fun setLaunchPromptsEnabled(v: Boolean) { ds.edit { it[Keys.LAUNCH_PROMPTS_ENABLED] = v } }
@@ -1276,7 +1290,7 @@ class PreferencesStore(
 
     private val hideVoiceShortcutKey = booleanPreferencesKey("hideVoiceShortcut")
     private val hideBarcodePhotoKey = booleanPreferencesKey("hideBarcodePhoto")
-    val hideVoiceShortcut: Flow<Boolean> = ds.data.map { it[hideVoiceShortcutKey] ?: false }
+    val hideVoiceShortcut: Flow<Boolean> = ds.data.map { it[hideVoiceShortcutKey] ?: DEFAULT_HIDE_VOICE_SHORTCUT }
     val hideBarcodePhoto: Flow<Boolean> = ds.data.map { it[hideBarcodePhotoKey] ?: false }
     suspend fun setHideVoiceShortcut(hidden: Boolean) { ds.edit { it[hideVoiceShortcutKey] = hidden } }
     suspend fun setHideBarcodePhoto(hidden: Boolean) { ds.edit { it[hideBarcodePhotoKey] = hidden } }
@@ -2354,6 +2368,7 @@ class PreferencesStore(
         val PROMIS_ENTRIES = stringPreferencesKey("promisEntries")
         val BIOMETRIC_DAYS = stringPreferencesKey("biometricDays")
         val LAUNCH_PROMPTS_ENABLED = booleanPreferencesKey(LaunchPrompts.STORAGE_KEY)
+        val SHOW_BASELINE_EXTRAS = booleanPreferencesKey(BaselineExtras.STORAGE_KEY)
         val ELIMINATION_TEST = stringPreferencesKey("eliminationTest")
         val AUTOIMMUNE_CONDITION = stringPreferencesKey("autoimmuneCondition")
         val FLARE_MODE = booleanPreferencesKey("flareMode")

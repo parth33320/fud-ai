@@ -217,7 +217,7 @@ internal fun WorkoutDiaryScreen(
     }
     val heightUnit by container.prefs.heightUnit.collectAsState(initial = "cm")
     val voiceUi by container.voiceAssistant.ui.collectAsState()
-    val hideVoiceShortcut by container.prefs.hideVoiceShortcut.collectAsState(initial = false)
+    val hideVoiceShortcut by container.prefs.hideVoiceShortcut.collectAsState(initial = com.apoorvdarshan.calorietracker.data.DEFAULT_HIDE_VOICE_SHORTCUT)
     val listState = rememberLazyListState()
     val focusManager = LocalFocusManager.current
     val keyboard = LocalSoftwareKeyboardController.current

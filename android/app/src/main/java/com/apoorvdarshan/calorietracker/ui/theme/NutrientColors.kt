@@ -54,7 +54,9 @@ val LocalNutrientColors = staticCompositionLocalOf { NutrientColors.None }
 /** The colour of this nutrient's bars, icons and accents. Calories and water have their own. */
 @Composable
 fun nutrientColor(nutrient: HomeTopNutrient): Color =
-    LocalNutrientColors.current.of(nutrient, AppColors.ThemeColor).start
+    // Flare Mode: one amber accent, not the colours chosen for each nutrient.
+    if (LocalFlareMode.current) AppColors.CalorieStart
+    else LocalNutrientColors.current.of(nutrient, AppColors.ThemeColor).start
 
 /** Mono- and polyunsaturated fat can't be chosen, so they keep the Theme Color. */
 @Composable

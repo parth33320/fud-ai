@@ -50,6 +50,8 @@ final class NutrientPalette {
 extension AppColors {
     /// The color of one nutrient's bar, ring or icon. Nil is a nutrient without a color of its own.
     static func nutrient(_ nutrient: HomeTopNutrient?) -> Color {
-        nutrient.flatMap { NutrientPalette.shared.colors[$0] }?.color ?? calorie
+        // Flare Mode: one amber accent, not the colours chosen for each nutrient.
+        if AppAppearancePalette.shared.usesFlare { return calorie }
+        return nutrient.flatMap { NutrientPalette.shared.colors[$0] }?.color ?? calorie
     }
 }

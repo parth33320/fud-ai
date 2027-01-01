@@ -95,6 +95,12 @@ private fun flareColors() = darkColorScheme(
     errorContainer = Color(0xFF4A1E1C),
     onErrorContainer = Color(0xFFEFE8D8)
 ).withoutPurple()
+/**
+ * Flare Mode on or off, provided at the root. Static on purpose: changing it recomposes the whole
+ * screen, so everything that reads the accent from [AppColors] picks up the amber at once.
+ */
+val LocalFlareMode = androidx.compose.runtime.staticCompositionLocalOf { false }
+
 @Composable
 fun FudAITheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
@@ -104,6 +110,7 @@ fun FudAITheme(
     content: @Composable () -> Unit
 ) {
     AppColors.setThemeColor(themeColor)
+    AppColors.setFlareMode(flareMode)
     val colorScheme = when {
         flareMode -> flareColors()
         darkTheme -> darkColors(themeColor, grayDarkTheme)

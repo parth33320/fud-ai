@@ -51,6 +51,17 @@ data class SyntheticCohort(
         const val ASSET_NAME = "synthetic_patient_cohort.json"
         private const val CHECK_IN_TIME_HOUR = 8
 
+        /**
+         * What the demo check-ins currently stored cover: how many days and the last day, or null
+         * when none are. Reads only the fixed ids, so it needs no asset read.
+         */
+        fun loadedSummary(checkIns: List<SymptomCheckIn>, zone: ZoneId = ZoneId.systemDefault(), maxDays: Int = 366): Pair<Int, LocalDate>? {
+            val ids = (1..maxDays).mapTo(HashSet()) { id("checkin", it) }
+            val demo = checkIns.filter { it.id in ids }
+            val last = demo.maxOfOrNull { it.timestamp } ?: return null
+            return demo.size to last.atZone(zone).toLocalDate()
+        }
+
         /** Ids come from the day and slot, never from the date, so loading twice replaces rather than duplicates. */
         private fun id(kind: String, day: Int, slot: Int = 0): UUID =
             UUID.nameUUIDFromBytes("fudai-demo-$kind-$day-$slot".toByteArray())
@@ -91,8 +102,10 @@ data class SyntheticCohort(
                         name = m.getValue("name").jsonPrimitive.content,
                         calories = m.getValue("calories").jsonPrimitive.int,
                         protein = m.getValue("protein_g").jsonPrimitive.double,
-                        carbs = 0.0,
-                        fat = 0.0,
+                        // Older cohort files have no carbs, fat or fiber; they read as 0 / none.
+                        carbs = m["carbs_g"]?.jsonPrimitive?.double ?: 0.0,
+                        fat = m["fat_g"]?.jsonPrimitive?.double ?: 0.0,
+                        fiber = m["fiber_g"]?.jsonPrimitive?.double,
                         timestamp = at,
                         source = FoodSource.MANUAL,
                         mealType = mealTypeAt(at.atZone(zone).toLocalTime()),

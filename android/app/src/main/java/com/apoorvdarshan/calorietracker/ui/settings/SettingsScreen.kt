@@ -228,7 +228,7 @@ fun SettingsScreen(
     val hydrationSync by container.prefs.hydrationSyncEnabled.collectAsState(initial = false)
     val waterImportStart by container.prefs.healthWaterImportStart.collectAsState(initial = null)
     val geminiTimeout by container.prefs.geminiTimeoutSeconds.collectAsState(initial = 0)
-    val hideVoiceShortcut by container.prefs.hideVoiceShortcut.collectAsState(initial = false)
+    val hideVoiceShortcut by container.prefs.hideVoiceShortcut.collectAsState(initial = com.apoorvdarshan.calorietracker.data.DEFAULT_HIDE_VOICE_SHORTCUT)
     val hapticsEnabled by container.hapticsEnabled.collectAsState()
     val hideBarcodePhoto by container.prefs.hideBarcodePhoto.collectAsState(initial = false)
     val importReadFailedMessage = stringResource(R.string.import_read_failed)
@@ -571,9 +571,15 @@ fun SettingsScreen(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 SettingsSearchBar(query) { query = it }
+                val extrasShown by container.prefs.baselineExtrasShown.collectAsState(initial = false)
+                val hiddenTabs by container.prefs.hiddenTabs.collectAsState(initial = com.apoorvdarshan.calorietracker.models.TabBarSettings.DefaultHidden)
                 SettingsCategoryHub(
                     hasUnreadUpdate = unreadUpdate != null,
                     query = query,
+                    hidden = SettingsCategory.hidden(
+                        extrasShown = extrasShown,
+                        workoutsTabShown = com.apoorvdarshan.calorietracker.ui.navigation.FudAIRoutes.WORKOUTS !in hiddenTabs
+                    ),
                     modifier = Modifier.fillMaxSize().verticalScroll(settingsHomeScrollState)
                         .padding(bottom = BottomNavScrollPadding)
                 ) { category, target ->
@@ -794,7 +800,11 @@ fun SettingsScreen(
             }
 
             if (selectedCategory == SettingsCategory.DATA_MANAGEMENT) {
-            WeightStudySettings(container.weightStudy, ui.profile)
+            // First on the page, so a demo can be loaded in one tap.
+            AutoimmuneDemoCard(container, settingsScope)
+            // The study's sharing switch is an upstream extra: hidden unless Show baseline extras is on.
+            val studyExtrasShown by container.prefs.baselineExtrasShown.collectAsState(initial = false)
+            if (studyExtrasShown) WeightStudySettings(container.weightStudy, ui.profile)
             SectionCard(footer = stringResource(R.string.cloud_backup_footer)) {
                 ToggleRow(
                     label = stringResource(R.string.cloud_backup_title),
@@ -894,31 +904,8 @@ fun SettingsScreen(
                     showDeleteDialog = true
                 }
             }
-            var demoBusy by remember { mutableStateOf(false) }
-            var demoStatus by remember { mutableStateOf<String?>(null) }
-            SectionCard(
-                title = "Autoimmune demo data",
-                footer = demoStatus ?: "Adds 30 days of meals, watch data, check-ins and scores that end today. Reset removes only the demo entries."
-            ) {
-                SettingsActionRow("Load 30-Day Synthetic Patient Cohort", Icons.Outlined.Science, busy = demoBusy, enabled = !demoBusy) {
-                    demoBusy = true
-                    settingsScope.launch {
-                        demoStatus = runCatching { container.demoData.load() }
-                            .fold({ "Loaded ${it.checkIns.size} days, ending today." }, { "Could not load the cohort: ${it.message}" })
-                        demoBusy = false
-                    }
-                }
-                SettingsDivider()
-                SettingsActionRow("Reset Demo Data", Icons.Outlined.RestartAlt, destructive = true, enabled = !demoBusy) {
-                    demoBusy = true
-                    settingsScope.launch {
-                        demoStatus = runCatching { container.demoData.reset() }
-                            .fold({ "Demo data removed." }, { "Could not reset: ${it.message}" })
-                        demoBusy = false
-                    }
-                }
+            StorageSettingsCard(container.storageMaintenance)
             }
-            StorageSettingsCard(container.storageMaintenance)            }
 
             // App information and support actions are first-class Settings destinations.
             selectedCategory?.aboutCategory?.let { aboutCategory ->

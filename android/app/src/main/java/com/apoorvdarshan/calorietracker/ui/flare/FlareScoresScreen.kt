@@ -171,24 +171,8 @@ private fun FlareScoresMain(container: AppContainer, onOpenRadar: () -> Unit) {
         }
 
         item {
-            SectionCard {
-                Text("Primary condition", fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
-                FlowRow(
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    AutoimmuneCondition.entries.forEach { option ->
-                        FilterChip(
-                            selected = condition == option,
-                            onClick = { scope.launch { repo.setCondition(if (condition == option) null else option) } },
-                            label = { Text(option.label, fontSize = 15.sp) },
-                            modifier = Modifier.heightIn(min = target)
-                        )
-                    }
-                }
-            }
+            ConditionRow(condition, target) { picked -> scope.launch { repo.setCondition(picked) } }
         }
-
         item {
             SectionCard {
                 Text("Trigger Radar", fontSize = 18.sp, fontWeight = FontWeight.SemiBold)

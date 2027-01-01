@@ -102,7 +102,8 @@ internal enum class SettingsCategory(
 
     /** What the page is about, in the colours the rest of the app uses for it. */
     val color: Color
-        @Composable get() = when (this) {
+        // Flare Mode: one warm accent for every page, no pink or bright meaning colours.
+        @Composable get() = if (AppColors.isFlareMode) AppColors.FlareAmber else when (this) {
             PERSONAL_INFO, HEALTH_DATA -> AppMeaning.Body
             TRACKING_NOTIFICATIONS -> AppMeaning.Food
             WORKOUT -> AppMeaning.EnergyBurn
@@ -139,6 +140,13 @@ internal enum class SettingsCategory(
         val preferenceEntries = entries.filter { it.aboutCategory == null }
         val appInfoEntries = entries.filter { it.aboutCategory != null }
 
+        /** Shown only with [com.apoorvdarshan.calorietracker.models.BaselineExtras] on. */
+        val baselineExtras = setOf(COMPUTER_LINK, CHATGPT_LINK, SUPPORT)
+
+        /** The pages left out of the Settings list; see BaselineExtras. */
+        fun hidden(extrasShown: Boolean, workoutsTabShown: Boolean): Set<SettingsCategory> =
+            (if (extrasShown) emptySet() else baselineExtras) + (if (workoutsTabShown) emptySet() else setOf(WORKOUT))
+
         /** Where the voice assistant's settings section opens; About lands on App Updates. */
         fun forVoiceSection(section: VoiceSettingsSection): SettingsCategory = when (section) {
             VoiceSettingsSection.PROFILE -> PERSONAL_INFO
@@ -166,15 +174,17 @@ internal fun SettingsCategoryHub(
     hasUnreadUpdate: Boolean,
     query: String,
     modifier: Modifier = Modifier,
+    /** Pages left out of the list and the search ([SettingsCategory.hidden]). */
+    hidden: Set<SettingsCategory> = emptySet(),
     onSelect: (SettingsCategory, SettingsTarget) -> Unit
 ) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(AppLayout.CardSpacing)) {
         if (query.isBlank()) {
-            SectionCard { SettingsCategoryRows(SettingsCategory.preferenceEntries, onSelect) }
-            SectionCard { SettingsCategoryRows(SettingsCategory.appInfoEntries, onSelect, hasUnreadUpdate) }
+            SectionCard { SettingsCategoryRows(SettingsCategory.preferenceEntries - hidden, onSelect) }
+            SectionCard { SettingsCategoryRows(SettingsCategory.appInfoEntries - hidden, onSelect, hasUnreadUpdate) }
             AboutFooter()
         } else {
-            val results = settingsResults(query)
+            val results = settingsResults(query).filterNot { it.category in hidden }
             if (results.isEmpty()) {
                 Text(stringResource(R.string.settings_no_matches), color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.align(Alignment.CenterHorizontally).padding(20.dp))

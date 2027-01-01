@@ -478,7 +478,7 @@ struct calorietrackerApp: App {
                 HostedPaywallView()
             }
             .tint(AppColors.calorie)
-            .background(WindowTint(color: AppThemeColor.color(for: appThemeColorRaw).color))
+            .background(WindowTint(color: flareMode ? AppColors.flareAmber : AppThemeColor.color(for: appThemeColorRaw).color))
             .preferredColorScheme(flareMode ? .dark : colorScheme)
             .onChange(of: appearanceMode, initial: true) { _, mode in
                 AppAppearancePalette.shared.usesGray = mode == "darkGray"

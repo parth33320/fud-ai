@@ -17,7 +17,7 @@ private struct WorkoutLogCardFramePreferenceKey: PreferenceKey {
 /// separate from the food diary, while the visual language is bridged through
 /// Fud AI's existing workout theme tokens.
 struct WorkoutLogView: View {
-    @AppStorage("hideVoiceShortcut") private var hideVoiceShortcut = false
+    @AppStorage("hideVoiceShortcut") private var hideVoiceShortcut = true
     @Environment(StrengthWorkoutStore.self) private var workoutStore
     @Environment(ImportedHealthWorkoutStore.self) private var importedHealthWorkoutStore
     @Environment(WeightStore.self) private var weightStore

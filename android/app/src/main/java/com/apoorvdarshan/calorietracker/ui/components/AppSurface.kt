@@ -75,7 +75,7 @@ object AppMeaning {
 
 /** Text on the theme colour: dark on the pale themes. */
 val AppColors.OnCalorie: Color
-    get() = when (ThemeColor) {
+    get() = if (isFlareMode) FlareInk else when (ThemeColor) {
         AppThemeColor.YELLOW, AppThemeColor.LIME, AppThemeColor.SKY_CYAN,
         AppThemeColor.BABY_PINK, AppThemeColor.LAVENDER, AppThemeColor.MINT -> Color.Black.copy(alpha = 0.88f)
         else -> Color.White

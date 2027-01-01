@@ -13,6 +13,7 @@ import androidx.compose.material.icons.outlined.HideImage
 import androidx.compose.material.icons.outlined.Link
 import androidx.compose.material.icons.outlined.LocalFireDepartment
 import androidx.compose.material.icons.outlined.Mic
+import androidx.compose.material.icons.outlined.Extension
 import androidx.compose.material.icons.outlined.Palette
 import androidx.compose.material.icons.outlined.QrCodeScanner
 import androidx.compose.material.icons.outlined.Scale
@@ -67,6 +68,17 @@ internal fun AppPreferenceSettings(
             switchModifier = Modifier.testTag("settings.haptics"),
             help = R.string.settings_help_haptics,
             onChange = { settingsScope.launch { container.prefs.setHapticsEnabled(it) } }
+        )
+        SettingsDivider()
+        // Connect to Computer, Connect to ChatGPT and Support Fud AI, hidden by default (BaselineExtras).
+        val showExtras by container.prefs.showBaselineExtras.collectAsState(initial = false)
+        ToggleRow(
+            "Show baseline extras",
+            showExtras,
+            icon = Icons.Outlined.Extension,
+            subtitle = "Connect to ChatGPT, Connect to Computer, Support Fud AI",
+            switchModifier = Modifier.testTag("settings.baselineExtras"),
+            onChange = { settingsScope.launch { container.prefs.setShowBaselineExtras(it) } }
         )
         SettingsDivider()
         HealthInsightsSettingsRows(container.prefs)
