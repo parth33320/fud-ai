@@ -280,6 +280,8 @@ open class MainActivity : AppCompatActivity() {
             ReviewPrompter.requestReview.collect { wanted ->
                 if (!wanted) return@collect
                 ReviewPrompter.consumed()
+                // Launch pop-ups off (the default, see LaunchPrompts): no review card mid-demo.
+                if (!app.container.prefs.launchPromptsEnabled.first()) return@collect
                 delay(1_500)
                 runCatching {
                     val manager = ReviewManagerFactory.create(this@MainActivity)
@@ -363,6 +365,7 @@ open class MainActivity : AppCompatActivity() {
         val startSeenIntro = PostUpdatePromptRules.mascotCafeSeen(savedSeenIntro, startup.startOnboarding)
         // Saved for a new user too, so no later launch shows it to them either.
         if (startSeenIntro != savedSeenIntro) welcome.edit().putBoolean("seenMascotCafeWelcome", startSeenIntro).apply()
+        val introOnLaunch = PostUpdatePromptRules.showsMascotCafe(startSeenIntro, startup.launchPromptsEnabled)
         setContent {
             val platformHaptics = LocalHapticFeedback.current
             val hapticsEnabled by container.hapticsEnabled.collectAsState()
@@ -395,7 +398,7 @@ open class MainActivity : AppCompatActivity() {
                 }
             }
             FudAITheme(darkTheme = darkTheme, themeColor = themeColor, grayDarkTheme = appearance == "darkGray", flareMode = flareMode) {
-                var seenIntro by remember { mutableStateOf(startSeenIntro) }
+                var seenIntro by remember { mutableStateOf(!introOnLaunch) }
                 if (!seenIntro && intent.action == Intent.ACTION_MAIN && pendingVoiceLaunch == null &&
                     pendingQuickAction == null && pendingSharedMeals.isEmpty() && pendingSettingsPage == null
                 ) {

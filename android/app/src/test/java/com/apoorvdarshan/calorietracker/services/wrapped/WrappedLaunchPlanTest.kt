@@ -22,11 +22,24 @@ class WrappedLaunchPlanTest {
         completed: Boolean = false,
         followUpStep: Int = 0,
         askedBefore: Set<UpdateAsk> = none,
-        knownEligible: Boolean? = null
+        knownEligible: Boolean? = null,
+        // The rules below are for someone who turned launch pop-ups on.
+        launchPromptsEnabled: Boolean = true
     ) = WrappedLaunchPlan.plan(
         today, onboarded, hidden, completed,
-        nextFollowUpStep = WrappedFollowUp.nextStep(followUpStep, askedBefore), knownEligible = knownEligible
+        nextFollowUpStep = WrappedFollowUp.nextStep(followUpStep, askedBefore), knownEligible = knownEligible,
+        launchPromptsEnabled = launchPromptsEnabled
     )
+
+    @Test
+    fun byDefaultNeitherTheStoriesNorTheFollowUpsOpenByThemselves() {
+        // Nothing passed: the app's default. In season, qualified, on the last day of the year.
+        val lastDay = LocalDate.of(2026, 12, 31)
+        assertEquals(Plan.Nothing, WrappedLaunchPlan.plan(lastDay, true, false, false, nextFollowUpStep = 0, knownEligible = true))
+        // Wrapped completed with the "Follow Fud AI" pop-up still owed: it does not come either.
+        assertEquals(Plan.Nothing, plan(today = lastDay, completed = true, launchPromptsEnabled = false))
+        assertEquals(Plan.Nothing, plan(today = lastDay, knownEligible = null, launchPromptsEnabled = false))
+    }
 
     @Test
     fun knownToQualifyOpensAtOnceWhileTheYearLoads() =

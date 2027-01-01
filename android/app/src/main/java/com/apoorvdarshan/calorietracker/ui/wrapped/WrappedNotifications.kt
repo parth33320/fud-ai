@@ -102,6 +102,8 @@ object WrappedNotifications {
         if (!Wrapped2026.isInSeason(now.atZone(zone).toLocalDate())) return null
         val prefs = container.prefs
         if (prefs.wrapped2026Completed.first() || prefs.wrapped2026Hidden.first()) return null
+        // Launch pop-ups off (the default): no "Your Wrapped is ready" either.
+        if (!prefs.launchPromptsEnabled.first()) return null
         val delivered = prefs.wrapped2026NotificationsDelivered.first()
         if (delivered >= WrappedReminderPlanner.MAX_DELIVERED) return null
         if (!prefs.hasCompletedOnboarding.first()) return null

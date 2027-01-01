@@ -9,6 +9,9 @@ enum ReviewPrompter {
     static let promptedKey = "didPromptReviewAfterFirstLog"
 
     static func foodWasLogged() {
+        // Launch pop-ups off (the default, see LaunchPrompts): no review sheet mid-demo. Not marked
+        // as asked, so turning them on later still asks once.
+        guard LaunchPrompts.isEnabled() else { return }
         guard !UserDefaults.standard.bool(forKey: promptedKey) else { return }
         UserDefaults.standard.set(true, forKey: promptedKey)
         // Small delay so the log-success UI settles before the sheet appears.

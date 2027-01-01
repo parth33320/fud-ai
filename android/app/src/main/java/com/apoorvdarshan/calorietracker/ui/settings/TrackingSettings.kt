@@ -102,6 +102,7 @@ internal fun TrackingSettings(
         }
     }
     com.apoorvdarshan.calorietracker.ui.wrapped.WrappedSettingsRow(container)
+    LaunchPromptsSettingsRow(container)
     SectionCard(target = SettingsTarget.NOTIFICATIONS) {
         ToggleRow(
             stringResource(R.string.settings_notifications),

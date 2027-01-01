@@ -1,5 +1,6 @@
 package com.apoorvdarshan.calorietracker.services.wrapped
 
+import com.apoorvdarshan.calorietracker.models.LaunchPrompts
 import java.time.LocalDate
 
 /**
@@ -31,9 +32,12 @@ object WrappedLaunchPlan {
         completed: Boolean,
         /** The next pop-up after Wrapped, or null when none is left. */
         nextFollowUpStep: Int?,
-        knownEligible: Boolean?
+        knownEligible: Boolean?,
+        /** [LaunchPrompts]: off by default; then neither Wrapped nor its pop-ups open by themselves. */
+        launchPromptsEnabled: Boolean = LaunchPrompts.DEFAULT_ENABLED
     ): Plan = when {
         !Wrapped2026.isInSeason(today) || !onboarded -> Plan.Nothing
+        !launchPromptsEnabled -> Plan.Nothing
         // Hidden: nothing opens by itself, including the pop-ups still owed after it.
         hidden -> Plan.Nothing
         completed -> if (nextFollowUpStep != null) Plan.FollowUps(nextFollowUpStep) else Plan.Nothing

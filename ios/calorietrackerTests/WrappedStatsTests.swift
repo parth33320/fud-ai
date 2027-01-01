@@ -94,7 +94,8 @@ struct WrappedStatsTests {
 
     @Test func launchModeFollowsTheLoadedDiary() {
         func mode(season: Bool = true, eligible: Bool = true, hidden: Bool = false, completed: Bool = false, pending: Bool = false) -> WrappedPresentation.Mode? {
-            WrappedLaunchRules.automaticMode(inSeason: season, eligible: eligible, hidden: hidden, completed: completed, hasPendingFollowUps: pending)
+            // For someone who turned launch pop-ups on; the default is covered in LaunchPromptsTests.
+            WrappedLaunchRules.automaticMode(inSeason: season, eligible: eligible, hidden: hidden, completed: completed, hasPendingFollowUps: pending, launchPromptsEnabled: true)
         }
         #expect(mode() == .automatic)
         #expect(mode(completed: true, pending: true) == .followUpsOnly)

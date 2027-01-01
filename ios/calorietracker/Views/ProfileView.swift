@@ -696,6 +696,9 @@ struct ProfileView: View {
                     if WrappedSeason.isInSeason(.now, calendar: .current) {
                         WrappedSettingsToggle()
                     }
+                    LaunchPromptsSettingsToggle()
+                } footer: {
+                    Text("Announcements on launch is off to keep the app calm: it opens straight into your diary and flare tracking. Wrapped stays available from Progress.")
                 }
                 .listRowBackground(AppColors.appCard)
                 Section {
