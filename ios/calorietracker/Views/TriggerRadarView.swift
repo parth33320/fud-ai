@@ -137,16 +137,34 @@ struct TriggerRadarView: View {
         Section("Elimination test") {
             if let test = flareStore.eliminationTest {
                 let name = AutoimmuneTriggers.displayName(test.triggerID)
-                if test.isComplete(today: .now) {
-                    Text("The 14-day \(name) test is finished. Compare how you felt with the days before.")
-                } else {
+                if !test.isFinished(today: .now) {
                     Text("Avoiding \(name): day \(test.dayNumber(today: .now)) of \(test.durationDays), \(test.daysLeft(today: .now)) days left.")
                         .font(.system(.body, design: .rounded, weight: .semibold))
                     ProgressView(value: min(Double(test.dayNumber(today: .now)) / Double(test.durationDays), 1))
                         .tint(AppColors.calorie)
+                    Button("Stop test", role: .destructive) { flareStore.stopEliminationTest() }
+                        .frame(minHeight: target)
+                } else {
+                    if let stoppedAt = test.stoppedAt {
+                        Text("The \(name) test was stopped on day \(test.dayNumber(today: stoppedAt)).")
+                    } else {
+                        Text("The 14-day \(name) test is finished. Compare how you felt with the days before.")
+                    }
+                    if let outcome = test.reintroduction {
+                        Text("Reintroduction: \(outcome.label)")
+                            .font(.system(.body, design: .rounded, weight: .semibold))
+                    } else {
+                        Text("After eating \(name) again, how did it go?")
+                            .font(.system(.body, design: .rounded, weight: .semibold))
+                        ForEach(ReintroductionOutcome.allCases, id: \.self) { choice in
+                            Button(choice.label) { flareStore.recordReintroduction(choice) }
+                                .frame(maxWidth: .infinity, minHeight: target)
+                                .accessibilityIdentifier("radar.reintro.\(choice.rawValue)")
+                        }
+                    }
+                    Button("Clear test", role: .destructive) { flareStore.clearEliminationTest() }
+                        .frame(minHeight: target)
                 }
-                Button("Stop test", role: .destructive) { flareStore.stopEliminationTest() }
-                    .frame(minHeight: target)
             } else if let top {
                 Text("Leave \(top.name) out for 14 days and keep logging.").font(.subheadline)
                 Button {

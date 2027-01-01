@@ -1,6 +1,7 @@
 package com.apoorvdarshan.calorietracker.services.insights
 
 import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
+import com.apoorvdarshan.calorietracker.models.ConditionSymptomTag
 import com.apoorvdarshan.calorietracker.models.Promis29
 import com.apoorvdarshan.calorietracker.models.PromisEntry
 import com.apoorvdarshan.calorietracker.models.Rapid3Entry
@@ -168,13 +169,32 @@ data class ClinicianBrief(
     val promis: PromisEntry?,
     val promisWorsened: List<Promis29.Domain>,
     val latestCrp: Pair<Double, Instant>?,
-    val latestEsr: Pair<Double, Instant>?
+    val latestEsr: Pair<Double, Instant>?,
+    /** The condition symptom tags reported on the most check-ins, most first. */
+    val topConditionTags: List<TagCount> = emptyList()
 ) {
     data class TriggerLine(val name: String, val confidence: Double, val riskRatio: Double?, val verdict: String, val adjusted: Boolean)
+
+    /** [days] is the number of check-ins that had the tag. */
+    data class TagCount(val label: String, val days: Int)
 
     companion object {
         const val MAX_TRIGGERS = 4
         const val MAX_NOTES = 4
+        const val MAX_TAGS = 3
+
+        /** Tags that are no longer offered are skipped; ties keep the order tags are listed in. */
+        fun topTags(checkIns: List<SymptomCheckIn>): List<TagCount> {
+            val counts = checkIns
+                .flatMap { it.conditionTags.distinct() }
+                .mapNotNull { ConditionSymptomTag.fromKey(it) }
+                .groupingBy { it }
+                .eachCount()
+            return counts.entries
+                .sortedWith(compareByDescending<Map.Entry<ConditionSymptomTag, Int>> { it.value }.thenBy { it.key.ordinal })
+                .take(MAX_TAGS)
+                .map { TagCount(it.key.label, it.value) }
+        }
 
         fun build(
             condition: AutoimmuneCondition?,
@@ -212,7 +232,8 @@ data class ClinicianBrief(
                 promis = latestPromis,
                 promisWorsened = worse,
                 latestCrp = checkIns.filter { it.crpMgL != null }.maxByOrNull { it.timestamp }?.let { it.crpMgL!! to it.timestamp },
-                latestEsr = checkIns.filter { it.esrMmHr != null }.maxByOrNull { it.timestamp }?.let { it.esrMmHr!! to it.timestamp }
+                latestEsr = checkIns.filter { it.esrMmHr != null }.maxByOrNull { it.timestamp }?.let { it.esrMmHr!! to it.timestamp },
+                topConditionTags = topTags(checkIns)
             )
         }
     }

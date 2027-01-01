@@ -192,6 +192,34 @@ struct TriggerAttributionEngineTests {
         #expect(!test.isComplete(today: later(13), calendar: calendar))
     }
 
+    @Test func reintroductionOutcomeFollowsTheTestState() throws {
+        let test = EliminationTest(triggerID: "NIGHTSHADES", startedAt: try #require(IsoDate.parse("2027-01-01T20:00:00Z")))
+        let start = calendar.date(from: DateComponents(year: 2027, month: 1, day: 1))!
+        func later(_ days: Int) -> Date { calendar.date(byAdding: .day, value: days, to: start)! }
+        // Running: no outcome asked for, none accepted.
+        #expect(!test.awaitsOutcome(today: later(4), calendar: calendar))
+        #expect(test.withOutcome(.tolerated, today: later(4), calendar: calendar) == nil)
+        // Completed: asks, then keeps the answer.
+        #expect(test.awaitsOutcome(today: later(14), calendar: calendar))
+        let done = try #require(test.withOutcome(.mildReaction, today: later(14), calendar: calendar))
+        #expect(done.reintroduction == .mildReaction)
+        #expect(!done.awaitsOutcome(today: later(14), calendar: calendar))
+        // Stopped early: finished on that day, asks for the outcome, and a second stop keeps the first time.
+        let stopped = test.stoppedEarly(now: later(3), calendar: calendar)
+        #expect(stopped.stoppedAt == later(3))
+        #expect(stopped.awaitsOutcome(today: later(3), calendar: calendar))
+        #expect(stopped.stoppedEarly(now: later(4), calendar: calendar).stoppedAt == later(3))
+        #expect(test.stoppedEarly(now: later(20), calendar: calendar).stoppedAt == nil)
+        #expect(ReintroductionOutcome.allCases.map(\.label) == ["Tolerated", "Mild reaction", "Trigger confirmed"])
+    }
+
+    @Test func eliminationTestsSavedBeforeOutcomesStillLoad() throws {
+        let old = #"{"triggerID":"GLUTEN","startedAt":"2027-01-01T20:00:00Z","durationDays":14}"#
+        let back = try IsoDate.decoder().decode(EliminationTest.self, from: Data(old.utf8))
+        #expect(back.stoppedAt == nil)
+        #expect(back.reintroduction == nil)
+    }
+
     @Test func fhirBundleHoldsObservationsAndQuestionnaireResponses() throws {
         let cohort = try loadCohort()
         let bundle = FhirExport.bundle(

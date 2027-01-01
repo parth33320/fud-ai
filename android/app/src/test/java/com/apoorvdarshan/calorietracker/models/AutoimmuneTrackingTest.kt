@@ -184,4 +184,96 @@ class AutoimmuneTrackingTest {
         assertTrue(VoiceCheckInParser.parse("hello there").isEmpty)
         assertNull(VoiceCheckInParser.parse("pain 11").jointPain)
     }
+
+    // ---- Condition symptom tags ----
+
+    private fun labels(condition: AutoimmuneCondition) = condition.symptomTags.map { it.label }
+
+    @Test
+    fun everyConditionHasItsOwnQuickSymptomTags() {
+        assertEquals(listOf("Morning stiffness >30m", "Swollen joints"), labels(AutoimmuneCondition.RHEUMATOID_ARTHRITIS))
+        assertEquals(listOf("Malar rash", "Photosensitivity", "Mouth ulcers"), labels(AutoimmuneCondition.LUPUS))
+        assertEquals(listOf("Stool urgency", "Cramping"), labels(AutoimmuneCondition.IBD))
+        assertEquals(listOf("Dry eyes", "Dry mouth"), labels(AutoimmuneCondition.SJOGRENS))
+        assertEquals(listOf("Raynaud's flare", "Skin tightness"), labels(AutoimmuneCondition.SYSTEMIC_SCLEROSIS))
+        assertEquals(listOf("Bulbar/eye weakness", "Shortness of breath"), labels(AutoimmuneCondition.MYASTHENIA_GRAVIS))
+        assertEquals(listOf("Brain fog", "Cold intolerance"), labels(AutoimmuneCondition.HASHIMOTOS))
+    }
+
+    @Test
+    fun noTagBelongsToTwoConditionsAndEveryTagRoundTripsThroughItsKey() {
+        val all = AutoimmuneCondition.entries.flatMap { it.symptomTags }
+        assertEquals(all.size, all.toSet().size)
+        assertEquals(ConditionSymptomTag.entries.toSet(), all.toSet())
+        ConditionSymptomTag.entries.forEach { assertEquals(it, ConditionSymptomTag.fromKey(it.key)) }
+        assertNull(ConditionSymptomTag.fromKey("NOT_A_TAG"))
+    }
+
+    @Test
+    fun checkInTagsAreStoredAsKeysAndDefaultToNone() {
+        val entry = SymptomCheckIn(
+            timestamp = Instant.parse("2026-12-01T08:00:00Z"), jointPain = 4, fatigue = 2, gutSymptoms = 1,
+            conditionTags = listOf(ConditionSymptomTag.MALAR_RASH.key, ConditionSymptomTag.MOUTH_ULCERS.key)
+        )
+        val text = Json.encodeToString(SymptomCheckIn.serializer(), entry)
+        assertTrue(text, text.contains("\"conditionTags\":[\"MALAR_RASH\",\"MOUTH_ULCERS\"]"))
+        assertEquals(entry, Json.decodeFromString(SymptomCheckIn.serializer(), text))
+        assertTrue(SymptomCheckIn(jointPain = 0, fatigue = 0, gutSymptoms = 0).conditionTags.isEmpty())
+    }
+
+    @Test
+    fun checkInsSavedBeforeTagsExistedStillLoad() {
+        val old = """{"id":"3f1c2a4e-9b7d-4c2e-8a1f-2b3c4d5e6f70","timestamp":"2026-12-01T08:00:00Z",""" +
+            """"jointPain":7,"fatigue":5,"gutSymptoms":2,"crpMgL":9.5}"""
+        val back = Json.decodeFromString(SymptomCheckIn.serializer(), old)
+        assertEquals(7, back.jointPain)
+        assertTrue(back.conditionTags.isEmpty())
+    }
+
+    @Test
+    fun clinicianBriefListsTheMostReportedTagsFirst() {
+        val start = Instant.parse("2027-01-01T08:00:00Z")
+        fun day(n: Long, vararg tags: ConditionSymptomTag) = SymptomCheckIn(
+            timestamp = start.plusSeconds(n * 86_400), jointPain = 3, fatigue = 3, gutSymptoms = 0,
+            conditionTags = tags.map { it.key }
+        )
+        val checkIns = listOf(
+            day(0, ConditionSymptomTag.MORNING_STIFFNESS, ConditionSymptomTag.SWOLLEN_JOINTS),
+            day(1, ConditionSymptomTag.MORNING_STIFFNESS),
+            day(2, ConditionSymptomTag.MORNING_STIFFNESS, ConditionSymptomTag.BRAIN_FOG),
+            day(3, ConditionSymptomTag.SWOLLEN_JOINTS),
+            day(4, ConditionSymptomTag.DRY_EYES),
+            day(5)
+        ).map { it.copy(conditionTags = it.conditionTags + "RETIRED_TAG") }
+        val zone = java.time.ZoneOffset.UTC
+        val attribution = com.apoorvdarshan.calorietracker.services.insights.TriggerAttributionEngine
+            .analyze(emptyList(), checkIns, emptyList(), emptyList(), zone)
+        val brief = com.apoorvdarshan.calorietracker.services.insights.ClinicianBrief
+            .build(AutoimmuneCondition.RHEUMATOID_ARTHRITIS, attribution, checkIns, emptyList(), emptyList(), zone, start)
+        // Top three by days reported; a tag that no longer exists is left out. Ties keep the tag order.
+        assertEquals(
+            listOf("Morning stiffness >30m" to 3, "Swollen joints" to 2, "Dry eyes" to 1),
+            brief.topConditionTags.map { it.label to it.days }
+        )
+    }
+
+    @Test
+    fun aBriefWithoutTaggedCheckInsHasNoTagSummary() {
+        val checkIns = listOf(SymptomCheckIn(jointPain = 2, fatigue = 2, gutSymptoms = 2))
+        val attribution = com.apoorvdarshan.calorietracker.services.insights.TriggerAttributionEngine
+            .analyze(emptyList(), checkIns, emptyList(), emptyList())
+        val brief = com.apoorvdarshan.calorietracker.services.insights.ClinicianBrief
+            .build(null, attribution, checkIns, emptyList(), emptyList())
+        assertTrue(brief.topConditionTags.isEmpty())
+    }
+
+    // ---- Live flare badge ----
+
+    @Test
+    fun jointPainReadsAsAFlareDayFromSix() {
+        assertEquals("5 / 10", SymptomCheckIn.painReading(5))
+        assertEquals("6 / 10 · Flare day", SymptomCheckIn.painReading(6))
+        assertEquals("10 / 10 · Flare day", SymptomCheckIn.painReading(10))
+        assertEquals("0 / 10", SymptomCheckIn.painReading(0))
+    }
 }

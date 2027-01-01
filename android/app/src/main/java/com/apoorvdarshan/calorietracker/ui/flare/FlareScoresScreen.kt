@@ -22,6 +22,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -38,8 +39,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -48,6 +52,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.apoorvdarshan.calorietracker.AppContainer
 import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
+import com.apoorvdarshan.calorietracker.models.ConditionSymptomTag
 import com.apoorvdarshan.calorietracker.models.Promis29
 import com.apoorvdarshan.calorietracker.models.PromisEntry
 import com.apoorvdarshan.calorietracker.models.Rapid3
@@ -107,14 +112,19 @@ private fun FlareScoresMain(container: AppContainer, onOpenRadar: () -> Unit) {
     var crpText by rememberSaveable { mutableStateOf("") }
     var esrText by rememberSaveable { mutableStateOf("") }
     var status by remember { mutableStateOf<String?>(null) }
+    var selectedTags by rememberSaveable { mutableStateOf(emptyList<String>()) }
 
     fun saveCheckIn(p: Int, f: Int, g: Int, crp: String, esr: String) {
+        // Only the active condition's tags are kept, in the order they are offered.
+        val tags = condition?.symptomTags.orEmpty().map { it.key }.filter { it in selectedTags }
+        selectedTags = emptyList()
         scope.launch {
             repo.addCheckIn(
                 SymptomCheckIn(
                     jointPain = p, fatigue = f, gutSymptoms = g,
                     crpMgL = crp.replace(',', '.').toDoubleOrNull()?.takeIf { it >= 0 },
-                    esrMmHr = esr.replace(',', '.').toDoubleOrNull()?.takeIf { it >= 0 }
+                    esrMmHr = esr.replace(',', '.').toDoubleOrNull()?.takeIf { it >= 0 },
+                    conditionTags = tags
                 )
             )
             status = "Check-in saved"
@@ -201,9 +211,26 @@ private fun FlareScoresMain(container: AppContainer, onOpenRadar: () -> Unit) {
                     shape = RoundedCornerShape(AppLayout.ButtonCorner)
                 ) { Text("Voice check-in", fontSize = 18.sp) }
                 if (dictation.busy) NoteDictationBar(dictation)
-                ScoreSlider("Joint pain", pain, target) { pain = it }
+                ScoreSlider("Joint pain", pain, target, flareAt = SymptomCheckIn.FLARE_PAIN) { pain = it }
                 ScoreSlider("Fatigue", fatigue, target) { fatigue = it }
                 ScoreSlider("Gut symptoms", gut, target) { gut = it }
+                condition?.let { active ->
+                    Text("${active.label} symptoms today", fontWeight = FontWeight.SemiBold)
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        active.symptomTags.forEach { tag ->
+                            val on = tag.key in selectedTags
+                            FilterChip(
+                                selected = on,
+                                onClick = { selectedTags = if (on) selectedTags - tag.key else selectedTags + tag.key },
+                                label = { Text(tag.label, fontSize = 16.sp) },
+                                modifier = Modifier.heightIn(min = target).testTag("flare.tag.${tag.key}")
+                            )
+                        }
+                    }
+                }
                 Text("Biomarkers (optional)", fontWeight = FontWeight.SemiBold)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedTextField(
@@ -236,7 +263,9 @@ private fun FlareScoresMain(container: AppContainer, onOpenRadar: () -> Unit) {
                 checkIns.lastOrNull()?.let { last ->
                     Text(
                         "Last: ${stamp.format(last.timestamp)}  pain ${last.jointPain}, fatigue ${last.fatigue}, gut ${last.gutSymptoms}" +
-                            (if (last.isPainFlare) "  (flare day)" else ""),
+                            (if (last.isPainFlare) "  (flare day)" else "") +
+                            last.conditionTags.mapNotNull { ConditionSymptomTag.fromKey(it)?.label }
+                                .takeIf { it.isNotEmpty() }?.joinToString(", ", prefix = "  ").orEmpty(),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -252,6 +281,10 @@ private fun FlareScoresMain(container: AppContainer, onOpenRadar: () -> Unit) {
 private val FlareTargetNormal = 48.dp
 private val FlareTargetFlare = 64.dp
 
+/** The Flare Mode amber with near-black text, about 11:1 contrast. */
+private val FlareBadgeAmber = Color(0xFFFFB454)
+private val FlareBadgeInk = Color(0xFF111111)
+
 @Composable
 private fun SectionCard(content: @Composable () -> Unit) {
     Card(
@@ -265,13 +298,32 @@ private fun SectionCard(content: @Composable () -> Unit) {
     }
 }
 
-/** A 0-10 slider with minus and plus buttons, for a hand that cannot drag a thumb precisely. */
+/**
+ * A 0-10 slider with minus and plus buttons, for a hand that cannot drag a thumb precisely.
+ * With [flareAt], a value at or above it shows as an amber "Flare day" badge straight away.
+ */
 @Composable
-private fun ScoreSlider(label: String, value: Int, target: Dp, onChange: (Int) -> Unit) {
+internal fun ScoreSlider(label: String, value: Int, target: Dp, flareAt: Int? = null, onChange: (Int) -> Unit) {
+    val flare = flareAt != null && value >= flareAt
     Column {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(label, Modifier.weight(1f), fontSize = 17.sp)
-            Text("$value / 10", fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            val reading = if (flareAt != null) SymptomCheckIn.painReading(value, flareAt) else "$value / 10"
+            if (flare) {
+                Surface(
+                    shape = RoundedCornerShape(50),
+                    color = FlareBadgeAmber,
+                    modifier = Modifier.testTag("flare.painBadge").semantics { liveRegion = LiveRegionMode.Polite }
+                ) {
+                    Text(
+                        reading,
+                        Modifier.padding(horizontal = 12.dp, vertical = 4.dp).testTag("flare.score.$label"),
+                        fontSize = 20.sp, fontWeight = FontWeight.Bold, color = FlareBadgeInk
+                    )
+                }
+            } else {
+                Text(reading, Modifier.testTag("flare.score.$label"), fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            }
         }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             FilledTonalIconButton(

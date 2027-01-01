@@ -150,9 +150,26 @@ final class FlareStore {
         if let data = try? IsoDate.encoder().encode(test) { defaults.set(data, forKey: Self.eliminationKey) }
     }
 
-    func stopEliminationTest() {
+    /// Ends a running test early and keeps it, so the reintroduction outcome can be recorded.
+    func stopEliminationTest(now: Date = .now) {
+        guard let test = eliminationTest else { return }
+        saveEliminationTest(test.stoppedEarly(now: now))
+    }
+
+    func recordReintroduction(_ outcome: ReintroductionOutcome, today: Date = .now) {
+        guard let next = eliminationTest?.withOutcome(outcome, today: today) else { return }
+        saveEliminationTest(next)
+    }
+
+    /// Removes the test, finished or not.
+    func clearEliminationTest() {
         eliminationTest = nil
         defaults.removeObject(forKey: Self.eliminationKey)
+    }
+
+    private func saveEliminationTest(_ test: EliminationTest) {
+        eliminationTest = test
+        if let data = try? IsoDate.encoder().encode(test) { defaults.set(data, forKey: Self.eliminationKey) }
     }
 
     // MARK: - Demo cohort
@@ -190,7 +207,7 @@ final class FlareStore {
         removeDemo(&rapid3, ids: cohort.rapid3IDs, blob: rapid3Blob)
         removeDemo(&promis, ids: cohort.promisIDs, blob: promisBlob)
         removeSyntheticBiometrics()
-        stopEliminationTest()
+        clearEliminationTest()
         statusMessage = "Demo data removed."
     }
 

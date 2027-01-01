@@ -171,4 +171,51 @@ struct AutoimmuneTrackingTests {
         #expect(VoiceCheckInParser.parse("hello there").isEmpty)
         #expect(VoiceCheckInParser.parse("pain 11").jointPain == nil)
     }
+
+    // MARK: - Condition symptom tags (mirrors Android AutoimmuneTrackingTest)
+
+    @Test func everyConditionHasItsOwnQuickSymptomTags() {
+        func labels(_ c: AutoimmuneCondition) -> [String] { c.symptomTags.map(\.label) }
+        #expect(labels(.rheumatoidArthritis) == ["Morning stiffness >30m", "Swollen joints"])
+        #expect(labels(.lupus) == ["Malar rash", "Photosensitivity", "Mouth ulcers"])
+        #expect(labels(.ibd) == ["Stool urgency", "Cramping"])
+        #expect(labels(.sjogrens) == ["Dry eyes", "Dry mouth"])
+        #expect(labels(.systemicSclerosis) == ["Raynaud's flare", "Skin tightness"])
+        #expect(labels(.myastheniaGravis) == ["Bulbar/eye weakness", "Shortness of breath"])
+        #expect(labels(.hashimotos) == ["Brain fog", "Cold intolerance"])
+        ConditionSymptomTag.allCases.forEach { #expect(ConditionSymptomTag.from(key: $0.key) == $0) }
+        #expect(ConditionSymptomTag.from(key: "NOT_A_TAG") == nil)
+    }
+
+    @Test func checkInTagsAreStoredAsKeysAndOlderCheckInsStillLoad() throws {
+        let when = try #require(IsoDate.parse("2026-12-01T08:00:00Z"))
+        let entry = SymptomCheckIn(timestamp: when, jointPain: 4, fatigue: 2, gutSymptoms: 1, conditionTags: ["MALAR_RASH", "MOUTH_ULCERS"])
+        let data = try IsoDate.encoder().encode(entry)
+        #expect(try IsoDate.decoder().decode(SymptomCheckIn.self, from: data) == entry)
+
+        let old = #"{"id":"3F1C2A4E-9B7D-4C2E-8A1F-2B3C4D5E6F70","timestamp":"2026-12-01T08:00:00Z","jointPain":7,"fatigue":5,"gutSymptoms":2,"crpMgL":9.5}"#
+        let back = try IsoDate.decoder().decode(SymptomCheckIn.self, from: Data(old.utf8))
+        #expect(back.jointPain == 7)
+        #expect(back.conditionTags.isEmpty)
+    }
+
+    @Test func clinicianBriefListsTheMostReportedTagsFirst() throws {
+        let start = try #require(IsoDate.parse("2027-01-01T08:00:00Z"))
+        func day(_ n: Int, _ tags: [ConditionSymptomTag]) -> SymptomCheckIn {
+            SymptomCheckIn(timestamp: start.addingTimeInterval(Double(n) * 86_400), jointPain: 3, fatigue: 3, gutSymptoms: 0,
+                           conditionTags: tags.map(\.key) + ["RETIRED_TAG"])
+        }
+        let checkIns = [
+            day(0, [.morningStiffness, .swollenJoints]), day(1, [.morningStiffness]),
+            day(2, [.morningStiffness, .brainFog]), day(3, [.swollenJoints]), day(4, [.dryEyes]), day(5, [])
+        ]
+        let top = ClinicianBrief.topTags(checkIns)
+        #expect(top.map(\.label) == ["Morning stiffness >30m", "Swollen joints", "Dry eyes"])
+        #expect(top.map(\.days) == [3, 2, 1])
+    }
+
+    @Test func jointPainReadsAsAFlareDayFromSix() {
+        #expect(SymptomCheckIn.painReading(5) == "5 / 10")
+        #expect(SymptomCheckIn.painReading(6) == "6 / 10 · Flare day")
+    }
 }

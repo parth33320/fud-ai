@@ -14,6 +14,7 @@ struct FlareScoresView: View {
     @State private var crpText = ""
     @State private var esrText = ""
     @State private var status: String?
+    @State private var selectedTags: Set<String> = []
     @State private var spoken = ""
     @State private var dictation = NoteDictation()
     @State private var showsRadar = false
@@ -106,9 +107,25 @@ struct FlareScoresView: View {
         Section {
             NoteDictationBar(dictation: dictation, text: $spoken)
                 .frame(minHeight: target)
-            ScoreSlider(title: "Joint pain", value: $pain, target: target)
+            ScoreSlider(title: "Joint pain", value: $pain, target: target, flareAt: SymptomCheckIn.flarePain)
             ScoreSlider(title: "Fatigue", value: $fatigue, target: target)
             ScoreSlider(title: "Gut symptoms", value: $gut, target: target)
+            if let active = flareStore.condition {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("\(active.label) symptoms today").font(.system(.subheadline, weight: .semibold))
+                    ForEach(active.symptomTags) { tag in
+                        let on = selectedTags.contains(tag.key)
+                        Toggle(tag.label, isOn: Binding(
+                            get: { on },
+                            set: { if $0 { selectedTags.insert(tag.key) } else { selectedTags.remove(tag.key) } }
+                        ))
+                        .toggleStyle(.button)
+                        .tint(AppColors.calorie)
+                        .frame(minHeight: target)
+                        .accessibilityIdentifier("flare.tag.\(tag.key)")
+                    }
+                }
+            }
             DisclosureGroup("Biomarkers (optional)") {
                 TextField("CRP mg/L", text: $crpText).keyboardType(.decimalPad).frame(minHeight: target)
                 TextField("ESR mm/hr", text: $esrText).keyboardType(.decimalPad).frame(minHeight: target)
@@ -165,10 +182,14 @@ struct FlareScoresView: View {
     }
 
     private func saveCheckIn(pain: Int, fatigue: Int, gut: Int) {
+        // Only the active condition's tags are kept, in the order they are offered.
+        let tags = (flareStore.condition?.symptomTags ?? []).map(\.key).filter { selectedTags.contains($0) }
         flareStore.addCheckIn(SymptomCheckIn(
             jointPain: pain, fatigue: fatigue, gutSymptoms: gut,
-            crpMgL: decimal(crpText), esrMmHr: decimal(esrText)
+            crpMgL: decimal(crpText), esrMmHr: decimal(esrText),
+            conditionTags: tags
         ))
+        selectedTags = []
         status = "Check-in saved"
     }
 
@@ -192,19 +213,28 @@ struct FlareScoresView: View {
 }
 
 /// A 0-10 slider with minus and plus buttons, for a hand that cannot drag a thumb precisely.
+/// With `flareAt`, a value at or above it shows as an amber "Flare day" badge straight away.
 struct ScoreSlider: View {
     let title: String
     @Binding var value: Int
     let target: CGFloat
+    var flareAt: Int? = nil
+
+    private var isFlare: Bool { flareAt.map { value >= $0 } ?? false }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
                 Text(title)
                 Spacer()
-                Text("\(value) / 10")
+                Text(flareAt.map { SymptomCheckIn.painReading(value, flareAt: $0) } ?? "\(value) / 10")
                     .font(.system(.title3, design: .rounded, weight: .bold))
                     .monospacedDigit()
+                    .foregroundStyle(isFlare ? AppColors.flareInk : Color.primary)
+                    .padding(.horizontal, isFlare ? 12 : 0)
+                    .padding(.vertical, isFlare ? 4 : 0)
+                    .background(Capsule().fill(isFlare ? Color(red: 1, green: 180 / 255, blue: 84 / 255) : Color.clear))
+                    .accessibilityIdentifier(isFlare ? "flare.painBadge" : "flare.score.\(title)")
             }
             HStack(spacing: 4) {
                 Button { value = max(0, value - 1) } label: {

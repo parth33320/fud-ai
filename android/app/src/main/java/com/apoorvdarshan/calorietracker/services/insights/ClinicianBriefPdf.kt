@@ -94,6 +94,14 @@ object ClinicianBriefPdf {
         c.heading("Condition")
         c.text(brief.condition?.label ?: "Not selected", 11f)
         c.text("Period: ${brief.periodText}", 10f, color = Color.DKGRAY)
+        if (brief.topConditionTags.isNotEmpty()) {
+            c.text(
+                "Most reported symptoms: " + brief.topConditionTags.joinToString(", ") {
+                    "${it.label} (${it.days} ${if (it.days == 1) "day" else "days"})"
+                },
+                10.5f
+            )
+        }
 
         c.heading("Top dietary triggers (food eaten 24-72 hours before flare days)")
         if (brief.triggers.isEmpty()) {

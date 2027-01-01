@@ -38,8 +38,40 @@ enum class AutoimmuneCondition(val storageKey: String, val label: String) {
     MYASTHENIA_GRAVIS("MYASTHENIA_GRAVIS", "Myasthenia Gravis"),
     HASHIMOTOS("HASHIMOTOS", "Hashimoto's Thyroiditis");
 
+    /** The quick symptom tags offered in the daily check-in for this condition. */
+    val symptomTags: List<ConditionSymptomTag>
+        get() = ConditionSymptomTag.entries.filter { it.condition == this }
+
     companion object {
         fun fromKey(key: String?): AutoimmuneCondition? = entries.firstOrNull { it.storageKey == key }
+    }
+}
+
+/**
+ * A disease-specific symptom the person can tick in the daily check-in. [key] is what is stored in
+ * [SymptomCheckIn.conditionTags], so a label can be reworded without losing history.
+ */
+enum class ConditionSymptomTag(val condition: AutoimmuneCondition, val label: String) {
+    MORNING_STIFFNESS(AutoimmuneCondition.RHEUMATOID_ARTHRITIS, "Morning stiffness >30m"),
+    SWOLLEN_JOINTS(AutoimmuneCondition.RHEUMATOID_ARTHRITIS, "Swollen joints"),
+    MALAR_RASH(AutoimmuneCondition.LUPUS, "Malar rash"),
+    PHOTOSENSITIVITY(AutoimmuneCondition.LUPUS, "Photosensitivity"),
+    MOUTH_ULCERS(AutoimmuneCondition.LUPUS, "Mouth ulcers"),
+    STOOL_URGENCY(AutoimmuneCondition.IBD, "Stool urgency"),
+    CRAMPING(AutoimmuneCondition.IBD, "Cramping"),
+    DRY_EYES(AutoimmuneCondition.SJOGRENS, "Dry eyes"),
+    DRY_MOUTH(AutoimmuneCondition.SJOGRENS, "Dry mouth"),
+    RAYNAUDS_FLARE(AutoimmuneCondition.SYSTEMIC_SCLEROSIS, "Raynaud's flare"),
+    SKIN_TIGHTNESS(AutoimmuneCondition.SYSTEMIC_SCLEROSIS, "Skin tightness"),
+    BULBAR_EYE_WEAKNESS(AutoimmuneCondition.MYASTHENIA_GRAVIS, "Bulbar/eye weakness"),
+    SHORTNESS_OF_BREATH(AutoimmuneCondition.MYASTHENIA_GRAVIS, "Shortness of breath"),
+    BRAIN_FOG(AutoimmuneCondition.HASHIMOTOS, "Brain fog"),
+    COLD_INTOLERANCE(AutoimmuneCondition.HASHIMOTOS, "Cold intolerance");
+
+    val key: String get() = name
+
+    companion object {
+        fun fromKey(key: String?): ConditionSymptomTag? = entries.firstOrNull { it.key == key }
     }
 }
 
@@ -54,13 +86,19 @@ data class SymptomCheckIn(
     val fatigue: Int,
     val gutSymptoms: Int,
     val crpMgL: Double? = null,
-    val esrMmHr: Double? = null
+    val esrMmHr: Double? = null,
+    /** [ConditionSymptomTag.key]s ticked that day. Check-ins saved before tags existed read as empty. */
+    val conditionTags: List<String> = emptyList()
 ) {
     /** The flare rule shared with the trigger analysis: joint pain of 6 or more. */
     val isPainFlare: Boolean get() = jointPain >= FLARE_PAIN
 
     companion object {
         const val FLARE_PAIN = 6
+
+        /** The joint pain value as shown live under the slider, with the flare-day badge from 6. */
+        fun painReading(value: Int, flareAt: Int = FLARE_PAIN): String =
+            if (value >= flareAt) "$value / 10 · Flare day" else "$value / 10"
     }
 }
 

@@ -4,11 +4,14 @@ import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
 import com.apoorvdarshan.calorietracker.models.EliminationTest
 import com.apoorvdarshan.calorietracker.models.PromisEntry
 import com.apoorvdarshan.calorietracker.models.Rapid3Entry
+import com.apoorvdarshan.calorietracker.models.ReintroductionOutcome
 import com.apoorvdarshan.calorietracker.models.SymptomCheckIn
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.json.Json
 import java.time.Instant
+import java.time.LocalDate
 import java.util.UUID
 
 /**
@@ -66,7 +69,22 @@ class SymptomRepository(private val prefs: PreferencesStore) {
         prefs.setEliminationTestRaw(json.encodeToString(EliminationTest.serializer(), EliminationTest(triggerId, now)))
     }
 
-    suspend fun stopEliminationTest() = prefs.setEliminationTestRaw(null)
+    /** Ends a running test early and keeps it, so the reintroduction outcome can be recorded. */
+    suspend fun stopEliminationTest(now: Instant = Instant.now()) {
+        val test = eliminationTest.first() ?: return
+        saveEliminationTest(test.stoppedEarly(now))
+    }
+
+    suspend fun recordReintroduction(outcome: ReintroductionOutcome, today: LocalDate = LocalDate.now()) {
+        val test = eliminationTest.first() ?: return
+        if (test.isFinished(today)) saveEliminationTest(test.withOutcome(outcome, today))
+    }
+
+    /** Removes the test, finished or not. */
+    suspend fun clearEliminationTest() = prefs.setEliminationTestRaw(null)
+
+    private suspend fun saveEliminationTest(test: EliminationTest) =
+        prefs.setEliminationTestRaw(json.encodeToString(EliminationTest.serializer(), test))
 
     // ---- Demo data: add and remove by id, so a person's own entries are never touched ----
     suspend fun addDemo(checkIns: List<SymptomCheckIn>, rapid3: List<Rapid3Entry>, promis: List<PromisEntry>) {

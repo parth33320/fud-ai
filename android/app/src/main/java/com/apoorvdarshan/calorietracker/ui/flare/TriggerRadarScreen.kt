@@ -351,9 +351,8 @@ private fun EliminationPanel(
         Text("Elimination test", fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
         if (test != null) {
             val name = com.apoorvdarshan.calorietracker.models.AutoimmuneTriggers.displayName(test.triggerId)
-            if (test.isComplete(today)) {
-                Text("The 14-day $name test is finished. Compare how you felt with the days before.")
-            } else {
+            val repo = container.symptomRepository
+            if (!test.isFinished(today)) {
                 Text(
                     "Avoiding $name: day ${test.dayNumber(today)} of ${test.durationDays}, ${test.daysLeft(today)} days left.",
                     fontSize = 16.sp, fontWeight = FontWeight.SemiBold
@@ -362,11 +361,33 @@ private fun EliminationPanel(
                     progress = { (test.dayNumber(today).toFloat() / test.durationDays).coerceIn(0f, 1f) },
                     modifier = Modifier.fillMaxWidth().height(8.dp)
                 )
+                OutlinedButton(
+                    onClick = { scope.launch { repo.stopEliminationTest() } },
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)
+                ) { Text("Stop test") }
+            } else {
+                val stoppedDay = test.stoppedAt?.let { test.dayNumber(it.atZone(java.time.ZoneId.systemDefault()).toLocalDate()) }
+                Text(
+                    if (stoppedDay != null) "The $name test was stopped on day $stoppedDay."
+                    else "The 14-day $name test is finished. Compare how you felt with the days before."
+                )
+                val outcome = test.reintroduction
+                if (outcome == null) {
+                    Text("After eating $name again, how did it go?", fontWeight = FontWeight.SemiBold)
+                    com.apoorvdarshan.calorietracker.models.ReintroductionOutcome.entries.forEach { choice ->
+                        OutlinedButton(
+                            onClick = { scope.launch { repo.recordReintroduction(choice) } },
+                            modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("radar.reintro.${choice.name}")
+                        ) { Text(choice.label, fontSize = 16.sp) }
+                    }
+                } else {
+                    Text("Reintroduction: ${outcome.label}", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                }
+                OutlinedButton(
+                    onClick = { scope.launch { repo.clearEliminationTest() } },
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)
+                ) { Text("Clear test") }
             }
-            OutlinedButton(
-                onClick = { scope.launch { container.symptomRepository.stopEliminationTest() } },
-                modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)
-            ) { Text("Stop test") }
         } else if (top != null) {
             Text("Leave ${top.name} out for 14 days and keep logging.", style = MaterialTheme.typography.bodyMedium)
             Button(

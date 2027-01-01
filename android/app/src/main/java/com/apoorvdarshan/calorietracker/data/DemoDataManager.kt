@@ -39,6 +39,6 @@ class DemoDataManager(
         food.removeLocalOnly(cohort.foodIds)
         symptoms.removeDemo(cohort.checkInIds, cohort.rapid3Ids, cohort.promisIds)
         biometrics.removeSynthetic()
-        symptoms.stopEliminationTest()
+        symptoms.clearEliminationTest()
     }
 }

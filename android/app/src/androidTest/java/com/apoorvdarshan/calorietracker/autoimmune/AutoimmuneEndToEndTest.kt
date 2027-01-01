@@ -222,6 +222,41 @@ class AutoimmuneEndToEndTest : AutoimmuneUiTestBase() {
         waitFor(hasText("Systemic Lupus (SLE)") and hasAnyAncestor(hasTestTag("flare.condition")))
     }
 
+    // 5b. Condition-specific symptom tags in the daily check-in
+
+    @Test
+    fun switchingConditionSwapsTheSymptomTagsAndTheChosenOnesAreSaved() {
+        launchFresh { container.symptomRepository.setCondition(AutoimmuneCondition.RHEUMATOID_ARTHRITIS) }
+        openTab("flare")
+        val list = "flare.list"
+        scrollTo(list, hasTestTag("flare.tag.MORNING_STIFFNESS"))
+        assertTrue(exists(hasTestTag("flare.tag.SWOLLEN_JOINTS")))
+        assertFalse(exists(hasTestTag("flare.tag.MALAR_RASH")))
+        // A tag picked for the old condition is dropped when the condition changes.
+        tap(hasTestTag("flare.tag.MORNING_STIFFNESS"))
+
+        scrollTo(list, hasTestTag("flare.condition.change"))
+        tap(hasTestTag("flare.condition.change"))
+        tap(hasTestTag("flare.condition.option.LUPUS"))
+        awaitPreference(container.symptomRepository.condition) { it == AutoimmuneCondition.LUPUS }
+        scrollTo(list, hasTestTag("flare.tag.MALAR_RASH"))
+        assertTrue(exists(hasTestTag("flare.tag.PHOTOSENSITIVITY")))
+        assertTrue(exists(hasTestTag("flare.tag.MOUTH_ULCERS")))
+        assertFalse(exists(hasTestTag("flare.tag.MORNING_STIFFNESS")))
+
+        tap(hasTestTag("flare.tag.MALAR_RASH"))
+        tap(hasTestTag("flare.tag.MOUTH_ULCERS"))
+        assertTrue(exists(hasTestTag("flare.tag.MALAR_RASH") and isSelected()))
+        scrollTo(list, hasText("Save check-in"))
+        tap(hasText("Save check-in"))
+        waitFor(hasText("Check-in saved"))
+        val saved = runBlocking { container.symptomRepository.checkIns.first() }.last()
+        assertEquals(listOf("MALAR_RASH", "MOUTH_ULCERS"), saved.conditionTags)
+        // The chips are cleared for the next check-in.
+        scrollTo(list, hasTestTag("flare.tag.MALAR_RASH"))
+        assertFalse(exists(hasTestTag("flare.tag.MALAR_RASH") and isSelected()))
+    }
+
     // 6. Daily check-in with biomarkers
 
     @Test
@@ -230,7 +265,13 @@ class AutoimmuneEndToEndTest : AutoimmuneUiTestBase() {
         openTab("flare")
         val list = "flare.list"
         scrollTo(list, hasContentDescription("Increase Joint pain"))
-        repeat(6) { tap(hasContentDescription("Increase Joint pain")) }
+        repeat(5) { tap(hasContentDescription("Increase Joint pain")) }
+        assertFalse(exists(hasTestTag("flare.painBadge")))
+        tap(hasContentDescription("Increase Joint pain"))
+        // The live badge shows before anything is saved.
+        waitFor(hasTestTag("flare.painBadge"))
+        assertEquals("6 / 10 · Flare day", textOf("flare.score.Joint pain"))
+        assertTrue(runBlocking { container.symptomRepository.checkIns.first() }.isEmpty())
         scrollTo(list, hasText("CRP mg/L")).performTextInput("8.4")
         scrollTo(list, hasText("ESR mm/hr")).performTextInput("24")
         scrollTo(list, hasText("Save check-in"))
@@ -340,7 +381,20 @@ class AutoimmuneEndToEndTest : AutoimmuneUiTestBase() {
         openTab("home")
         openRadar()
         scrollTo("radar.list", hasText("Avoiding Nightshades: day 1 of 14", substring = true))
+        assertFalse(exists(hasTestTag("radar.reintro.TOLERATED")))
         tap(hasText("Stop test"))
+        // Stopping early keeps the test and asks how reintroducing the food went.
+        awaitPreference(container.symptomRepository.eliminationTest) { it?.isStoppedEarly == true }
+        scrollTo("radar.list", hasTestTag("radar.reintro.TRIGGER_CONFIRMED"))
+        assertTrue(exists(hasTestTag("radar.reintro.TOLERATED")))
+        assertTrue(exists(hasTestTag("radar.reintro.MILD_REACTION")))
+        tap(hasTestTag("radar.reintro.TRIGGER_CONFIRMED"))
+        awaitPreference(container.symptomRepository.eliminationTest) {
+            it?.reintroduction == com.apoorvdarshan.calorietracker.models.ReintroductionOutcome.TRIGGER_CONFIRMED
+        }
+        scrollTo("radar.list", hasText("Reintroduction: Trigger confirmed", substring = true))
+        assertFalse(exists(hasTestTag("radar.reintro.TOLERATED")))
+        tap(hasText("Clear test"))
         awaitPreference(container.symptomRepository.eliminationTest) { it == null }
         scrollTo("radar.list", hasText("Start 14-Day Elimination Test"))
     }

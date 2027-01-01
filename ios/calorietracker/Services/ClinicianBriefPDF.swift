@@ -73,6 +73,10 @@ enum ClinicianBriefPDF {
         page.heading("Condition")
         page.text(brief.condition?.label ?? "Not selected", size: 11)
         page.text("Period: \(brief.periodText)", size: 10, color: .darkGray)
+        if !brief.topConditionTags.isEmpty {
+            let tags = brief.topConditionTags.map { "\($0.label) (\($0.days) \($0.days == 1 ? "day" : "days"))" }
+            page.text("Most reported symptoms: " + tags.joined(separator: ", "), size: 10.5)
+        }
 
         page.heading("Top dietary triggers (food eaten 24-72 hours before flare days)")
         if brief.triggers.isEmpty {

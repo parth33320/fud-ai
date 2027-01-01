@@ -101,6 +101,70 @@ nonisolated enum AutoimmuneCondition: String, CaseIterable, Codable, Identifiabl
     static func from(key: String?) -> AutoimmuneCondition? {
         key.flatMap { AutoimmuneCondition(rawValue: $0) }
     }
+
+    /// The quick symptom tags offered in the daily check-in for this condition.
+    var symptomTags: [ConditionSymptomTag] {
+        ConditionSymptomTag.allCases.filter { $0.condition == self }
+    }
+}
+
+/// A disease-specific symptom the person can tick in the daily check-in. `rawValue` is what is
+/// stored in `SymptomCheckIn.conditionTags`, the same keys as Android.
+nonisolated enum ConditionSymptomTag: String, CaseIterable, Codable, Identifiable {
+    case morningStiffness = "MORNING_STIFFNESS"
+    case swollenJoints = "SWOLLEN_JOINTS"
+    case malarRash = "MALAR_RASH"
+    case photosensitivity = "PHOTOSENSITIVITY"
+    case mouthUlcers = "MOUTH_ULCERS"
+    case stoolUrgency = "STOOL_URGENCY"
+    case cramping = "CRAMPING"
+    case dryEyes = "DRY_EYES"
+    case dryMouth = "DRY_MOUTH"
+    case raynaudsFlare = "RAYNAUDS_FLARE"
+    case skinTightness = "SKIN_TIGHTNESS"
+    case bulbarEyeWeakness = "BULBAR_EYE_WEAKNESS"
+    case shortnessOfBreath = "SHORTNESS_OF_BREATH"
+    case brainFog = "BRAIN_FOG"
+    case coldIntolerance = "COLD_INTOLERANCE"
+
+    var id: String { rawValue }
+    var key: String { rawValue }
+
+    var condition: AutoimmuneCondition {
+        switch self {
+        case .morningStiffness, .swollenJoints: .rheumatoidArthritis
+        case .malarRash, .photosensitivity, .mouthUlcers: .lupus
+        case .stoolUrgency, .cramping: .ibd
+        case .dryEyes, .dryMouth: .sjogrens
+        case .raynaudsFlare, .skinTightness: .systemicSclerosis
+        case .bulbarEyeWeakness, .shortnessOfBreath: .myastheniaGravis
+        case .brainFog, .coldIntolerance: .hashimotos
+        }
+    }
+
+    var label: String {
+        switch self {
+        case .morningStiffness: "Morning stiffness >30m"
+        case .swollenJoints: "Swollen joints"
+        case .malarRash: "Malar rash"
+        case .photosensitivity: "Photosensitivity"
+        case .mouthUlcers: "Mouth ulcers"
+        case .stoolUrgency: "Stool urgency"
+        case .cramping: "Cramping"
+        case .dryEyes: "Dry eyes"
+        case .dryMouth: "Dry mouth"
+        case .raynaudsFlare: "Raynaud's flare"
+        case .skinTightness: "Skin tightness"
+        case .bulbarEyeWeakness: "Bulbar/eye weakness"
+        case .shortnessOfBreath: "Shortness of breath"
+        case .brainFog: "Brain fog"
+        case .coldIntolerance: "Cold intolerance"
+        }
+    }
+
+    static func from(key: String?) -> ConditionSymptomTag? {
+        key.flatMap { ConditionSymptomTag(rawValue: $0) }
+    }
 }
 
 /// One daily flare check-in. Biomarkers are optional because most days have no lab result.
@@ -112,11 +176,33 @@ nonisolated struct SymptomCheckIn: Identifiable, Codable, Equatable {
     var gutSymptoms: Int
     var crpMgL: Double?
     var esrMmHr: Double?
+    /// `ConditionSymptomTag` keys ticked that day. Check-ins saved before tags existed read as empty.
+    var conditionTags: [String] = []
 
     /// The flare rule shared with the trigger analysis: joint pain of 6 or more.
     static let flarePain = 6
 
     var isPainFlare: Bool { jointPain >= Self.flarePain }
+
+    /// The joint pain value as shown live under the slider, with the flare-day badge from 6.
+    static func painReading(_ value: Int, flareAt: Int = flarePain) -> String {
+        value >= flareAt ? "\(value) / 10 · Flare day" : "\(value) / 10"
+    }
+}
+
+nonisolated extension SymptomCheckIn {
+    /// Written out so a check-in stored before `conditionTags` existed still decodes.
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(UUID.self, forKey: .id)
+        timestamp = try c.decode(Date.self, forKey: .timestamp)
+        jointPain = try c.decode(Int.self, forKey: .jointPain)
+        fatigue = try c.decode(Int.self, forKey: .fatigue)
+        gutSymptoms = try c.decode(Int.self, forKey: .gutSymptoms)
+        crpMgL = try c.decodeIfPresent(Double.self, forKey: .crpMgL)
+        esrMmHr = try c.decodeIfPresent(Double.self, forKey: .esrMmHr)
+        conditionTags = try c.decodeIfPresent([String].self, forKey: .conditionTags) ?? []
+    }
 }
 
 /// A stored RAPID3 result with the three components it was built from.

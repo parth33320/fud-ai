@@ -3,6 +3,7 @@ package com.apoorvdarshan.calorietracker.services.insights
 import com.apoorvdarshan.calorietracker.models.AutoimmuneCondition
 import com.apoorvdarshan.calorietracker.models.EliminationTest
 import com.apoorvdarshan.calorietracker.models.Rapid3Entry
+import com.apoorvdarshan.calorietracker.models.ReintroductionOutcome
 import com.apoorvdarshan.calorietracker.models.SymptomCheckIn
 import com.apoorvdarshan.calorietracker.services.health.BiometricBaselineEngine
 import com.apoorvdarshan.calorietracker.services.insights.TriggerAttributionEngine.Verdict
@@ -14,6 +15,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
@@ -205,6 +207,76 @@ class TriggerAttributionEngineTest {
         assertEquals(0, test.daysLeft(start.plusDays(14), zone))
         assertTrue(test.isComplete(start.plusDays(14), zone))
         assertFalse(test.isComplete(start.plusDays(13), zone))
+    }
+
+    @Test
+    fun aRunningTestAsksForNoOutcomeAndRefusesOne() {
+        val test = EliminationTest("NIGHTSHADES", Instant.parse("2027-01-01T20:00:00Z"))
+        val day5 = LocalDate.of(2027, 1, 5)
+        assertFalse(test.isFinished(day5, zone))
+        assertFalse(test.awaitsOutcome(day5, zone))
+        assertNull(test.reintroduction)
+        assertThrows(IllegalStateException::class.java) {
+            test.withOutcome(ReintroductionOutcome.TOLERATED, day5, zone)
+        }
+    }
+
+    @Test
+    fun aCompletedTestAsksForTheReintroductionOutcomeAndKeepsIt() {
+        val test = EliminationTest("NIGHTSHADES", Instant.parse("2027-01-01T20:00:00Z"))
+        val done = LocalDate.of(2027, 1, 15)
+        assertTrue(test.isFinished(done, zone))
+        assertTrue(test.awaitsOutcome(done, zone))
+        val recorded = test.withOutcome(ReintroductionOutcome.MILD_REACTION, done, zone)
+        assertEquals(ReintroductionOutcome.MILD_REACTION, recorded.reintroduction)
+        assertFalse(recorded.awaitsOutcome(done, zone))
+        // Changing your mind replaces the outcome.
+        assertEquals(
+            ReintroductionOutcome.TRIGGER_CONFIRMED,
+            recorded.withOutcome(ReintroductionOutcome.TRIGGER_CONFIRMED, done, zone).reintroduction
+        )
+    }
+
+    @Test
+    fun stoppingEarlyFinishesTheTestAndAsksForTheOutcome() {
+        val test = EliminationTest("DAIRY", Instant.parse("2027-01-01T20:00:00Z"))
+        val day4 = LocalDate.of(2027, 1, 4)
+        val stoppedAt = Instant.parse("2027-01-04T09:00:00Z")
+        val stopped = test.stoppedEarly(stoppedAt)
+        assertEquals(stoppedAt, stopped.stoppedAt)
+        assertTrue(stopped.isStoppedEarly)
+        assertTrue(stopped.isFinished(day4, zone))
+        assertFalse(stopped.isComplete(day4, zone))
+        assertTrue(stopped.awaitsOutcome(day4, zone))
+        assertEquals(ReintroductionOutcome.TOLERATED, stopped.withOutcome(ReintroductionOutcome.TOLERATED, day4, zone).reintroduction)
+        // Stopping again keeps the first stop time.
+        assertEquals(stoppedAt, stopped.stoppedEarly(stoppedAt.plusSeconds(3600)).stoppedAt)
+        // A test that already ran its 14 days is not marked as stopped early.
+        val complete = test.stoppedEarly(Instant.parse("2027-01-20T09:00:00Z"), zone)
+        assertNull(complete.stoppedAt)
+    }
+
+    @Test
+    fun theOutcomeIsStoredAndOlderTestsStillLoad() {
+        val json = Json { ignoreUnknownKeys = true }
+        val test = EliminationTest("NIGHTSHADES", Instant.parse("2027-01-01T20:00:00Z"))
+            .withOutcome(ReintroductionOutcome.TRIGGER_CONFIRMED, LocalDate.of(2027, 1, 15), zone)
+        val text = json.encodeToString(EliminationTest.serializer(), test)
+        assertTrue(text, text.contains("\"reintroduction\":\"TRIGGER_CONFIRMED\""))
+        assertEquals(test, json.decodeFromString(EliminationTest.serializer(), text))
+
+        val old = json.decodeFromString(EliminationTest.serializer(), """{"triggerId":"GLUTEN","startedAt":"2027-01-01T20:00:00Z"}""")
+        assertNull(old.stoppedAt)
+        assertNull(old.reintroduction)
+        assertEquals(EliminationTest.DEFAULT_DAYS, old.durationDays)
+    }
+
+    @Test
+    fun outcomesHavePlainLabels() {
+        assertEquals(
+            listOf("Tolerated", "Mild reaction", "Trigger confirmed"),
+            ReintroductionOutcome.entries.map { it.label }
+        )
     }
 
     // ---- Exports ----

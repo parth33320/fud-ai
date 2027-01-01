@@ -158,9 +158,35 @@ nonisolated struct ClinicianBrief {
     var promisWorsened: [Promis29.Domain]
     var latestCrp: (value: Double, at: Date)?
     var latestEsr: (value: Double, at: Date)?
+    /// The condition symptom tags reported on the most check-ins, most first.
+    var topConditionTags: [TagCount] = []
+
+    /// `days` is the number of check-ins that had the tag.
+    nonisolated struct TagCount: Equatable {
+        var label: String
+        var days: Int
+    }
 
     static let maxTriggers = 4
     static let maxNotes = 4
+    static let maxTags = 3
+
+    /// Tags that are no longer offered are skipped; ties keep the order tags are listed in.
+    static func topTags(_ checkIns: [SymptomCheckIn]) -> [TagCount] {
+        var counts: [ConditionSymptomTag: Int] = [:]
+        for check in checkIns {
+            for key in Set(check.conditionTags) {
+                if let tag = ConditionSymptomTag.from(key: key) { counts[tag, default: 0] += 1 }
+            }
+        }
+        let order = ConditionSymptomTag.allCases
+        return counts
+            .sorted { a, b in
+                a.value != b.value ? a.value > b.value : order.firstIndex(of: a.key)! < order.firstIndex(of: b.key)!
+            }
+            .prefix(maxTags)
+            .map { TagCount(label: $0.key.label, days: $0.value) }
+    }
 
     static func build(
         condition: AutoimmuneCondition?,
@@ -204,7 +230,8 @@ nonisolated struct ClinicianBrief {
             promis: latestPromis,
             promisWorsened: worse,
             latestCrp: crp.flatMap { entry in entry.crpMgL.map { (value: $0, at: entry.timestamp) } },
-            latestEsr: esr.flatMap { entry in entry.esrMmHr.map { (value: $0, at: entry.timestamp) } }
+            latestEsr: esr.flatMap { entry in entry.esrMmHr.map { (value: $0, at: entry.timestamp) } },
+            topConditionTags: topTags(checkIns)
         )
     }
 
