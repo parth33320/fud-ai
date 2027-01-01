@@ -26,7 +26,7 @@
     <string name="health_insights_how_calculated">计算方式</string>
     <string name="health_insights_age_sheet_intro">健康年龄从你的实际年龄出发，根据你记录的四项内容增减年数：体重、活动、饮食质量和饮水。它使用最近 28 天。四项合计最多使它降低 8 年或升高 12 年，且不会低于 18。</string>
     <string name="health_insights_age_sheet_weight">体重：根据你的 BMI，即体重除以身高的平方。BMI 在 20 到 25 之间不增加年数，低于或高于这个范围会增加年数。当 BMI 为 25 或以上且你记录了体脂时，如果体脂给出的年数更少，就改用体脂，这样肌肉型身材不会被算作多余体重。</string>
-    <string name="health_insights_age_sheet_activity">活动：根据你在 Fud AI 中记录或从 Health Connect 导入的锻炼，或在 Health Connect 步数访问已开启时根据你的每日步数，取计算结果更有利的一项。两者都没有时，使用个人资料中的活动水平。记录的活动对你的不利程度永远不会超过活动水平 1 年，因为很少有人记录每一次活动。</string>
+    <string name="health_insights_age_sheet_activity">活动：根据你在 FlareTrack 中记录或从 Health Connect 导入的锻炼，或在 Health Connect 步数访问已开启时根据你的每日步数，取计算结果更有利的一项。两者都没有时，使用个人资料中的活动水平。记录的活动对你的不利程度永远不会超过活动水平 1 年，因为很少有人记录每一次活动。</string>
     <string name="health_insights_age_sheet_diet">饮食质量：当至少 5 天有评分时，使用最近 28 天的饮食质量评分。评分 100 减去 3 年，50 不变，0 增加 3 年。</string>
     <string name="health_insights_age_sheet_water">饮水：记录饮水的日子里的平均饮水量与每日饮水目标之比，在有 7 天饮水记录时使用。由于证据较弱，它对估算的影响在任一方向最多半年。</string>
     <string name="health_insights_age_sheet_limits">这些幅度是对体重、活动、每日步数和饮食模式的大型人群研究的取整读数。它们描述的是人群，而不是你个人。这是根据你的记录得出的估算，不是医学评估。</string>

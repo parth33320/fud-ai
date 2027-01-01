@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">आराम टाइमर</string>
-    <string name="settings_rest_timer_footer">आज कोई सेट लॉग करने के बाद उलटी गिनती शुरू होती है। सूचनाएं चालू होने पर, ऐप बैकग्राउंड में हो तब भी आराम खत्म होने पर Fud AI आपको सूचित करता है।</string>
+    <string name="settings_rest_timer_footer">आज कोई सेट लॉग करने के बाद उलटी गिनती शुरू होती है। सूचनाएं चालू होने पर, ऐप बैकग्राउंड में हो तब भी आराम खत्म होने पर FlareTrack आपको सूचित करता है।</string>
     <string name="workout_rest_off">बंद</string>
     <string name="workout_rest_label">आराम</string>
     <string name="workout_rest_add_15">+15 से.</string>

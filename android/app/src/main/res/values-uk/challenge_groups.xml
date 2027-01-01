@@ -12,7 +12,7 @@
     <string name="challenge_group_name">Назва групи</string>
     <string name="challenge_group_code">Код запрошення</string>
     <string name="challenge_group_invite">Запросити</string>
-    <string name="challenge_group_invite_text">Приєднуйтеся до моєї групи «%1$s» у Fud AI:\n%2$s\n\nАбо введіть цей код: %3$s</string>
+    <string name="challenge_group_invite_text">Приєднуйтеся до моєї групи «%1$s» у FlareTrack:\n%2$s\n\nАбо введіть цей код: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="one">%1$d учасник</item>
         <item quantity="few">%1$d учасники</item>

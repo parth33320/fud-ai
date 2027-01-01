@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">مؤقت الراحة</string>
-    <string name="settings_rest_timer_footer">يبدأ العدّ التنازلي بعد تسجيل مجموعة اليوم. عند تشغيل الإشعارات، ينبّهك Fud AI عند انتهاء الراحة أثناء عمل التطبيق في الخلفية.</string>
+    <string name="settings_rest_timer_footer">يبدأ العدّ التنازلي بعد تسجيل مجموعة اليوم. عند تشغيل الإشعارات، ينبّهك FlareTrack عند انتهاء الراحة أثناء عمل التطبيق في الخلفية.</string>
     <string name="workout_rest_off">إيقاف</string>
     <string name="workout_rest_label">راحة</string>
     <string name="workout_rest_add_15">+15 ث</string>

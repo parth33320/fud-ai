@@ -12,7 +12,7 @@
     <string name="challenge_page_next">次へ</string>
     <string name="challenge_join_action">チャレンジに参加</string>
     <string name="challenge_pending_delete_title">接続後に削除します</string>
-    <string name="challenge_pending_delete_message">この端末ではチャレンジプロフィールを非表示にしました。オンラインになったとき、Fud AI がリモートプロフィールと週間スコアの削除を再試行します。</string>
+    <string name="challenge_pending_delete_message">この端末ではチャレンジプロフィールを非表示にしました。オンラインになったとき、FlareTrack がリモートプロフィールと週間スコアの削除を再試行します。</string>
     <string name="challenge_retry_deletion">削除を再試行</string>
     <string name="challenge_category_overall">総合</string>
     <string name="challenge_rank_format">%1$d位</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">1～30文字の英字、数字、ピリオド、アンダースコアを使用し、ピリオドを連続または末尾に置かないでください。</string>
     <string name="challenge_rules_consent">コミュニティルールに同意し、他人になりすまさない礼儀正しいプロフィールを使用します。</string>
     <string name="challenge_read_community_rules">コミュニティルールを読む</string>
-    <string name="challenge_age_consent">18歳以上であることを確認します。Fud AI は生年月日にアクセスしたりアップロードしたりしません。</string>
+    <string name="challenge_age_consent">18歳以上であることを確認します。FlareTrack は生年月日にアクセスしたりアップロードしたりしません。</string>
     <string name="challenge_leave_title">チャレンジから退出しますか？</string>
     <string name="challenge_leave_message">リモートのチャレンジプロフィールとすべての週間スコアが削除されます。非公開の食事、体重、ワークアウト、Health Connect データは端末に残ります。</string>
     <string name="challenge_leave_confirm">退出して削除</string>

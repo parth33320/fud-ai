@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Rusttimer</string>
-    <string name="settings_rest_timer_footer">Telt af nadat je vandaag een set logt. Met meldingen aan waarschuwt Fud AI je wanneer de rust op de achtergrond afloopt.</string>
+    <string name="settings_rest_timer_footer">Telt af nadat je vandaag een set logt. Met meldingen aan waarschuwt FlareTrack je wanneer de rust op de achtergrond afloopt.</string>
     <string name="workout_rest_off">Uit</string>
     <string name="workout_rest_label">Rust</string>
     <string name="workout_rest_add_15">+15 s</string>

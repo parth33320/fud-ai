@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Opgeslagen sleutel vervangen?</string>
     <string name="ai_sign_in_replace_key_message">Inloggen vervangt je opgeslagen sleutel voor %1$s.</string>
     <string name="ai_sign_in_replace_sign_in_title">Aanmelding vervangen?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Als je een sleutel opslaat, word je in Fud AI uitgelogd bij %1$s.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Als je een sleutel opslaat, word je in FlareTrack uitgelogd bij %1$s.</string>
     <string name="ai_sign_in_replace">Vervangen</string>
     <string name="ai_sign_in_key_left_title">Uitgelogd</string>
     <string name="ai_sign_in_key_left_message">De sleutel staat niet meer op deze telefoon, maar bestaat nog in je OpenRouter-account. Je kunt hem daar verwijderen.</string>

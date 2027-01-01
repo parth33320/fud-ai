@@ -1,6 +1,6 @@
 <resources>
     <!-- Welcome back: the onboarding screen for people who used Fud AI before. -->
-    <string name="returning_entry">Pernah pakai Fud AI?</string>
+    <string name="returning_entry">Pernah pakai FlareTrack?</string>
     <string name="returning_title">Selamat datang kembali</string>
     <string name="returning_subtitle">Kembalikan makanan, berat badan, dan latihanmu, atau mulai dari awal.</string>
     <string name="returning_pick_hint">Pilih salah satu atau keduanya.</string>
@@ -8,7 +8,7 @@
     <string name="returning_drive_detail">Cadangan lengkapmu: diari, foto, latihan, dan pengaturan, jika sebelumnya kamu mengaktifkan pencadangan Drive.</string>
     <string name="returning_drive_note">Proses masuk hanya dipakai untuk menemukan cadanganmu.</string>
     <string name="returning_health_title">Impor dari Health Connect</string>
-    <string name="returning_health_detail">Makanan, berat badan, lemak tubuh, dan kalori latihan yang disimpan Fud AI ke Health Connect. Jika ada cadangan, hanya yang belum ada di dalamnya yang ditambahkan.</string>
+    <string name="returning_health_detail">Makanan, berat badan, lemak tubuh, dan kalori latihan yang disimpan FlareTrack ke Health Connect. Jika ada cadangan, hanya yang belum ada di dalamnya yang ditambahkan.</string>
     <string name="returning_health_update">Instal atau perbarui Health Connect dari Play Store dulu.</string>
     <string name="returning_start_fresh">Mulai dari awal</string>
     <string name="returning_continue_setup">Lanjutkan penyiapan</string>
@@ -24,11 +24,11 @@
     <string name="returning_drive_restoring">Memulihkan…</string>
     <string name="returning_drive_no_backup">Tidak ada cadangan Google Drive untuk akun ini.</string>
     <string name="returning_drive_unreachable">Tidak bisa menghubungi Google Drive. Periksa koneksimu, lalu coba lagi.</string>
-    <string name="returning_drive_not_a_backup">File ini bukan cadangan Fud AI.</string>
-    <string name="returning_drive_needs_update">Cadangan ini berasal dari Fud AI versi lebih baru. Perbarui aplikasi, lalu coba lagi.</string>
+    <string name="returning_drive_not_a_backup">File ini bukan cadangan FlareTrack.</string>
+    <string name="returning_drive_needs_update">Cadangan ini berasal dari FlareTrack versi lebih baru. Perbarui aplikasi, lalu coba lagi.</string>
     <string name="returning_drive_setup_missing">Cadangan ini tidak berisi penyiapan yang sudah selesai, jadi ayo selesaikan sekarang.</string>
     <string name="returning_health_importing">Mengimpor dari Health Connect…</string>
-    <string name="returning_health_nothing">Health Connect di ponsel ini tidak punya data dari Fud AI. Kalau makananmu masih ada di ponsel lama, aktifkan Cadangan Google Drive di sana, lalu pulihkan di sini.</string>
+    <string name="returning_health_nothing">Health Connect di ponsel ini tidak punya data dari FlareTrack. Kalau makananmu masih ada di ponsel lama, aktifkan Cadangan Google Drive di sana, lalu pulihkan di sini.</string>
     <string name="returning_health_nothing_new">Cadanganmu sudah berisi semua data dari Health Connect.</string>
     <string name="returning_health_denied">Health Connect tidak membagikan data apa pun. Kamu bisa menghubungkannya nanti di Pengaturan.</string>
     <string name="returning_health_read_failed">Tidak semua data dari Health Connect bisa dibaca. Coba lagi.</string>

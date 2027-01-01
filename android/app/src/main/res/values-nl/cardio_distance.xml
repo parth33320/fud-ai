@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Elke balk is één week. Trainingen die je hebt gelogd en geïmporteerde trainingen tellen allebei mee. Een training die in beide staat, telt één keer.</string>
     <string name="cardio_pace_note">Hoe hoger de lijn, hoe sneller.</string>
     <string name="cardio_health_access">Afstand van work-outs</string>
-    <string name="cardio_health_access_help">Toont de afstand van work-outs uit andere apps, met tempo of snelheid. Fud AI leest die alleen.</string>
+    <string name="cardio_health_access_help">Toont de afstand van work-outs uit andere apps, met tempo of snelheid. FlareTrack leest die alleen.</string>
 </resources>

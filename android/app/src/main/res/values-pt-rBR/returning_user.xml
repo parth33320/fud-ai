@@ -1,5 +1,5 @@
 <resources>
-    <string name="returning_entry">Já usou o Fud AI?</string>
+    <string name="returning_entry">Já usou o FlareTrack?</string>
     <string name="returning_title">Que bom ter você de volta</string>
     <string name="returning_subtitle">Traga de volta suas refeições, seu peso e seus treinos, ou comece do zero.</string>
     <string name="returning_pick_hint">Escolha uma ou as duas.</string>
@@ -7,7 +7,7 @@
     <string name="returning_drive_detail">Seu backup completo: diário, fotos, treinos e ajustes, se você já tinha ativado o backup no Drive.</string>
     <string name="returning_drive_note">O login serve só para encontrar seu backup.</string>
     <string name="returning_health_title">Importar do Health Connect</string>
-    <string name="returning_health_detail">Refeições, peso, gordura corporal e calorias de treino que o Fud AI salvou no Health Connect. Com um backup, só é adicionado o que estiver faltando.</string>
+    <string name="returning_health_detail">Refeições, peso, gordura corporal e calorias de treino que o FlareTrack salvou no Health Connect. Com um backup, só é adicionado o que estiver faltando.</string>
     <string name="returning_health_update">Primeiro instale ou atualize o Health Connect pela Play Store.</string>
     <string name="returning_start_fresh">Começar do zero</string>
     <string name="returning_continue_setup">Continuar configuração</string>
@@ -22,11 +22,11 @@
     <string name="returning_drive_restoring">Restaurando…</string>
     <string name="returning_drive_no_backup">Nenhum backup do Google Drive encontrado para esta conta.</string>
     <string name="returning_drive_unreachable">Não foi possível acessar o Google Drive. Verifique sua conexão e tente de novo.</string>
-    <string name="returning_drive_not_a_backup">Este arquivo não é um backup do Fud AI.</string>
-    <string name="returning_drive_needs_update">Este backup é de uma versão mais nova do Fud AI. Atualize o app e tente de novo.</string>
+    <string name="returning_drive_not_a_backup">Este arquivo não é um backup do FlareTrack.</string>
+    <string name="returning_drive_needs_update">Este backup é de uma versão mais nova do FlareTrack. Atualize o app e tente de novo.</string>
     <string name="returning_drive_setup_missing">Este backup não inclui uma configuração concluída, então vamos terminá-la agora.</string>
     <string name="returning_health_importing">Importando do Health Connect…</string>
-    <string name="returning_health_nothing">O Health Connect deste telefone não tem nada do Fud AI. Se suas refeições ainda estão no telefone antigo, ative lá o backup no Google Drive e depois restaure aqui.</string>
+    <string name="returning_health_nothing">O Health Connect deste telefone não tem nada do FlareTrack. Se suas refeições ainda estão no telefone antigo, ative lá o backup no Google Drive e depois restaure aqui.</string>
     <string name="returning_health_nothing_new">Seu backup já tinha tudo do Health Connect.</string>
     <string name="returning_health_denied">O Health Connect não compartilhou nenhum dado. Você pode conectá-lo depois em Ajustes.</string>
     <string name="returning_health_read_failed">Não foi possível ler tudo do Health Connect. Tente de novo.</string>

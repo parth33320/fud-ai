@@ -64,7 +64,7 @@ class ReturningUserStringsTest {
                 }
             }
             // The brand name is never translated.
-            assertTrue("$folder keeps Fud AI", translated.getValue("returning_entry").contains("Fud AI"))
+            assertTrue("$folder keeps FlareTrack", translated.getValue("returning_entry").contains("FlareTrack"))
         }
     }
 

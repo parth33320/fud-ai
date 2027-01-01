@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Стабільно</string>
     <string name="kitchen_scale_settling">Стабілізується…</string>
     <string name="kitchen_scale_lost">З’єднання втрачено. Знову ввімкніть ваги.</string>
-    <string name="kitchen_scale_unreadable">Ваги підключено, але Fud AI не може прочитати їхні показання.</string>
-    <string name="kitchen_scale_not_yet">%1$s поки не працює з Fud AI.</string>
+    <string name="kitchen_scale_unreadable">Ваги підключено, але FlareTrack не може прочитати їхні показання.</string>
+    <string name="kitchen_scale_not_yet">%1$s поки не працює з FlareTrack.</string>
     <string name="kitchen_scale_other">Інші ваги</string>
     <string name="kitchen_scale_supported">Підтримувані ваги</string>
-    <string name="kitchen_scale_supported_note">З Fud AI працюють лише деякі кухонні ваги:</string>
+    <string name="kitchen_scale_supported_note">З FlareTrack працюють лише деякі кухонні ваги:</string>
     <string name="kitchen_scale_problem_off">Bluetooth вимкнено. Увімкніть його, щоб використовувати кухонні ваги.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI потрібен доступ до Bluetooth, щоб читати показання кухонних ваг.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack потрібен доступ до Bluetooth, щоб читати показання кухонних ваг.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth недоступний на цьому пристрої.</string>
 </resources>

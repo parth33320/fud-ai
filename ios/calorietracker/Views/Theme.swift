@@ -126,12 +126,14 @@ enum AppThemeColor: String, CaseIterable, Identifiable {
     @MainActor
     static func applyAppIconIfNeeded(for themeColor: AppThemeColor) {
         let application = UIApplication.shared
-        guard application.supportsAlternateIcons,
-              application.alternateIconName != themeColor.alternateIconName else {
+        // FlareTrack has one icon: every theme keeps the primary AppIcon (the upstream themed
+        // icons are the mascot). A phone that switched before this build switches back.
+        let target: String? = nil
+        guard application.supportsAlternateIcons, application.alternateIconName != target else {
             return
         }
 
-        application.setAlternateIconName(themeColor.alternateIconName)
+        application.setAlternateIconName(target)
     }
 
     // Internal (not private) so WidgetSnapshotWriter can ship the raw hexes to

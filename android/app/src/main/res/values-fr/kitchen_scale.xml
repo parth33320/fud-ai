@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Stable</string>
     <string name="kitchen_scale_settling">Stabilisation…</string>
     <string name="kitchen_scale_lost">Connexion perdue. Rallumez votre balance.</string>
-    <string name="kitchen_scale_unreadable">Cette balance est connectée, mais Fud AI ne peut pas lire son poids.</string>
-    <string name="kitchen_scale_not_yet">%1$s ne fonctionne pas encore avec Fud AI.</string>
+    <string name="kitchen_scale_unreadable">Cette balance est connectée, mais FlareTrack ne peut pas lire son poids.</string>
+    <string name="kitchen_scale_not_yet">%1$s ne fonctionne pas encore avec FlareTrack.</string>
     <string name="kitchen_scale_other">Utiliser une autre balance</string>
     <string name="kitchen_scale_supported">Balances compatibles</string>
-    <string name="kitchen_scale_supported_note">Seules certaines balances de cuisine fonctionnent avec Fud AI :</string>
+    <string name="kitchen_scale_supported_note">Seules certaines balances de cuisine fonctionnent avec FlareTrack :</string>
     <string name="kitchen_scale_problem_off">Le Bluetooth est désactivé. Activez-le pour utiliser votre balance de cuisine.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI a besoin de l’accès au Bluetooth pour lire votre balance de cuisine.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack a besoin de l’accès au Bluetooth pour lire votre balance de cuisine.</string>
     <string name="kitchen_scale_problem_unsupported">Le Bluetooth n’est pas disponible sur cet appareil.</string>
 </resources>

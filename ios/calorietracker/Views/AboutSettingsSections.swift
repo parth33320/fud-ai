@@ -68,6 +68,11 @@ struct AboutFooterSection: View {
                 Text("with care, for everyone")
                     .font(.system(.caption, design: .rounded))
                     .foregroundStyle(.secondary)
+                // FlareTrack is a fork: credit the upstream project it is built on (MIT, see LICENSE).
+                Text("Built on the MIT-licensed open-source Fud AI nutrition engine.")
+                    .font(.system(.caption, design: .rounded))
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
             }
             .frame(maxWidth: .infinity)
             .listRowBackground(Color.clear)

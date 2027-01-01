@@ -15,7 +15,7 @@
     <string name="health_import_empty">この期間に他のアプリからの新しい栄養記録は見つかりませんでした。取り込み元のアプリがHealth Connectと栄養データを共有しているか確認してください。以前に読み込んだ記録は、日記から削除したものも含めてスキップされます。</string>
     <string name="health_import_count">新しい記録%1$d件 · %2$d kcal</string>
     <string name="health_import_unnamed">読み込んだ食事</string>
-    <string name="health_import_local_only">これはローカルのコピーです。編集や削除はFud AI内にのみ反映されます。読み込みを繰り返すと以前に読み込んだ記録はスキップされ、更新はされません。</string>
+    <string name="health_import_local_only">これはローカルのコピーです。編集や削除はFlareTrack内にのみ反映されます。読み込みを繰り返すと以前に読み込んだ記録はスキップされ、更新はされません。</string>
     <string name="health_import_done">%1$d件の記録を日記に読み込みました。</string>
     <string name="health_import_close">閉じる</string>
     <string name="health_import_range_summary">指定した期間: %1$s～%2$s（両日を含む）。デバイスの日付: %3$s。タイムゾーン: %4$s。</string>

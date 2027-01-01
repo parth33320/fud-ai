@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">%1$s에서 측정</string>
     <string name="calorie_breakdown_source_resting_profile">프로필 기준, 하루 전체</string>
     <string name="calorie_breakdown_workouts">기록한 운동</string>
-    <string name="calorie_breakdown_source_workouts">Fud AI 추정</string>
+    <string name="calorie_breakdown_source_workouts">FlareTrack 추정</string>
     <string name="calorie_breakdown_not_measured">이날 측정된 에너지가 없어요.</string>
     <string name="calorie_breakdown_home_note">홈은 먹은 양을 하루 전체의 유지 칼로리와 비교해요.</string>
     <string name="calorie_breakdown_estimates">소모 칼로리는 추정값이라 크게 다를 수 있어요.</string>

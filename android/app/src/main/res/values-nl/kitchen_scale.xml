@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Stabiel</string>
     <string name="kitchen_scale_settling">Wordt stabiel…</string>
     <string name="kitchen_scale_lost">Verbinding verbroken. Zet je weegschaal weer aan.</string>
-    <string name="kitchen_scale_unreadable">Deze weegschaal is verbonden, maar Fud AI kan het gewicht niet lezen.</string>
-    <string name="kitchen_scale_not_yet">%1$s werkt nog niet met Fud AI.</string>
+    <string name="kitchen_scale_unreadable">Deze weegschaal is verbonden, maar FlareTrack kan het gewicht niet lezen.</string>
+    <string name="kitchen_scale_not_yet">%1$s werkt nog niet met FlareTrack.</string>
     <string name="kitchen_scale_other">Andere weegschaal gebruiken</string>
     <string name="kitchen_scale_supported">Ondersteunde weegschalen</string>
-    <string name="kitchen_scale_supported_note">Alleen sommige keukenweegschalen werken met Fud AI:</string>
+    <string name="kitchen_scale_supported_note">Alleen sommige keukenweegschalen werken met FlareTrack:</string>
     <string name="kitchen_scale_problem_off">Bluetooth staat uit. Zet het aan om je keukenweegschaal te gebruiken.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI heeft toegang tot Bluetooth nodig om je keukenweegschaal te lezen.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack heeft toegang tot Bluetooth nodig om je keukenweegschaal te lezen.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth is niet beschikbaar op dit apparaat.</string>
 </resources>

@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Další</string>
     <string name="challenge_join_action">Připojit se k výzvě</string>
     <string name="challenge_pending_delete_title">Smazání čeká na připojení</string>
-    <string name="challenge_pending_delete_message">Tvůj profil výzvy je v tomto zařízení skrytý. Fud AI zkusí znovu smazat vzdálený profil a týdenní skóre, až budeš online.</string>
+    <string name="challenge_pending_delete_message">Tvůj profil výzvy je v tomto zařízení skrytý. FlareTrack zkusí znovu smazat vzdálený profil a týdenní skóre, až budeš online.</string>
     <string name="challenge_retry_deletion">Zkusit smazání znovu</string>
     <string name="challenge_category_overall">Celkem</string>
     <string name="challenge_rank_format">#%1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Použij 1–30 písmen, číslic, teček nebo podtržítek; bez dvou teček za sebou a bez tečky na konci.</string>
     <string name="challenge_rules_consent">Přijímám Pravidla komunity a budu používat slušný profil, který se nevydává za nikoho jiného.</string>
     <string name="challenge_read_community_rules">Přečíst Pravidla komunity</string>
-    <string name="challenge_age_consent">Potvrzuji, že mi je 18 let nebo víc. Fud AI nepřistupuje k mému datu narození ani ho nenahrává.</string>
+    <string name="challenge_age_consent">Potvrzuji, že mi je 18 let nebo víc. FlareTrack nepřistupuje k mému datu narození ani ho nenahrává.</string>
     <string name="challenge_leave_title">Opustit výzvu?</string>
     <string name="challenge_leave_message">Tím se smaže tvůj vzdálený profil výzvy a všechna týdenní skóre. Tvá soukromá data o jídle, váze, trénincích a z Health Connect zůstanou ve tvém zařízení.</string>
     <string name="challenge_leave_confirm">Opustit a smazat</string>

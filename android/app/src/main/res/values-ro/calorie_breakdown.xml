@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">Măsurat de %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">Din profilul tău, pentru o zi întreagă</string>
     <string name="calorie_breakdown_workouts">Antrenamente notate</string>
-    <string name="calorie_breakdown_source_workouts">Estimat de Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Estimat de FlareTrack</string>
     <string name="calorie_breakdown_not_measured">Nu există energie măsurată pentru această zi.</string>
     <string name="calorie_breakdown_home_note">Acasă compară ce ai mâncat cu menținerea pentru o zi întreagă.</string>
     <string name="calorie_breakdown_estimates">Caloriile arse sunt estimări și pot fi destul de departe de realitate.</string>

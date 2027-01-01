@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">स्थिर</string>
     <string name="kitchen_scale_settling">स्थिर हो रहा है…</string>
     <string name="kitchen_scale_lost">कनेक्शन टूट गया। अपना स्केल फिर से चालू करें।</string>
-    <string name="kitchen_scale_unreadable">यह स्केल कनेक्ट हो गया, लेकिन Fud AI इसका वज़न नहीं पढ़ सकता।</string>
-    <string name="kitchen_scale_not_yet">%1$s अभी Fud AI के साथ काम नहीं करता।</string>
+    <string name="kitchen_scale_unreadable">यह स्केल कनेक्ट हो गया, लेकिन FlareTrack इसका वज़न नहीं पढ़ सकता।</string>
+    <string name="kitchen_scale_not_yet">%1$s अभी FlareTrack के साथ काम नहीं करता।</string>
     <string name="kitchen_scale_other">दूसरा स्केल इस्तेमाल करें</string>
     <string name="kitchen_scale_supported">काम करने वाले स्केल</string>
-    <string name="kitchen_scale_supported_note">Fud AI के साथ सिर्फ़ कुछ किचन स्केल काम करते हैं:</string>
+    <string name="kitchen_scale_supported_note">FlareTrack के साथ सिर्फ़ कुछ किचन स्केल काम करते हैं:</string>
     <string name="kitchen_scale_problem_off">ब्लूटूथ बंद है। किचन स्केल इस्तेमाल करने के लिए इसे चालू करें।</string>
-    <string name="kitchen_scale_problem_unauthorized">किचन स्केल पढ़ने के लिए Fud AI को ब्लूटूथ की अनुमति चाहिए।</string>
+    <string name="kitchen_scale_problem_unauthorized">किचन स्केल पढ़ने के लिए FlareTrack को ब्लूटूथ की अनुमति चाहिए।</string>
     <string name="kitchen_scale_problem_unsupported">इस डिवाइस पर ब्लूटूथ उपलब्ध नहीं है।</string>
 </resources>

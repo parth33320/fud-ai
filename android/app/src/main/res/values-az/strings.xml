@@ -1,21 +1,21 @@
 <resources>
-    <string name="app_name">Fud AI</string>
+    <string name="app_name">FlareTrack</string>
 
     <!-- Widgets -->
-    <string name="widget_calorie_label">Fud AI Kalorilər</string>
+    <string name="widget_calorie_label">FlareTrack Kalorilər</string>
     <string name="widget_calorie_description">Bu günkü kalorilər və makroları bir baxışda görün.</string>
-    <string name="widget_protein_label">Fud AI Protein</string>
+    <string name="widget_protein_label">FlareTrack Protein</string>
     <string name="widget_protein_description">Bu günkü protein irəliləyişini bir baxışda görün.</string>
-    <string name="widget_water_label">Fud AI Su</string>
+    <string name="widget_water_label">FlareTrack Su</string>
     <string name="widget_water_description">Bugünkü su irəliləyişini bir baxışda görün.</string>
     <string name="widget_nutrients_label">Qida maddələri</string>
     <string name="widget_nutrients_description">Seçdiyiniz 8-ə qədər qida maddəsi, siyahı şəklində.</string>
     <string name="widget_log_food_label">Yemək qeyd et</string>
-    <string name="widget_log_food_description">Fud AI-ı birbaşa seçdiyiniz qeyd üsulunda açmaq üçün toxunun.</string>
+    <string name="widget_log_food_description">FlareTrack-ı birbaşa seçdiyiniz qeyd üsulunda açmaq üçün toxunun.</string>
     <string name="widget_log_food_choose">Vidcetə toxunduqda hansı qeyd üsulunun açılacağını seçin.</string>
-    <string name="widget_water_disabled">Su izləməni Fud AI-da aktivləşdirin</string>
+    <string name="widget_water_disabled">Su izləməni FlareTrack-da aktivləşdirin</string>
     <string name="widget_open_to_refresh">Yeniləmək üçün tətbiqi açın</string>
-    <string name="widget_refresh_needed_description">Fud AI vidcetinin yenilənməsi lazımdır. Fud AI-ı açın.</string>
+    <string name="widget_refresh_needed_description">FlareTrack vidcetinin yenilənməsi lazımdır. FlareTrack-ı açın.</string>
     <string name="widget_today">Bu gün</string>
     <string name="widget_protein">Protein</string>
     <string name="widget_calories">Kalorilər</string>
@@ -100,11 +100,11 @@
     <string name="notif_channel_body_fat">Bədən yağı qeydi xatırlatması</string>
     <string name="notif_channel_body_fat_desc">Bədən yağı göstəricisini qeyd etmək üçün gündəlik xatırlatma.</string>
     <string name="notif_channel_updates">Tətbiq yeniləmələri</string>
-    <string name="notif_channel_updates_desc">Play Store-da Fud AI-ın yeni versiyası mövcuddur.</string>
+    <string name="notif_channel_updates_desc">Play Store-da FlareTrack-ın yeni versiyası mövcuddur.</string>
     <string name="notif_channel_water">Su xatırlatması</string>
     <string name="notif_channel_water_desc">Su içib qeyd etmək üçün gündəlik xatırlatma.</string>
     <string name="notif_water_title">Su içmək vaxtıdır</string>
-    <string name="notif_water_text">Bir az su için və onu Fud AI-da qeyd edin.</string>
+    <string name="notif_water_text">Bir az su için və onu FlareTrack-da qeyd edin.</string>
     <string name="grams_value_format">%1$dg</string>
     <string name="grams_value_decimal_format">%1$.1fg</string>
     <string name="kg_value_format">%1$.1f kg</string>
@@ -143,10 +143,10 @@
     <string name="usda_fooddata_central">USDA FoodData Central</string>
     <string name="usda_fdc_api_key_placeholder">API açarı (istəyə bağlı)</string>
     <string name="usda_fdc_get_key">Pulsuz API açarı əldə edin</string>
-    <string name="usda_fdc_settings_footer">Open Food Facts-da və saxladığınız etiketlərdə skan edilmiş barkod üçün qida dəyəri olmadıqda, Fud AI onu öz pulsuz açarınızla USDA FoodData Central-da (əsasən ABŞ məhsulları) axtarır. Yalnız barkod göndərilir, açar olmadan isə heç nə göndərilmir.</string>
+    <string name="usda_fdc_settings_footer">Open Food Facts-da və saxladığınız etiketlərdə skan edilmiş barkod üçün qida dəyəri olmadıqda, FlareTrack onu öz pulsuz açarınızla USDA FoodData Central-da (əsasən ABŞ məhsulları) axtarır. Yalnız barkod göndərilir, açar olmadan isə heç nə göndərilmir.</string>
     <string name="usda_reference_values_title">USDA istinad dəyərləri</string>
     <string name="usda_reference_values_toggle">AI təxminləri üçün USDA dəyərlərindən istifadə et</string>
-    <string name="usda_reference_values_footer">AI uyğun ümumi qidanın adını verdikdə, Fud AI onun kalori və makro təxminini təxmin edilən çəkiyə görə hesablanmış USDA FoodData Central dəyərləri ilə əvəz edir. Məlumatlar tətbiqdə saxlanılır, buna görə əlavə heç nə göndərilmir və açar lazım deyil. Porsiya çəkiləri yenə də təxminidir.</string>
+    <string name="usda_reference_values_footer">AI uyğun ümumi qidanın adını verdikdə, FlareTrack onun kalori və makro təxminini təxmin edilən çəkiyə görə hesablanmış USDA FoodData Central dəyərləri ilə əvəz edir. Məlumatlar tətbiqdə saxlanılır, buna görə əlavə heç nə göndərilmir və açar lazım deyil. Porsiya çəkiləri yenə də təxminidir.</string>
     <string name="usda_reference_mark_description">USDA FoodData Central dəyərləri</string>
     <string name="usda_reference_ingredients_caption">USDA işarəsi kalori və makroları təxmin edilən çəkiyə görə USDA FoodData Central-dan götürülən tərkib hissələrini göstərir.</string>
     <string name="usda_reference_single_food_caption">Qida dəyərləri USDA FoodData Central-dan: %1$s</string>
@@ -293,7 +293,7 @@
 
     <!-- Onboarding -->
     <string name="onboarding_back">Geri</string>
-    <string name="onboarding_logo_description">Fud AI loqosu</string>
+    <string name="onboarding_logo_description">FlareTrack loqosu</string>
     <string name="onboarding_welcome_line1">Ağıllı Yeyin,</string>
     <string name="onboarding_welcome_line2">Daha Yaxşı Yaşa</string>
     <string name="onboarding_welcome_subtitle">Sadəcə şəkil çək, izlə və inkişaf et.\nQidalanmanız sadələşdirildi.</string>
@@ -356,7 +356,7 @@
     <string name="onboarding_health_connect">Qoşul</string>
 
     <string name="onboarding_ai_choice_title">Öz AI-ni Quraşdır</string>
-    <string name="onboarding_ai_choice_subtitle">Fud AI-da AI-ni necə işlətmək istədiyinizi seçin. Tətbiq hər iki halda pulsuz qalır.</string>
+    <string name="onboarding_ai_choice_subtitle">FlareTrack-da AI-ni necə işlətmək istədiyinizi seçin. Tətbiq hər iki halda pulsuz qalır.</string>
     <string name="onboarding_ai_byok_subtitle">Öz AI provayder açarınızı əlavə edin — Gemini, OpenAI, Groq və daha çoxu dəstəklənir.</string>
     <string name="onboarding_ai_byok_card_title">Öz Açarınızı Gətirin</string>
     <string name="onboarding_ai_byok_card_subtitle">Həmişəlik pulsuz — açarınızda limitsiz. Gemini, OpenAI, Groq və s.</string>
@@ -461,7 +461,7 @@
     <!-- Food sheets shared primitives -->
     <string name="sheet_serving">Porsiya</string>
     <string name="recipe_servings_title">Reseptdəki porsiyalar</string>
-    <string name="recipe_servings_footer">Bunu bütün inqrediyentləri əlavə etdikdən sonra təyin edin. Fud AI resepti bölür ki, 1 porsiya qeyd edəsiniz, Saxlanılmış Yeməklər isə həmin porsiya ölçüsünü yadda saxlayır.</string>
+    <string name="recipe_servings_footer">Bunu bütün inqrediyentləri əlavə etdikdən sonra təyin edin. FlareTrack resepti bölür ki, 1 porsiya qeyd edəsiniz, Saxlanılmış Yeməklər isə həmin porsiya ölçüsünü yadda saxlayır.</string>
     <string name="cd_recipe_servings_fewer">Daha az porsiya</string>
     <string name="cd_recipe_servings_more">Daha çox porsiya</string>
     <string name="combine_action">Birləşdir</string>
@@ -471,7 +471,7 @@
     <string name="progressive_meal_title">Mərhələli yemək</string>
     <string name="progressive_meal_description">Foto 1 → 2 → 3 eyni boşqaba əlavə olunan hər tərkib hissəsini izləyir. Tərəzidə görünən fərqlər tərkib hissələrinin çəkisinə çevrilir.</string>
     <string name="progressive_meal_info_title">Mərhələli yemək necə işləyir</string>
-    <string name="progressive_meal_info_body">Hər foto başqa bir tərkib hissəsi əlavə edildikdən sonra eyni boşqabı göstərdikdə bundan istifadə edin. Fotoları ardıcıllıqla saxlayın və tərəzinin ekranını görünən edin. Fud AI hər yeni tərkib hissəsini təxmin etmək üçün ardıcıl tərəzi göstəriciləri arasındakı fərqdən istifadə edir. Fotolar eyni yeməyin sadəcə müxtəlif bucaqlarıdırsa, bunu söndürülmüş saxlayın.</string>
+    <string name="progressive_meal_info_body">Hər foto başqa bir tərkib hissəsi əlavə edildikdən sonra eyni boşqabı göstərdikdə bundan istifadə edin. Fotoları ardıcıllıqla saxlayın və tərəzinin ekranını görünən edin. FlareTrack hər yeni tərkib hissəsini təxmin etmək üçün ardıcıl tərəzi göstəriciləri arasındakı fərqdən istifadə edir. Fotolar eyni yeməyin sadəcə müxtəlif bucaqlarıdırsa, bunu söndürülmüş saxlayın.</string>
     <string name="settings_add_menu_title">+ Menyu</string>
     <string name="settings_add_menu_food_section">Qida əlavə etmə menyusu</string>
     <string name="settings_add_menu_groups">Qruplar</string>
@@ -776,7 +776,7 @@
     <string name="settings_maintenance_from_logs">Qeydlərinə əsasən</string>
     <string name="settings_maintenance_starting">İlkin təxmin</string>
     <string name="settings_activity_count_all">Təkcə addımları yox, bütün məşqlərini hesaba al.</string>
-    <string name="settings_trains_outside_app">Fud AI-dən kənarda məşq edirəm</string>
+    <string name="settings_trains_outside_app">FlareTrack-dən kənarda məşq edirəm</string>
     <string name="optional_calorie_range">İstəyə Bağlı Kalori Aralığı</string>
     <string name="calorie_floor">Minimum kalori (%1$s)</string>
     <string name="calorie_ceiling">Maksimum kalori (%1$s)</string>
@@ -875,7 +875,7 @@
     <string name="settings_water_quick_add_invalid">%1$s qədər miqdar daxil edin.</string>
     <string name="settings_water_quick_add_footer">Bir toxunuşla su qeydi üçün + menyusunda göstərilir.</string>
     <string name="settings_battery_opt">Batareya Optimizasiyası</string>
-    <string name="settings_battery_opt_value">Fud AI-ı ağ siyahıya əlavə et</string>
+    <string name="settings_battery_opt_value">FlareTrack-ı ağ siyahıya əlavə et</string>
 
     <string name="settings_ai_provider">Təminatçı</string>
     <string name="settings_ai_model">Model</string>
@@ -926,7 +926,7 @@
     <string name="settings_rebalance_blocked_title">Yenidən balanslamaq mümkün deyil</string>
     <string name="settings_rebalance_blocked_message">Kalori və digər iki makro kilidlidir, ona görə bu dəyişikliyi qarşılayacaq heç nə qalmır. Kalorinin və ya başqa makronun kilidini açın, sonra yenidən cəhd edin.</string>
     <string name="settings_adaptive_locks_title">Adaptiv hədəflər aktivdir</string>
-    <string name="settings_adaptive_locks_message">Kalori və makroları kilidləmək və ya özünüz təyin etmək üçün Adaptiv hədəfləri söndürün. Aktiv olduqda Fud AI onları hər həftə sizin üçün yenidən hesablayır.</string>
+    <string name="settings_adaptive_locks_message">Kalori və makroları kilidləmək və ya özünüz təyin etmək üçün Adaptiv hədəfləri söndürün. Aktiv olduqda FlareTrack onları hər həftə sizin üçün yenidən hesablayır.</string>
     <string name="settings_recalc_title">Hədəflər yenidən hesablansın?</string>
     <string name="settings_recalc_message">Boy/çəki/fəaliyyət/hədəfinizdən kalorilər və makroları formul standartlarına sıfırlayır. Bütün sabitlənmiş makrolar silinir.</string>
     <string name="settings_recalc_confirm">Yenidən Hesabla</string>
@@ -935,13 +935,13 @@
     <string name="settings_invalid_goal_gain">Çəki artırma hədəfi cari çəkinizdən yuxarı bir hədəf tələb edir.</string>
     <string name="settings_permission_title">İcazə tələb olunur</string>
 
-    <string name="settings_notifications_denied">Bildiriş icazəsi rədd edildi. Xatırlatmalar almaq üçün Sistem Parametrləri → Tətbiqlər → Fud AI → Bildirişlər bölməsində aktivləşdirin.</string>
+    <string name="settings_notifications_denied">Bildiriş icazəsi rədd edildi. Xatırlatmalar almaq üçün Sistem Parametrləri → Tətbiqlər → FlareTrack → Bildirişlər bölməsində aktivləşdirin.</string>
 
     <!-- Notification copy -->
     <string name="notif_weight_log_title">Çəkilmə vaxtıdır</string>
     <string name="notif_weight_log_text">Tərəqqi qrafikinizin dəqiq qalması üçün bugünkü çəkinizi qeyd edin.</string>
     <string name="settings_health_unavailable">Health Connect bu cihazda mövcud deyil. Play Store-dan quraşdırın, sonra düyməyə yenidən toxunun.</string>
-    <string name="settings_health_profile_unsupported">Health Connect Fud AI-ı təsdiqlənmiş kimi göstərə bilər, lakin Android İş profili, Şəxsi məkan və ya klonlanmış tətbiq profilindən Health Connect-ə icazə vermir. Fud AI-ı telefonunuzun əsas profilində quraşdırıb açın.</string>
+    <string name="settings_health_profile_unsupported">Health Connect FlareTrack-ı təsdiqlənmiş kimi göstərə bilər, lakin Android İş profili, Şəxsi məkan və ya klonlanmış tətbiq profilindən Health Connect-ə icazə vermir. FlareTrack-ı telefonunuzun əsas profilində quraşdırıb açın.</string>
     <string name="settings_health_system_unavailable">Health Connect sistem xidməti əlçatan deyil. Android 9 və ya daha yenisini tələb edir; daha yeni telefonda Android və Google Play sistem yeniləmələrini quraşdırın, yenidən başladın, sonra yenidən cəhd edin.</string>
     <string name="settings_get_health_connect">Health Connect-i əldə et</string>
 
@@ -1085,7 +1085,7 @@
         <item quantity="other">%1$d hesablanmış sərfiyyat · baxmaq və ya silmək üçün toxunun</item>
     </plurals>
     <string name="progress_workout_delete_title">Məşq sərfiyyatı silinsin?</string>
-    <string name="progress_workout_delete_message">Bu, hesablanmış sərfiyyatı Fud AI və Health Connect-dən silir. Məşq gündəliyi planınız saxlanılır.</string>
+    <string name="progress_workout_delete_message">Bu, hesablanmış sərfiyyatı FlareTrack və Health Connect-dən silir. Məşq gündəliyi planınız saxlanılır.</string>
     <string name="progress_workout_section">Məşq fəaliyyəti</string>
     <string name="progress_workout_stat_workouts">Məşqlər</string>
     <string name="progress_workout_stat_total">Ümumi sərfiyyat</string>
@@ -1103,7 +1103,7 @@
     <string name="workout_mine_empty_subtitle">Yaratdığınız məşqlər burada görünür.</string>
     <string name="workout_exercise_take_photo">Şəkil çək</string>
     <string name="workout_exercise_camera_denied_title">Kameraya giriş lazımdır</string>
-    <string name="workout_exercise_camera_denied_message">Məşq şəkilləri çəkmək üçün sistem ayarlarında Fud AI tətbiqinə kameradan istifadə icazəsi ver.</string>
+    <string name="workout_exercise_camera_denied_message">Məşq şəkilləri çəkmək üçün sistem ayarlarında FlareTrack tətbiqinə kameradan istifadə icazəsi ver.</string>
     <string name="workout_exercise_ai_fill">Sİ ilə doldur</string>
     <string name="workout_exercise_ai_fill_hint">«Sİ ilə doldur» bu şəkli Sİ provayderinə göndərir. Yadda saxlamazdan əvvəl təklif olunan məlumatları yoxla.</string>
     <string name="filter_all">Hamısı</string>
@@ -1111,7 +1111,7 @@
     <string name="hide_details">Təfərrüatları gizlət</string>
     <string name="instructions">Təlimatlar</string>
     <string name="watch_on_youtube">YouTube-da izlə</string>
-    <string name="watch_on_youtube_hint">YouTube axtarışını açır — rəsmi Fud AI videosu deyil</string>
+    <string name="watch_on_youtube_hint">YouTube axtarışını açır — rəsmi FlareTrack videosu deyil</string>
     <string name="label_category">Kateqoriya</string>
     <string name="label_equipment">Avadanlıq</string>
     <string name="label_force">Qüvvə</string>
@@ -1135,14 +1135,14 @@
     <string name="progress_steps_no_range">Bu aralıqda addım məlumatı yoxdur</string>
     <string name="progress_steps_footnote">Health Connect-dən gündəlik addım cəmi.</string>
     <string name="progress_steps_weekly_note">Sütunlar hər həftə üçün orta gündəlik addım sayını göstərir.</string>
-    <string name="progress_steps_history_note">Health Connect yalnız Fud AI-ı qoşmazdan təxminən 30 gün əvvəldən olan addımları paylaşır, buna görə köhnə günlər görünməyə bilər.</string>
+    <string name="progress_steps_history_note">Health Connect yalnız FlareTrack-ı qoşmazdan təxminən 30 gün əvvəldən olan addımları paylaşır, buna görə köhnə günlər görünməyə bilər.</string>
     <string name="progress_steps_chart_description">%1$s – %2$s addım qrafiki. Cəmi %3$s addım; ən yaxşı gün %4$s addım.</string>
     <string name="progress_log_body_fat">Bədən yağını qeyd et</string>
     <string name="progress_log_first_body_fat">Trendləri görmək üçün ilk bədən yağı %-ni qeyd edin</string>
     <string name="progress_log_body_fat_title">Bədən yağını qeyd et</string>
     <string name="notif_body_fat_log_title">Bədən yağı yoxlanışı</string>
     <string name="notif_body_fat_log_text">Bədən tərkibi trendinizi izləmək üçün bugünkü bədən yağı faizinizi qeyd edin.</string>
-    <string name="settings_health_denied">Health Connect giriş icazəsi vermədi. Health Connect-i açın və Fud AI-ın sinxronlaşdırmasını istədiyiniz məlumat növlərinə icazə verin. Enerjiyə əsaslanan hədəflər həm Aktiv, həm də Ümumi kaloriləri tələb edir.</string>
+    <string name="settings_health_denied">Health Connect giriş icazəsi vermədi. Health Connect-i açın və FlareTrack-ın sinxronlaşdırmasını istədiyiniz məlumat növlərinə icazə verin. Enerjiyə əsaslanan hədəflər həm Aktiv, həm də Ümumi kaloriləri tələb edir.</string>
     <string name="saved_meals_search_placeholder">Saxlanılan yeməklərdə axtarın</string>
     <string name="saved_meals_no_match">Uyğun yemək tapılmadı</string>
     <string name="settings_section_custom_instructions">Fərdi AI Təlimatları</string>
@@ -1153,7 +1153,7 @@
     <string name="settings_section_fallback">Ehtiyat Provayder</string>
     <string name="settings_enable_fallback">Ehtiyatı aktivləşdir</string>
     <string name="settings_fallback_footer">Əsas provayderin uğursuz olarsa (yüklənmə, sürət limiti, şəbəkə xətası), tətbiq avtomatik olaraq bu ehtiyat provayderlə yenidən cəhd edir. Əsas ilə eyni provayder seçilə bilər — sadəcə fərqli model seç.</string>
-    <string name="widget_all_metrics_label">Fud AI Bu gün</string>
+    <string name="widget_all_metrics_label">FlareTrack Bu gün</string>
     <string name="widget_all_metrics_description">Bu günün kalorilərini, zülalını, karbohidratını və yağını bir vidcetdə görün.</string>
     <string name="settings_needs_health_connect">Health Connect tələb olunur</string>
     <string name="settings_adaptive_goals">Adaptiv hədəflər</string>
@@ -1189,15 +1189,15 @@
     <string name="cloud_backup_now">İndi ehtiyat nüsxə çıxar</string>
     <string name="cloud_backup_restore_now">İndi bərpa et</string>
     <string name="cloud_backup_delete">Bulud ehtiyat nüsxəsini sil</string>
-    <string name="cloud_backup_delete_message">Fud AI faylını Google Drive-dan silir. Bu telefon dəyişmir.</string>
+    <string name="cloud_backup_delete_message">FlareTrack faylını Google Drive-dan silir. Bu telefon dəyişmir.</string>
     <string name="cloud_backup_last">Son ehtiyat nüsxə: %1$s</string>
     <string name="cloud_backup_signed_in">%1$s kimi daxil olunub</string>
     <string name="cloud_backup_sign_out">Çıxış et</string>
     <string name="cloud_backup_switch_account">Google hesabını dəyiş</string>
     <string name="cloud_backup_turn_on">Aktiv et</string>
     <string name="cloud_backup_sign_in_failed">Google girişi tamamlanmadı. Yenidən cəhd edin.</string>
-    <string name="cloud_backup_error_not_backup">Bu, Fud AI ehtiyat nüsxəsi deyil.</string>
-    <string name="cloud_backup_error_needs_newer_app">Bu ehtiyat nüsxə üçün Fud AI-ın daha yeni versiyası lazımdır.</string>
+    <string name="cloud_backup_error_not_backup">Bu, FlareTrack ehtiyat nüsxəsi deyil.</string>
+    <string name="cloud_backup_error_needs_newer_app">Bu ehtiyat nüsxə üçün FlareTrack-ın daha yeni versiyası lazımdır.</string>
     <string name="cloud_backup_restore_no_space">Bu ehtiyat nüsxəni bərpa etmək üçün kifayət qədər boş yaddaş yoxdur. Bir az yer boşaldın və yenidən cəhd edin.</string>
     <string name="export_diary_title">Qida gündəliyini ixrac et</string>
     <string name="import_diary_title">Qida gündəliyini idxal et</string>
@@ -1274,9 +1274,9 @@
     <string name="water_progress">%1$d / %2$d ml</string>
     <string name="unit_ml">ml</string>
     <string name="notif_update_title">Yeniləmə mövcuddur</string>
-    <string name="notif_update_text">Fud AI-ın yeni versiyası hazırdır. Yeniləmək üçün toxunun.</string>
+    <string name="notif_update_text">FlareTrack-ın yeni versiyası hazırdır. Yeniləmək üçün toxunun.</string>
     <string name="notif_channel_announcements">Elanlar</string>
-    <string name="notif_channel_announcements_desc">Fud AI-dan arabir birdəfəlik xəbərlər, məsələn Product Hunt-da təqdimat.</string>
+    <string name="notif_channel_announcements_desc">FlareTrack-dan arabir birdəfəlik xəbərlər, məsələn Product Hunt-da təqdimat.</string>
     <string name="notif_product_hunt_title">Fud AI artıq Product Hunt-dadır 🚀</string>
     <string name="notif_product_hunt_text">Biz indicə yayımlandıq! Səs vermək üçün toxunun və daha çox insanın Fud AI-ı tapmasına kömək edin.</string>
     <string name="post_update_product_hunt_title">Fud AI artıq Product Hunt-dadır</string>
@@ -1285,7 +1285,7 @@
     <string name="post_update_meet_dev_title">Tərtibatçı ilə tanış olun</string>
     <string name="post_update_meet_dev_greeting">Salam, mən Apoorv-am 👋</string>
     <string name="post_update_meet_dev_body">Fud AI-ı tək və açıq şəkildə hazırlayıram. Gəlin salam deyin, rəyinizi bölüşün və ya sadəcə izləyin — bu, həqiqətən kömək edir.</string>
-    <string name="post_update_outside_workouts_title">Fud AI-dən kənarda məşq edirsən?</string>
+    <string name="post_update_outside_workouts_title">FlareTrack-dən kənarda məşq edirsən?</string>
     <string name="home_menu_barcode">Barkod</string>
     <string name="settings_calc_methods">Hesablama üsulları</string>
     <string name="settings_max_tokens">Cavab tokenlərinin maksimumu</string>
@@ -1305,7 +1305,7 @@
     <string name="settings_pace_gain_format">Həftədə %1$s artım</string>
     <string name="vm_health_connect_needed">Health Connect lazımdır</string>
     <string name="vm_not_enough_energy">Kifayət qədər enerji məlumatı yoxdur</string>
-    <string name="vm_adaptive_on_message">Adaptiv hədəflər aktivdir. Kifayət qədər qida və çəki məlumatı olduqdan sonra Fud AI həftədə bir dəfə yoxlayacaq.</string>
+    <string name="vm_adaptive_on_message">Adaptiv hədəflər aktivdir. Kifayət qədər qida və çəki məlumatı olduqdan sonra FlareTrack həftədə bir dəfə yoxlayacaq.</string>
     <string name="vm_goals_recalculated">Hədəflər yenidən hesablandı</string>
     <plurals name="import_add_meals_title">
         <item quantity="one">Paylaşılan yeməyi əlavə et</item>
@@ -1315,7 +1315,7 @@
     <string name="import_add_to_log">Jurnala Əlavə Et</string>
     <string name="import_add_to_log_many_format">Jurnala %1$d əlavə et · %2$d kkal</string>
     <string name="settings_not_medical_title">Tibbi məsləhət deyil</string>
-    <string name="settings_not_medical_body" formatted="false">Fud AI tibbi alət deyil, təxmin alətidir. Proqnoz tənlikləri təbii xəta daşıyır (BMR üçün adətən ±10%). Əhəmiyyətli pəhriz dəyişikliklərindən əvvəl — xüsusən xəstəliyiniz varsa, hamiləsinizsə və ya əmizdirirsinizsə, 18 yaşdan kiçiksinizsə və ya yemə pozuntusu ilə mübarizə aparırsınızsa — sertifikatlı dietoloq, həkim və ya idman həkimi ilə məsləhətləşin.</string>
+    <string name="settings_not_medical_body" formatted="false">FlareTrack tibbi alət deyil, təxmin alətidir. Proqnoz tənlikləri təbii xəta daşıyır (BMR üçün adətən ±10%). Əhəmiyyətli pəhriz dəyişikliklərindən əvvəl — xüsusən xəstəliyiniz varsa, hamiləsinizsə və ya əmizdirirsinizsə, 18 yaşdan kiçiksinizsə və ya yemə pozuntusu ilə mübarizə aparırsınızsa — sertifikatlı dietoloq, həkim və ya idman həkimi ilə məsləhətləşin.</string>
     <string name="settings_waist_cm_format">Bel %1$.0f sm</string>
     <string name="settings_waist_in_format">Bel %1$.0f düym</string>
     <string name="export_range_today">Bu gün</string>
@@ -1323,8 +1323,8 @@
     <string name="export_range_month">Bu ay</string>
     <string name="export_range_all">Bütün dövr</string>
     <string name="export_range_custom">Fərdi</string>
-    <string name="vm_health_connect_needed_msg">Fud AI-ın Health Connect-də Aktiv və Ümumi kaloriləri oxumasına icazə verin, sonra Enerji sərfini yenidən aktiv edin.</string>
-    <string name="vm_not_enough_energy_msg">Ölçülmüş sərfdən istifadə etməzdən əvvəl Fud AI-a ən azı son 3 günün Health Connect enerji məlumatı lazımdır.</string>
+    <string name="vm_health_connect_needed_msg">FlareTrack-ın Health Connect-də Aktiv və Ümumi kaloriləri oxumasına icazə verin, sonra Enerji sərfini yenidən aktiv edin.</string>
+    <string name="vm_not_enough_energy_msg">Ölçülmüş sərfdən istifadə etməzdən əvvəl FlareTrack-a ən azı son 3 günün Health Connect enerji məlumatı lazımdır.</string>
     <string name="nutrient_short_sat_fat">Doymuş yağ</string>
     <string name="nutrient_short_vit_a">Vit A</string>
     <string name="nutrient_short_vit_c">Vit C</string>
@@ -1366,7 +1366,7 @@
     <string name="settings_quick_actions">Sürətli əməliyyatlar</string>
     <string name="settings_app_icon_shortcuts">Tətbiq ikonu qısayolları</string>
     <string name="settings_quick_action_number">Sürətli əməliyyat %1$d</string>
-    <string name="settings_quick_actions_footer">Bu qısayollardan istifadə etmək üçün Fud AI tətbiq ikonunu basılı saxlayın. Hər slot seçilmiş əməliyyatı birbaşa açır.</string>
+    <string name="settings_quick_actions_footer">Bu qısayollardan istifadə etmək üçün FlareTrack tətbiq ikonunu basılı saxlayın. Hər slot seçilmiş əməliyyatı birbaşa açır.</string>
     <string name="about_litert_notices">LiteRT-LM üçün üçüncü tərəf bildirişləri</string>
     <string name="about_litert_notices_load_error">LiteRT-LM üçün üçüncü tərəf bildirişlərini yükləmək mümkün olmadı.</string>
     <string name="settings_model_source">Modelin mənbəyi</string>
@@ -1414,7 +1414,7 @@
     <string name="cd_open_camera">Kameranı aç</string>
     <string name="cd_close_camera">Kameranı bağla</string>
     <string name="cd_save_photo">Şəkli yadda saxla</string>
-    <string name="gallery_folder_name">Fud AI</string>
+    <string name="gallery_folder_name">FlareTrack</string>
     <string name="photo_saved_to_gallery">Şəkil yadda saxlanıldı</string>
     <string name="photo_save_failed">Şəkil yadda saxlanmadı</string>
     <string name="photo_save_permission_denied">Foto girişinə icazə verilmədi</string>
@@ -1581,14 +1581,14 @@
     <string name="quick_action_recent">Son</string>
     <string name="quick_action_manual">Əl ilə</string>
     <string name="coach_transcribing">Transkripsiya edilir…</string>
-    <string name="import_error_invalid_file">Bu, etibarlı Fud AI qida gündəliyi JSON faylı deyil.</string>
+    <string name="import_error_invalid_file">Bu, etibarlı FlareTrack qida gündəliyi JSON faylı deyil.</string>
     <string name="import_error_unsupported_format">Bu qida gündəliyi formatı dəstəklənmir.</string>
     <string name="import_error_no_entries">Seçilmiş gündəlikdə heç bir qida və ya su qeydi yoxdur.</string>
     <string name="import_error_invalid_date">Gündəlikdə yanlış tarix və ya vaxt var: %1$s.</string>
     <string name="import_error_invalid_meal">Gündəlikdə naməlum yemək növü var: %1$s.</string>
     <string name="import_error_invalid_water">Gündəlikdə yanlış su qeydi var.</string>
     <string name="import_error_invalid_entry">Gündəlikdə yanlış qida qeydi var: %1$s.</string>
-    <string name="body_measurements_intro" formatted="false">İstəyə bağlı. Fud AI bunları bel-omba, bel-boy nisbətlərinə, bədən yağı faizinə və bədən quruluşu ölçüsünə çevirir, hədəflərinizi yenidən hesablayanda və Məşqçidə onlardan istifadə edir.</string>
+    <string name="body_measurements_intro" formatted="false">İstəyə bağlı. FlareTrack bunları bel-omba, bel-boy nisbətlərinə, bədən yağı faizinə və bədən quruluşu ölçüsünə çevirir, hədəflərinizi yenidən hesablayanda və Məşqçidə onlardan istifadə edir.</string>
     <string name="barcode_fallback_name">Barkod %1$s</string>
     <string name="exercise_database_metadata">Verilənlər bazası metadatası</string>
     <string name="workout_all_exercises">Bütün hərəkətlər</string>
@@ -1638,7 +1638,7 @@
     <string name="workout_text_question_sets">%1$s üçün neçə set və təkrar etdiniz?</string>
     <string name="workout_rpe_scale_strength">Güc 1–10</string>
     <string name="settings_recalculate_failed_title">Yenidən hesablamaq mümkün olmadı</string>
-    <string name="settings_recalculate_failed_message">Fud AI süni intellekt provayderinizə qoşula bilmədi, ona görə hədəfləriniz dəyişmədi. Parametrlərdə süni intellekt provayderinizi və API açarınızı yoxlayıb yenidən cəhd edin.</string>
+    <string name="settings_recalculate_failed_message">FlareTrack süni intellekt provayderinizə qoşula bilmədi, ona görə hədəfləriniz dəyişmədi. Parametrlərdə süni intellekt provayderinizi və API açarınızı yoxlayıb yenidən cəhd edin.</string>
     <string name="calculation_open_source_link">Mənbəni aç</string>
     <string name="about_version_unknown">Naməlum</string>
     <string name="about_update_build">yığım %1$d</string>
@@ -1702,18 +1702,18 @@
     <string name="voice_qwen_workspace_clear">İş sahəsini təmizlə</string>
     <string name="delete_food_count">Qida qeydləri: %1$d</string>
     <string name="delete_food_health_toggle">Health Connect-dəki uyğun qidalanma məlumatlarını da sil</string>
-    <string name="delete_food_local_warning">Bu, önbaxışdakı qeydləri yalnız Fud AI-dan silir. Health Connect-dəki nüsxələr saxlanılır.</string>
-    <string name="delete_food_health_warning">Bu, önbaxışdakı qeydləri silir və Fud AI-ın Health Connect-ə yazdığı uyğun qidalanma məlumatlarının silinməsini də tələb edir.</string>
-    <string name="delete_food_health_failed">Qida qeydləri Fud AI-dan silindi, lakin bəzi Health Connect qeydlərini silmək mümkün olmadı.</string>
+    <string name="delete_food_local_warning">Bu, önbaxışdakı qeydləri yalnız FlareTrack-dan silir. Health Connect-dəki nüsxələr saxlanılır.</string>
+    <string name="delete_food_health_warning">Bu, önbaxışdakı qeydləri silir və FlareTrack-ın Health Connect-ə yazdığı uyğun qidalanma məlumatlarının silinməsini də tələb edir.</string>
+    <string name="delete_food_health_failed">Qida qeydləri FlareTrack-dan silindi, lakin bəzi Health Connect qeydlərini silmək mümkün olmadı.</string>
     <string name="delete_food_failed">Qida qeydlərinin silinməsini tamamlamaq mümkün olmadı. Yenidən cəhd etməzdən əvvəl gündəliyinizi yoxlayın.</string>
     <string name="settings_health_water_sync">Su qeydlərini Health Connect-ə yaz</string>
-    <string name="settings_health_water_sync_note">Defolt olaraq söndürülüb. Fud AI-dakı yeni və ya dəyişdirilmiş su qeydlərini, gündəlik idxalından gələn dəyişikliklər daxil olmaqla, yazır. Bunu söndürmək artıq paylaşılmış qeydləri silmir.</string>
+    <string name="settings_health_water_sync_note">Defolt olaraq söndürülüb. FlareTrack-dakı yeni və ya dəyişdirilmiş su qeydlərini, gündəlik idxalından gələn dəyişikliklər daxil olmaqla, yazır. Bunu söndürmək artıq paylaşılmış qeydləri silmir.</string>
     <string name="settings_health_water_import">Digər tətbiqlərdən suyu say</string>
     <string name="settings_health_water_import_note">Bunu yandırdığınız gündən etibarən digər tətbiqlərin Health Connect-də saxladığı suyu əlavə edir. Söndürəndə artıq burada olan su qalır.</string>
     <string name="failed_meal_draft_save">Qaralama kimi saxla</string>
     <string name="failed_meal_draft_retry">Qaralamanı yenidən təhlil et</string>
     <string name="failed_meal_draft_error">Saxlanmış yemək qaralamasını açmaq mümkün olmadı.</string>
-    <string name="widget_enable_in_app">Fud AI-da aktivləşdirin</string>
+    <string name="widget_enable_in_app">FlareTrack-da aktivləşdirin</string>
     <string name="ai_provider_local_gemma_e4b">Gemma 4 E4B (cihazda)</string>
     <string name="settings_speech_model">Transkripsiya modeli</string>
     <string name="voice_qwen_workspace_help">Alibaba Model Studio-nun Sinqapur regionundakı iş sahəsinin ID-sini və həmin iş sahəsinin açarını daxil edin. Qwen Live söhbət API açarınızdan istifadə etmir.</string>
@@ -1764,7 +1764,7 @@
     <string name="cloud_backup_error_network">Google Drive-a qoşulmaq mümkün olmadı. Bağlantınızı yoxlayıb yenidən cəhd edin.</string>
     <string name="cloud_backup_error_corrupt">Ehtiyat nüsxə faylı zədələnib və ya natamamdır. Yenidən cəhd edin.</string>
     <string name="cloud_backup_error_local_io">Bu telefondakı faylı oxumaq və ya yazmaq mümkün olmadı.</string>
-    <string name="cloud_backup_sign_in_unregistered">Google, Drive ehtiyat nüsxəsi üçün tətbiqin bu versiyasını tanımır. Onu Google Play-dən quraşdırmısınızsa, Fud AI dəstək xidməti ilə əlaqə saxlayın.</string>
+    <string name="cloud_backup_sign_in_unregistered">Google, Drive ehtiyat nüsxəsi üçün tətbiqin bu versiyasını tanımır. Onu Google Play-dən quraşdırmısınızsa, FlareTrack dəstək xidməti ilə əlaqə saxlayın.</string>
     <string name="vm_goals_updated_format">Yeniləndi: %1$s.</string>
     <string name="about_sherpa_notices_load_error">Sherpa-ONNX bildirişlərini yükləmək mümkün olmadı.</string>
     <string name="workout_day_push">İtələmə</string>
@@ -1843,7 +1843,7 @@
     <string name="challenge_nutrition_now">%1$s / %2$s · %3$s / %4$s q protein</string>
     <string name="challenge_workout_done">Tamamlandı</string>
     <string name="challenge_count_health_workouts">Health Connect məşqlərini nəzərə al</string>
-    <string name="challenge_rule_workout">Fud AI-da məşq və ya, bunu aktiv etsəniz, Health Connect-dən gələn məşq.</string>
+    <string name="challenge_rule_workout">FlareTrack-da məşq və ya, bunu aktiv etsəniz, Health Connect-dən gələn məşq.</string>
     <string name="home_planned">Planlaşdırılıb</string>
     <string name="home_planned_hint">Planlaşdırılan yemək həmin gün gələndə nəzərə alınır.</string>
     <string name="onboarding_target_below_healthy_weight">Bu hədəf boyunuz üçün sağlam çəki aralığından aşağıdır. Əvvəlcə həkimlə məsləhətləşin.</string>

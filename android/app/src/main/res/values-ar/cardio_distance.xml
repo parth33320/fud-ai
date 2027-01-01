@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">كل عمود يمثل أسبوعًا واحدًا. تُحتسب التمارين التي سجلتها والمستوردة معًا، والتمرين الموجود في كليهما يُحتسب مرة واحدة.</string>
     <string name="cardio_pace_note">كلما ارتفع الخط كانت السرعة أكبر.</string>
     <string name="cardio_health_access">مسافة التمارين</string>
-    <string name="cardio_health_access_help">يعرض مسافة التمارين القادمة من التطبيقات الأخرى مع وتيرتها أو سرعتها. يقرؤها Fud AI فقط.</string>
+    <string name="cardio_health_access_help">يعرض مسافة التمارين القادمة من التطبيقات الأخرى مع وتيرتها أو سرعتها. يقرؤها FlareTrack فقط.</string>
 </resources>

@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Kayıtlı anahtarınız değiştirilsin mi?</string>
     <string name="ai_sign_in_replace_key_message">Oturum açmak, kaydettiğiniz %1$s anahtarının yerine geçer.</string>
     <string name="ai_sign_in_replace_sign_in_title">Oturumunuz değiştirilsin mi?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Bir anahtar kaydederseniz Fud AI’da %1$s oturumunuz kapanır.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Bir anahtar kaydederseniz FlareTrack’da %1$s oturumunuz kapanır.</string>
     <string name="ai_sign_in_replace">Değiştir</string>
     <string name="ai_sign_in_key_left_title">Oturum kapatıldı</string>
     <string name="ai_sign_in_key_left_message">Anahtar bu telefondan silindi, ancak OpenRouter hesabınızda hâlâ duruyor. Oradan silebilirsiniz.</string>

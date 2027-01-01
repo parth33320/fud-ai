@@ -217,9 +217,9 @@
             android:name=".RedLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_red"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_red_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -234,9 +234,9 @@
             android:name=".OrangeLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_orange"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_orange_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -251,9 +251,9 @@
             android:name=".GreenLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_green"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_green_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -268,9 +268,9 @@
             android:name=".MintLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_mint"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_mint_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -285,9 +285,9 @@
             android:name=".TealLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_teal"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_teal_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -302,9 +302,9 @@
             android:name=".BlueLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_blue"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_blue_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -319,9 +319,9 @@
             android:name=".PurpleLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_purple"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_purple_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -336,9 +336,9 @@
             android:name=".YellowLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_yellow"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_yellow_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -353,9 +353,9 @@
             android:name=".CoralLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_coral"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_coral_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -370,9 +370,9 @@
             android:name=".RoseGoldLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_rose_gold"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_rose_gold_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -387,9 +387,9 @@
             android:name=".MochaBrownLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_mocha_brown"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_mocha_brown_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -404,9 +404,9 @@
             android:name=".IndigoLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_indigo"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_indigo_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -421,9 +421,9 @@
             android:name=".LavenderLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_lavender"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_lavender_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -438,9 +438,9 @@
             android:name=".SkyCyanLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_sky_cyan"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_sky_cyan_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -455,9 +455,9 @@
             android:name=".GraphiteLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_graphite"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_graphite_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -472,9 +472,9 @@
             android:name=".BabyPinkLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_baby_pink"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_baby_pink_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -489,9 +489,9 @@
             android:name=".LimeLauncherActivity"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher_lime"
+            android:icon="@mipmap/ic_launcher"
             android:label="${launcherAppName}"
-            android:roundIcon="@mipmap/ic_launcher_lime_round"
+            android:roundIcon="@mipmap/ic_launcher_round"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

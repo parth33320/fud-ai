@@ -1,21 +1,21 @@
 <resources>
-    <string name="app_name">Fud AI</string>
+    <string name="app_name">FlareTrack</string>
 
     <!-- Widgets -->
-    <string name="widget_calorie_label">Fud AI Kalorien</string>
+    <string name="widget_calorie_label">FlareTrack Kalorien</string>
     <string name="widget_calorie_description">Sieh dir die heutigen Kalorien und Makros auf einen Blick an.</string>
-    <string name="widget_protein_label">Fud AI Protein</string>
+    <string name="widget_protein_label">FlareTrack Protein</string>
     <string name="widget_protein_description">Sieh dir den heutigen Protein-Fortschritt auf einen Blick an.</string>
-    <string name="widget_water_label">Fud AI Wasser</string>
+    <string name="widget_water_label">FlareTrack Wasser</string>
     <string name="widget_water_description">Sieh deinen Wasser-Fortschritt von heute auf einen Blick.</string>
     <string name="widget_nutrients_label">Nährstoffe</string>
     <string name="widget_nutrients_description">Bis zu 8 Nährstoffe deiner Wahl als Liste.</string>
     <string name="widget_log_food_label">Essen eintragen</string>
-    <string name="widget_log_food_description">Tippe, um Fud AI direkt mit deiner gewählten Erfassungsmethode zu öffnen.</string>
+    <string name="widget_log_food_description">Tippe, um FlareTrack direkt mit deiner gewählten Erfassungsmethode zu öffnen.</string>
     <string name="widget_log_food_choose">Wähle, welche Erfassungsmethode sich öffnet, wenn du auf das Widget tippst.</string>
-    <string name="widget_water_disabled">Aktiviere Wasser-Tracking in Fud AI</string>
+    <string name="widget_water_disabled">Aktiviere Wasser-Tracking in FlareTrack</string>
     <string name="widget_open_to_refresh">App zum Aktualisieren öffnen</string>
-    <string name="widget_refresh_needed_description">Das Fud AI-Widget muss aktualisiert werden. Öffne Fud AI.</string>
+    <string name="widget_refresh_needed_description">Das FlareTrack-Widget muss aktualisiert werden. Öffne FlareTrack.</string>
     <string name="widget_today">Heute</string>
     <string name="widget_protein">Protein</string>
     <string name="widget_calories">Kalorien</string>
@@ -100,11 +100,11 @@
     <string name="notif_channel_body_fat">Erinnerung zum Körperfett-Eintrag</string>
     <string name="notif_channel_body_fat_desc">Tägliche Erinnerung, einen Körperfettwert einzutragen.</string>
     <string name="notif_channel_updates">App-Updates</string>
-    <string name="notif_channel_updates_desc">Eine neue Version von Fud AI ist im Play Store verfügbar.</string>
+    <string name="notif_channel_updates_desc">Eine neue Version von FlareTrack ist im Play Store verfügbar.</string>
     <string name="notif_channel_water">Trinkerinnerung</string>
     <string name="notif_channel_water_desc">Tägliche Erinnerung, Wasser zu trinken und einzutragen.</string>
     <string name="notif_water_title">Zeit, etwas zu trinken</string>
-    <string name="notif_water_text">Trink etwas Wasser und trag es in Fud AI ein.</string>
+    <string name="notif_water_text">Trink etwas Wasser und trag es in FlareTrack ein.</string>
     <string name="grams_value_format">%1$dg</string>
     <string name="grams_value_decimal_format">%1$.1fg</string>
     <string name="kg_value_format">%1$.1f kg</string>
@@ -143,10 +143,10 @@
     <string name="usda_fooddata_central">USDA FoodData Central</string>
     <string name="usda_fdc_api_key_placeholder">API-Schlüssel (optional)</string>
     <string name="usda_fdc_get_key">Kostenlosen API-Schlüssel holen</string>
-    <string name="usda_fdc_settings_footer">Wenn weder Open Food Facts noch deine gespeicherten Nährwertangaben Nährwerte für einen gescannten Barcode haben, sucht Fud AI ihn mit deinem eigenen kostenlosen Schlüssel in USDA FoodData Central (überwiegend US-Produkte). Gesendet wird nur der Barcode, und ohne Schlüssel wird nichts gesendet.</string>
+    <string name="usda_fdc_settings_footer">Wenn weder Open Food Facts noch deine gespeicherten Nährwertangaben Nährwerte für einen gescannten Barcode haben, sucht FlareTrack ihn mit deinem eigenen kostenlosen Schlüssel in USDA FoodData Central (überwiegend US-Produkte). Gesendet wird nur der Barcode, und ohne Schlüssel wird nichts gesendet.</string>
     <string name="usda_reference_values_title">USDA-Referenzwerte</string>
     <string name="usda_reference_values_toggle">USDA-Werte für KI-Schätzungen verwenden</string>
-    <string name="usda_reference_values_footer">Wenn die KI ein passendes generisches Lebensmittel nennt, ersetzt Fud AI ihre Kalorien- und Makroschätzung durch Werte aus USDA FoodData Central, berechnet aus dem geschätzten Gewicht. Die Daten sind in der App gespeichert, es wird also nichts zusätzlich gesendet und kein Schlüssel benötigt. Die Portionsgewichte bleiben Schätzungen.</string>
+    <string name="usda_reference_values_footer">Wenn die KI ein passendes generisches Lebensmittel nennt, ersetzt FlareTrack ihre Kalorien- und Makroschätzung durch Werte aus USDA FoodData Central, berechnet aus dem geschätzten Gewicht. Die Daten sind in der App gespeichert, es wird also nichts zusätzlich gesendet und kein Schlüssel benötigt. Die Portionsgewichte bleiben Schätzungen.</string>
     <string name="usda_reference_mark_description">Werte aus USDA FoodData Central</string>
     <string name="usda_reference_ingredients_caption">USDA kennzeichnet Zutaten, deren Kalorien und Makros für das geschätzte Gewicht aus USDA FoodData Central stammen.</string>
     <string name="usda_reference_single_food_caption">Nährwerte aus USDA FoodData Central: %1$s</string>
@@ -293,7 +293,7 @@
 
     <!-- Onboarding -->
     <string name="onboarding_back">Zurück</string>
-    <string name="onboarding_logo_description">Fud AI Logo</string>
+    <string name="onboarding_logo_description">FlareTrack Logo</string>
     <string name="onboarding_welcome_line1">Iss clever,</string>
     <string name="onboarding_welcome_line2">Lebe besser</string>
     <string name="onboarding_welcome_subtitle">Einfach fotografieren, tracken und durchstarten.\nDeine Ernährung, vereinfacht.</string>
@@ -356,7 +356,7 @@
     <string name="onboarding_health_connect">Verbinden</string>
 
     <string name="onboarding_ai_choice_title">Richte deine KI ein</string>
-    <string name="onboarding_ai_choice_subtitle">Wähle, wie du KI in Fud AI nutzen möchtest. Die App bleibt in beiden Fällen kostenlos.</string>
+    <string name="onboarding_ai_choice_subtitle">Wähle, wie du KI in FlareTrack nutzen möchtest. Die App bleibt in beiden Fällen kostenlos.</string>
     <string name="onboarding_ai_byok_subtitle">Füge deinen eigenen KI-Anbieter-Schlüssel hinzu — Gemini, OpenAI, Groq und mehr werden unterstützt.</string>
     <string name="onboarding_ai_byok_card_title">Eigenen Schlüssel mitbringen</string>
     <string name="onboarding_ai_byok_card_subtitle">Für immer kostenlos — unbegrenzt mit deinem Schlüssel. Gemini, OpenAI, Groq &amp; mehr.</string>
@@ -471,7 +471,7 @@
     <!-- Food sheets shared primitives -->
     <string name="sheet_serving">Portion</string>
     <string name="recipe_servings_title">Portionen im Rezept</string>
-    <string name="recipe_servings_footer">Lege das fest, nachdem du alle Zutaten hinzugefügt hast. Fud AI teilt das Rezept auf, sodass du 1 Portion einträgst, und Gespeicherte Mahlzeiten behalten diese Portionsgröße.</string>
+    <string name="recipe_servings_footer">Lege das fest, nachdem du alle Zutaten hinzugefügt hast. FlareTrack teilt das Rezept auf, sodass du 1 Portion einträgst, und Gespeicherte Mahlzeiten behalten diese Portionsgröße.</string>
     <string name="cd_recipe_servings_fewer">Weniger Portionen</string>
     <string name="cd_recipe_servings_more">Mehr Portionen</string>
     <string name="combine_action">Kombinieren</string>
@@ -481,7 +481,7 @@
     <string name="progressive_meal_title">Schrittweise Mahlzeit</string>
     <string name="progressive_meal_description">Foto 1 → 2 → 3 begleitet jede Zutat, die auf denselben Teller kommt. Sichtbare Unterschiede auf der Waage werden zu Zutatengewichten.</string>
     <string name="progressive_meal_info_title">So funktioniert die schrittweise Mahlzeit</string>
-    <string name="progressive_meal_info_body">Nutze dies, wenn jedes Foto denselben Teller zeigt, nachdem eine weitere Zutat hinzugefügt wurde. Halte die Fotos in der richtigen Reihenfolge und sorge dafür, dass die Anzeige der Waage sichtbar ist. Fud AI schätzt jede neue Zutat anhand der Differenz zwischen aufeinanderfolgenden Waagenwerten. Lass es aus, wenn die Fotos nur verschiedene Blickwinkel derselben Mahlzeit zeigen.</string>
+    <string name="progressive_meal_info_body">Nutze dies, wenn jedes Foto denselben Teller zeigt, nachdem eine weitere Zutat hinzugefügt wurde. Halte die Fotos in der richtigen Reihenfolge und sorge dafür, dass die Anzeige der Waage sichtbar ist. FlareTrack schätzt jede neue Zutat anhand der Differenz zwischen aufeinanderfolgenden Waagenwerten. Lass es aus, wenn die Fotos nur verschiedene Blickwinkel derselben Mahlzeit zeigen.</string>
     <string name="settings_add_menu_title">+-Menü</string>
     <string name="settings_add_menu_food_section">Menü „Essen hinzufügen“</string>
     <string name="settings_add_menu_groups">Gruppen</string>
@@ -786,7 +786,7 @@
     <string name="settings_maintenance_from_logs">Aus deinen Einträgen</string>
     <string name="settings_maintenance_starting">Erste Schätzung</string>
     <string name="settings_activity_count_all">Zähle dein ganzes Training mit, nicht nur Schritte.</string>
-    <string name="settings_trains_outside_app">Ich trainiere außerhalb von Fud AI</string>
+    <string name="settings_trains_outside_app">Ich trainiere außerhalb von FlareTrack</string>
     <string name="optional_calorie_range">Optionaler Kalorienbereich</string>
     <string name="calorie_floor">Kalorienuntergrenze (%1$s)</string>
     <string name="calorie_ceiling">Kalorienobergrenze (%1$s)</string>
@@ -885,7 +885,7 @@
     <string name="settings_water_quick_add_invalid">Gib eine Menge bis %1$s ein.</string>
     <string name="settings_water_quick_add_footer">Erscheinen im +-Menü, um Wasser mit einem Tippen zu erfassen.</string>
     <string name="settings_battery_opt">Akku-Optimierung</string>
-    <string name="settings_battery_opt_value">Fud AI auf Whitelist setzen</string>
+    <string name="settings_battery_opt_value">FlareTrack auf Whitelist setzen</string>
 
     <string name="settings_ai_provider">Anbieter</string>
     <string name="settings_ai_model">Modell</string>
@@ -936,7 +936,7 @@
     <string name="settings_rebalance_blocked_title">Ausgleich nicht möglich</string>
     <string name="settings_rebalance_blocked_message">Kalorien und die beiden anderen Makros sind gesperrt, daher kann nichts diese Änderung ausgleichen. Entsperre Kalorien oder ein anderes Makro und versuche es erneut.</string>
     <string name="settings_adaptive_locks_title">Adaptive Ziele sind aktiv</string>
-    <string name="settings_adaptive_locks_message">Schalte „Adaptive Ziele“ aus, um Kalorien und Makros zu sperren oder selbst festzulegen. Solange es aktiv ist, berechnet Fud AI sie jede Woche für dich neu.</string>
+    <string name="settings_adaptive_locks_message">Schalte „Adaptive Ziele“ aus, um Kalorien und Makros zu sperren oder selbst festzulegen. Solange es aktiv ist, berechnet FlareTrack sie jede Woche für dich neu.</string>
     <string name="settings_recalc_title">Ziele neu berechnen?</string>
     <string name="settings_recalc_message">Setzt Kalorien und Makros auf die Formel-Standards basierend auf Größe/Gewicht/Aktivität/Ziel zurück. Alle angehefteten Makros werden gelöst.</string>
     <string name="settings_recalc_confirm">Neu berechnen</string>
@@ -945,13 +945,13 @@
     <string name="settings_invalid_goal_gain">Ein Zunehm-Ziel braucht einen Wert über deinem aktuellen Gewicht.</string>
     <string name="settings_permission_title">Berechtigung erforderlich</string>
 
-    <string name="settings_notifications_denied">Mitteilungs-Berechtigung verweigert. Aktiviere sie unter Systemeinstellungen → Apps → Fud AI → Mitteilungen, um Erinnerungen zu erhalten.</string>
+    <string name="settings_notifications_denied">Mitteilungs-Berechtigung verweigert. Aktiviere sie unter Systemeinstellungen → Apps → FlareTrack → Mitteilungen, um Erinnerungen zu erhalten.</string>
 
     <!-- Notification copy -->
     <string name="notif_weight_log_title">Zeit zum Wiegen</string>
     <string name="notif_weight_log_text">Trag dein heutiges Gewicht ein, damit dein Fortschrittsdiagramm genau bleibt.</string>
     <string name="settings_health_unavailable">Health Connect ist auf diesem Gerät nicht verfügbar. Installiere es aus dem Play Store und tippe dann erneut auf den Schalter.</string>
-    <string name="settings_health_profile_unsupported">Health Connect kann Fud AI als genehmigt anzeigen, aber Android erlaubt Health Connect nicht aus einem Arbeitsprofil, einem privaten Bereich oder einem geklonten App-Profil. Installiere und öffne Fud AI im Hauptprofil deines Telefons.</string>
+    <string name="settings_health_profile_unsupported">Health Connect kann FlareTrack als genehmigt anzeigen, aber Android erlaubt Health Connect nicht aus einem Arbeitsprofil, einem privaten Bereich oder einem geklonten App-Profil. Installiere und öffne FlareTrack im Hauptprofil deines Telefons.</string>
     <string name="settings_health_system_unavailable">Der Systemdienst von Health Connect ist nicht verfügbar. Er erfordert Android 9 oder neuer; installiere auf neueren Telefonen Android- und Google-Play-Systemupdates, starte neu und versuche es dann erneut.</string>
     <string name="settings_get_health_connect">Health Connect herunterladen</string>
 
@@ -1095,7 +1095,7 @@
         <item quantity="other">%1$d berechnete Verbräuche · zum Anzeigen oder Löschen tippen</item>
     </plurals>
     <string name="progress_workout_delete_title">Trainingsverbrauch löschen?</string>
-    <string name="progress_workout_delete_message">Dies entfernt den berechneten Verbrauch aus Fud AI und Health Connect. Dein Trainingsplan bleibt gespeichert.</string>
+    <string name="progress_workout_delete_message">Dies entfernt den berechneten Verbrauch aus FlareTrack und Health Connect. Dein Trainingsplan bleibt gespeichert.</string>
     <string name="progress_workout_section">Trainingsaktivität</string>
     <string name="progress_workout_stat_workouts">Trainings</string>
     <string name="progress_workout_stat_total">Gesamtverbrauch</string>
@@ -1113,7 +1113,7 @@
     <string name="workout_mine_empty_subtitle">Von dir erstellte Übungen erscheinen hier.</string>
     <string name="workout_exercise_take_photo">Foto aufnehmen</string>
     <string name="workout_exercise_camera_denied_title">Kamerazugriff erforderlich</string>
-    <string name="workout_exercise_camera_denied_message">Erlaube Fud AI in den Systemeinstellungen den Kamerazugriff, um Übungsfotos aufzunehmen.</string>
+    <string name="workout_exercise_camera_denied_message">Erlaube FlareTrack in den Systemeinstellungen den Kamerazugriff, um Übungsfotos aufzunehmen.</string>
     <string name="workout_exercise_ai_fill">Mit KI ausfüllen</string>
     <string name="workout_exercise_ai_fill_hint">„Mit KI ausfüllen“ sendet dieses Foto an deinen KI-Anbieter. Prüfe die vorgeschlagenen Angaben vor dem Speichern.</string>
     <string name="filter_all">Alle</string>
@@ -1121,7 +1121,7 @@
     <string name="hide_details">Details ausblenden</string>
     <string name="instructions">Anleitung</string>
     <string name="watch_on_youtube">Auf YouTube ansehen</string>
-    <string name="watch_on_youtube_hint">Öffnet die YouTube-Suche – kein offizielles Fud AI-Video</string>
+    <string name="watch_on_youtube_hint">Öffnet die YouTube-Suche – kein offizielles FlareTrack-Video</string>
     <string name="label_category">Kategorie</string>
     <string name="label_equipment">Equipment</string>
     <string name="label_force">Krafttyp</string>
@@ -1145,14 +1145,14 @@
     <string name="progress_steps_no_range">Keine Schrittdaten in diesem Zeitraum</string>
     <string name="progress_steps_footnote">Tägliche Schrittsummen aus Health Connect.</string>
     <string name="progress_steps_weekly_note">Die Balken zeigen die durchschnittlichen täglichen Schritte pro Woche.</string>
-    <string name="progress_steps_history_note">Health Connect teilt Schritte nur ab etwa 30 Tagen vor der Verbindung mit Fud AI, daher können ältere Tage fehlen.</string>
+    <string name="progress_steps_history_note">Health Connect teilt Schritte nur ab etwa 30 Tagen vor der Verbindung mit FlareTrack, daher können ältere Tage fehlen.</string>
     <string name="progress_steps_chart_description">Schrittdiagramm von %1$s bis %2$s. Insgesamt %3$s Schritte; bester Tag %4$s Schritte.</string>
     <string name="progress_log_body_fat">Körperfett protokollieren</string>
     <string name="progress_log_first_body_fat">Erfasse deinen ersten Körperfettwert, um Trends zu sehen</string>
     <string name="progress_log_body_fat_title">Körperfett protokollieren</string>
     <string name="notif_body_fat_log_title">Körperfett-Check</string>
     <string name="notif_body_fat_log_text">Trag deinen heutigen Körperfettanteil ein, um den Verlauf deiner Körperzusammensetzung zu verfolgen.</string>
-    <string name="settings_health_denied">Health Connect hat keinen Zugriff gewährt. Öffne Health Connect und erlaube die Datentypen, die Fud AI synchronisieren soll. Energiebasierte Ziele benötigen sowohl aktive als auch Gesamtkalorien.</string>
+    <string name="settings_health_denied">Health Connect hat keinen Zugriff gewährt. Öffne Health Connect und erlaube die Datentypen, die FlareTrack synchronisieren soll. Energiebasierte Ziele benötigen sowohl aktive als auch Gesamtkalorien.</string>
     <string name="saved_meals_search_placeholder">Gespeicherte Mahlzeiten durchsuchen</string>
     <string name="saved_meals_no_match">Keine passenden Mahlzeiten</string>
     <string name="settings_section_custom_instructions">Eigene KI-Anweisungen</string>
@@ -1163,7 +1163,7 @@
     <string name="settings_section_fallback">Fallback-Anbieter</string>
     <string name="settings_enable_fallback">Fallback aktivieren</string>
     <string name="settings_fallback_footer">Wenn dein primärer Anbieter ausfällt (Überlastung, Rate-Limit, Netzwerkfehler), versucht die App es automatisch erneut mit diesem Fallback. Derselbe Anbieter wie der primäre ist erlaubt — wähle einfach ein anderes Modell.</string>
-    <string name="widget_all_metrics_label">Fud AI Heute</string>
+    <string name="widget_all_metrics_label">FlareTrack Heute</string>
     <string name="widget_all_metrics_description">Sieh Kalorien, Protein, Kohlenhydrate und Fett von heute in einem Widget.</string>
     <string name="settings_needs_health_connect">Benötigt Health Connect</string>
     <string name="settings_adaptive_goals">Adaptive Ziele</string>
@@ -1199,15 +1199,15 @@
     <string name="cloud_backup_now">Jetzt sichern</string>
     <string name="cloud_backup_restore_now">Jetzt wiederherstellen</string>
     <string name="cloud_backup_delete">Cloud-Backup löschen</string>
-    <string name="cloud_backup_delete_message">Entfernt die Fud AI-Datei aus deinem Google Drive. Dieses Telefon bleibt unverändert.</string>
+    <string name="cloud_backup_delete_message">Entfernt die FlareTrack-Datei aus deinem Google Drive. Dieses Telefon bleibt unverändert.</string>
     <string name="cloud_backup_last">Letztes Backup: %1$s</string>
     <string name="cloud_backup_signed_in">Angemeldet als %1$s</string>
     <string name="cloud_backup_sign_out">Abmelden</string>
     <string name="cloud_backup_switch_account">Google-Konto wechseln</string>
     <string name="cloud_backup_turn_on">Einschalten</string>
     <string name="cloud_backup_sign_in_failed">Die Google-Anmeldung wurde nicht abgeschlossen. Versuch es noch einmal.</string>
-    <string name="cloud_backup_error_not_backup">Das ist kein Fud AI-Backup.</string>
-    <string name="cloud_backup_error_needs_newer_app">Für dieses Backup brauchst du eine neuere Version von Fud AI.</string>
+    <string name="cloud_backup_error_not_backup">Das ist kein FlareTrack-Backup.</string>
+    <string name="cloud_backup_error_needs_newer_app">Für dieses Backup brauchst du eine neuere Version von FlareTrack.</string>
     <string name="cloud_backup_restore_no_space">Nicht genug freier Speicher, um dieses Backup wiederherzustellen. Gib etwas Speicher frei und versuche es erneut.</string>
     <string name="export_diary_title">Ernährungstagebuch exportieren</string>
     <string name="import_diary_title">Ernährungstagebuch importieren</string>
@@ -1284,9 +1284,9 @@
     <string name="water_progress">%1$d / %2$d ml</string>
     <string name="unit_ml">ml</string>
     <string name="notif_update_title">Update verfügbar</string>
-    <string name="notif_update_text">Eine neue Version von Fud AI ist bereit. Zum Aktualisieren tippen.</string>
+    <string name="notif_update_text">Eine neue Version von FlareTrack ist bereit. Zum Aktualisieren tippen.</string>
     <string name="notif_channel_announcements">Ankündigungen</string>
-    <string name="notif_channel_announcements_desc">Gelegentliche einmalige Neuigkeiten von Fud AI, etwa der Start auf Product Hunt.</string>
+    <string name="notif_channel_announcements_desc">Gelegentliche einmalige Neuigkeiten von FlareTrack, etwa der Start auf Product Hunt.</string>
     <string name="notif_product_hunt_title">Fud AI ist jetzt auf Product Hunt 🚀</string>
     <string name="notif_product_hunt_text">Wir sind gerade gestartet! Tippe, um abzustimmen, und hilf mehr Menschen, Fud AI zu entdecken.</string>
     <string name="post_update_product_hunt_title">Fud AI ist jetzt auf Product Hunt</string>
@@ -1295,7 +1295,7 @@
     <string name="post_update_meet_dev_title">Lerne den Entwickler kennen</string>
     <string name="post_update_meet_dev_greeting">Hi, ich bin Apoorv 👋</string>
     <string name="post_update_meet_dev_body">Ich entwickle Fud AI allein und offen. Sag Hallo, teile Feedback oder verfolge einfach mit – das hilft wirklich.</string>
-    <string name="post_update_outside_workouts_title">Trainierst du außerhalb von Fud AI?</string>
+    <string name="post_update_outside_workouts_title">Trainierst du außerhalb von FlareTrack?</string>
     <string name="home_menu_barcode">Barcode</string>
     <string name="settings_calc_methods">Berechnungsmethoden</string>
     <string name="settings_max_tokens">Max. Antwort-Tokens</string>
@@ -1315,7 +1315,7 @@
     <string name="settings_pace_gain_format">%1$s/Woche zunehmen</string>
     <string name="vm_health_connect_needed">Health Connect erforderlich</string>
     <string name="vm_not_enough_energy">Nicht genug Energiedaten</string>
-    <string name="vm_adaptive_on_message">Adaptive Ziele sind aktiv. Fud AI prüft einmal pro Woche, sobald genug Ernährungs- und Gewichtsdaten vorhanden sind.</string>
+    <string name="vm_adaptive_on_message">Adaptive Ziele sind aktiv. FlareTrack prüft einmal pro Woche, sobald genug Ernährungs- und Gewichtsdaten vorhanden sind.</string>
     <string name="vm_goals_recalculated">Ziele neu berechnet</string>
     <plurals name="import_add_meals_title">
         <item quantity="one">Geteilte Mahlzeit hinzufügen</item>
@@ -1325,7 +1325,7 @@
     <string name="import_add_to_log">Zum Protokoll hinzufügen</string>
     <string name="import_add_to_log_many_format">%1$d zum Protokoll hinzufügen · %2$d kcal</string>
     <string name="settings_not_medical_title">Keine medizinische Beratung</string>
-    <string name="settings_not_medical_body" formatted="false">Fud AI ist ein Schätzwerkzeug, kein klinisches Instrument. Vorhersagegleichungen haben einen inhärenten Fehler (typischerweise ±10\u00A0% beim Grundumsatz). Wende dich vor größeren Ernährungsumstellungen an eine Ernährungsfachkraft, eine Ärztin oder einen Arzt oder Sportmediziner – besonders, wenn du eine Erkrankung hast, schwanger bist oder stillst, unter 18 bist oder mit einer Essstörung lebst.</string>
+    <string name="settings_not_medical_body" formatted="false">FlareTrack ist ein Schätzwerkzeug, kein klinisches Instrument. Vorhersagegleichungen haben einen inhärenten Fehler (typischerweise ±10\u00A0% beim Grundumsatz). Wende dich vor größeren Ernährungsumstellungen an eine Ernährungsfachkraft, eine Ärztin oder einen Arzt oder Sportmediziner – besonders, wenn du eine Erkrankung hast, schwanger bist oder stillst, unter 18 bist oder mit einer Essstörung lebst.</string>
     <string name="settings_waist_cm_format">Taille %1$.0f cm</string>
     <string name="settings_waist_in_format">Taille %1$.0f in</string>
     <string name="export_range_today">Heute</string>
@@ -1333,8 +1333,8 @@
     <string name="export_range_month">Dieser Monat</string>
     <string name="export_range_all">Gesamter Zeitraum</string>
     <string name="export_range_custom">Benutzerdefiniert</string>
-    <string name="vm_health_connect_needed_msg">Erlaube Fud AI, deine aktiven und gesamten Kalorien in Health Connect zu lesen, und schalte dann „Energieverbrauch“ wieder ein.</string>
-    <string name="vm_not_enough_energy_msg">Fud AI braucht Energiedaten aus Health Connect von mindestens 3 aktuellen Tagen, bevor es deinen gemessenen Verbrauch nutzen kann.</string>
+    <string name="vm_health_connect_needed_msg">Erlaube FlareTrack, deine aktiven und gesamten Kalorien in Health Connect zu lesen, und schalte dann „Energieverbrauch“ wieder ein.</string>
+    <string name="vm_not_enough_energy_msg">FlareTrack braucht Energiedaten aus Health Connect von mindestens 3 aktuellen Tagen, bevor es deinen gemessenen Verbrauch nutzen kann.</string>
     <string name="nutrient_short_sat_fat">Ges. Fett</string>
     <string name="nutrient_short_vit_a">Vit. A</string>
     <string name="nutrient_short_vit_c">Vit. C</string>
@@ -1376,7 +1376,7 @@
     <string name="settings_quick_actions">Schnellaktionen</string>
     <string name="settings_app_icon_shortcuts">App-Symbol-Kurzbefehle</string>
     <string name="settings_quick_action_number">Schnellaktion %1$d</string>
-    <string name="settings_quick_actions_footer">Halte das Fud AI-App-Symbol gedrückt, um diese Kurzbefehle zu nutzen. Jeder Platz öffnet direkt die ausgewählte Aktion.</string>
+    <string name="settings_quick_actions_footer">Halte das FlareTrack-App-Symbol gedrückt, um diese Kurzbefehle zu nutzen. Jeder Platz öffnet direkt die ausgewählte Aktion.</string>
     <string name="about_litert_notices">Drittanbieterhinweise zu LiteRT-LM</string>
     <string name="about_litert_notices_load_error">Die Drittanbieterhinweise zu LiteRT-LM konnten nicht geladen werden.</string>
     <string name="settings_model_source">Modellquelle</string>
@@ -1424,7 +1424,7 @@
     <string name="cd_open_camera">Kamera öffnen</string>
     <string name="cd_close_camera">Kamera schließen</string>
     <string name="cd_save_photo">Foto speichern</string>
-    <string name="gallery_folder_name">Fud AI</string>
+    <string name="gallery_folder_name">FlareTrack</string>
     <string name="photo_saved_to_gallery">Foto gespeichert</string>
     <string name="photo_save_failed">Foto konnte nicht gespeichert werden</string>
     <string name="photo_save_permission_denied">Fotozugriff verweigert</string>
@@ -1591,14 +1591,14 @@
     <string name="quick_action_recent">Zuletzt</string>
     <string name="quick_action_manual">Manuell</string>
     <string name="coach_transcribing">Wird transkribiert…</string>
-    <string name="import_error_invalid_file">Das ist keine gültige JSON-Datei mit einem Fud AI-Ernährungstagebuch.</string>
+    <string name="import_error_invalid_file">Das ist keine gültige JSON-Datei mit einem FlareTrack-Ernährungstagebuch.</string>
     <string name="import_error_unsupported_format">Dieses Format des Ernährungstagebuchs wird nicht unterstützt.</string>
     <string name="import_error_no_entries">Das ausgewählte Tagebuch enthält keine Essens- oder Wassereinträge.</string>
     <string name="import_error_invalid_date">Das Tagebuch enthält ein ungültiges Datum oder eine ungültige Uhrzeit: %1$s.</string>
     <string name="import_error_invalid_meal">Das Tagebuch enthält eine unbekannte Mahlzeitenart: %1$s.</string>
     <string name="import_error_invalid_water">Das Tagebuch enthält einen ungültigen Wassereintrag.</string>
     <string name="import_error_invalid_entry">Das Tagebuch enthält einen ungültigen Essenseintrag: %1$s.</string>
-    <string name="body_measurements_intro" formatted="false">Optional. Fud AI berechnet daraus Taille-Hüft-Verhältnis, Taille-Größe-Verhältnis, Körperfettanteil und Körperbau und nutzt sie beim Neuberechnen deiner Ziele und im Coach.</string>
+    <string name="body_measurements_intro" formatted="false">Optional. FlareTrack berechnet daraus Taille-Hüft-Verhältnis, Taille-Größe-Verhältnis, Körperfettanteil und Körperbau und nutzt sie beim Neuberechnen deiner Ziele und im Coach.</string>
     <string name="barcode_fallback_name">Barcode %1$s</string>
     <string name="exercise_database_metadata">Datenbank-Metadaten</string>
     <string name="workout_all_exercises">Alle Übungen</string>
@@ -1648,7 +1648,7 @@
     <string name="workout_text_question_sets">Wie viele Sätze und Wiederholungen %1$s hast du gemacht?</string>
     <string name="workout_rpe_scale_strength">Kraft 1–10</string>
     <string name="settings_recalculate_failed_title">Neuberechnung nicht möglich</string>
-    <string name="settings_recalculate_failed_message">Fud AI konnte deinen KI-Anbieter nicht erreichen, daher bleiben deine Ziele unverändert. Prüfe KI-Anbieter und API-Schlüssel in den Einstellungen und versuche es erneut.</string>
+    <string name="settings_recalculate_failed_message">FlareTrack konnte deinen KI-Anbieter nicht erreichen, daher bleiben deine Ziele unverändert. Prüfe KI-Anbieter und API-Schlüssel in den Einstellungen und versuche es erneut.</string>
     <string name="calculation_open_source_link">Quelle öffnen</string>
     <string name="about_version_unknown">Unbekannt</string>
     <string name="about_update_build">Build %1$d</string>
@@ -1703,18 +1703,18 @@
     <string name="voice_qwen_workspace_clear">Workspace löschen</string>
     <string name="delete_food_count">Lebensmitteleinträge: %1$d</string>
     <string name="delete_food_health_toggle">Auch zugehörige Ernährungsdaten aus Health Connect entfernen</string>
-    <string name="delete_food_local_warning">Die Einträge aus der Vorschau werden nur aus Fud AI gelöscht. Kopien in Health Connect bleiben erhalten.</string>
-    <string name="delete_food_health_warning">Die Einträge aus der Vorschau werden gelöscht. Außerdem wird das Löschen der zugehörigen Ernährungsdaten angefordert, die Fud AI in Health Connect geschrieben hat.</string>
-    <string name="delete_food_health_failed">Die Lebensmitteleinträge wurden in Fud AI gelöscht, aber einige Einträge in Health Connect konnten nicht entfernt werden.</string>
+    <string name="delete_food_local_warning">Die Einträge aus der Vorschau werden nur aus FlareTrack gelöscht. Kopien in Health Connect bleiben erhalten.</string>
+    <string name="delete_food_health_warning">Die Einträge aus der Vorschau werden gelöscht. Außerdem wird das Löschen der zugehörigen Ernährungsdaten angefordert, die FlareTrack in Health Connect geschrieben hat.</string>
+    <string name="delete_food_health_failed">Die Lebensmitteleinträge wurden in FlareTrack gelöscht, aber einige Einträge in Health Connect konnten nicht entfernt werden.</string>
     <string name="delete_food_failed">Das Löschen der Lebensmitteleinträge konnte nicht abgeschlossen werden. Prüfe dein Tagebuch, bevor du es erneut versuchst.</string>
     <string name="settings_health_water_sync">Wassereinträge in Health Connect schreiben</string>
-    <string name="settings_health_water_sync_note">Standardmäßig aus. Schreibt neue oder geänderte Wassereinträge aus Fud AI, auch Änderungen durch Tagebuchimporte. Beim Ausschalten werden bereits geteilte Einträge nicht entfernt.</string>
+    <string name="settings_health_water_sync_note">Standardmäßig aus. Schreibt neue oder geänderte Wassereinträge aus FlareTrack, auch Änderungen durch Tagebuchimporte. Beim Ausschalten werden bereits geteilte Einträge nicht entfernt.</string>
     <string name="settings_health_water_import">Wasser aus anderen Apps zählen</string>
     <string name="settings_health_water_import_note">Fügt Wasser hinzu, das andere Apps in Health Connect speichern, ab dem Tag, an dem du dies einschaltest. Beim Ausschalten bleibt das bereits vorhandene Wasser hier.</string>
     <string name="failed_meal_draft_save">Als Entwurf speichern</string>
     <string name="failed_meal_draft_retry">Gespeicherten Entwurf erneut analysieren</string>
     <string name="failed_meal_draft_error">Auf den gespeicherten Mahlzeitentwurf konnte nicht zugegriffen werden.</string>
-    <string name="widget_enable_in_app">In Fud AI aktivieren</string>
+    <string name="widget_enable_in_app">In FlareTrack aktivieren</string>
     <string name="ai_provider_local_gemma_e4b">Gemma 4 E4B (auf dem Gerät)</string>
     <string name="settings_speech_model">Transkriptionsmodell</string>
     <string name="voice_qwen_workspace_help">Gib die Workspace-ID und einen Schlüssel für diesen Workspace aus der Region Singapur von Alibaba Model Studio ein. Qwen Live verwendet nicht deinen API-Schlüssel für den Chat.</string>
@@ -1764,7 +1764,7 @@
     <string name="cloud_backup_error_network">Google Drive ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.</string>
     <string name="cloud_backup_error_corrupt">Die Backup-Datei ist beschädigt oder unvollständig. Versuche es erneut.</string>
     <string name="cloud_backup_error_local_io">Eine Datei auf diesem Telefon konnte nicht gelesen oder geschrieben werden.</string>
-    <string name="cloud_backup_sign_in_unregistered">Google erkennt diese App-Version nicht für das Drive-Backup. Wenn du sie über Google Play installiert hast, wende dich bitte an den Fud AI-Support.</string>
+    <string name="cloud_backup_sign_in_unregistered">Google erkennt diese App-Version nicht für das Drive-Backup. Wenn du sie über Google Play installiert hast, wende dich bitte an den FlareTrack-Support.</string>
     <string name="vm_goals_updated_format">Auf %1$s aktualisiert.</string>
     <string name="about_sherpa_notices_load_error">Die Hinweise zu Sherpa-ONNX konnten nicht geladen werden.</string>
     <string name="workout_day_push">Push</string>
@@ -1843,7 +1843,7 @@
     <string name="challenge_nutrition_now">%1$s von %2$s · %3$s von %4$s g Protein</string>
     <string name="challenge_workout_done">Erledigt</string>
     <string name="challenge_count_health_workouts">Trainings aus Health Connect zählen</string>
-    <string name="challenge_rule_workout">Ein Training in Fud AI oder eins aus Health Connect, wenn du das einschaltest.</string>
+    <string name="challenge_rule_workout">Ein Training in FlareTrack oder eins aus Health Connect, wenn du das einschaltest.</string>
     <string name="home_planned">Geplant</string>
     <string name="home_planned_hint">Geplantes Essen zählt erst, wenn dieser Tag da ist.</string>
     <string name="onboarding_target_below_healthy_weight">Dieses Zielgewicht liegt unter dem gesunden Bereich für deine Größe. Hol dir vorher ärztlichen Rat.</string>

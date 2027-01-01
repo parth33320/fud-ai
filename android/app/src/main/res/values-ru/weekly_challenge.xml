@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Далее</string>
     <string name="challenge_join_action">Присоединиться</string>
     <string name="challenge_pending_delete_title">Удаление ожидает подключения</string>
-    <string name="challenge_pending_delete_message">Профиль соревнования скрыт на этом устройстве. Fud AI повторит удаление удалённого профиля и еженедельных результатов, когда появится интернет.</string>
+    <string name="challenge_pending_delete_message">Профиль соревнования скрыт на этом устройстве. FlareTrack повторит удаление удалённого профиля и еженедельных результатов, когда появится интернет.</string>
     <string name="challenge_retry_deletion">Повторить удаление</string>
     <string name="challenge_category_overall">Общий зачёт</string>
     <string name="challenge_rank_format">№ %1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Используйте 1–30 букв, цифр, точек или знаков подчёркивания; без точек подряд или в конце.</string>
     <string name="challenge_rules_consent">Я принимаю Правила сообщества и буду использовать уважительный профиль, не выдавая себя за других.</string>
     <string name="challenge_read_community_rules">Прочитать Правила сообщества</string>
-    <string name="challenge_age_consent">Я подтверждаю, что мне не менее 18 лет. Fud AI не получает и не отправляет мою дату рождения.</string>
+    <string name="challenge_age_consent">Я подтверждаю, что мне не менее 18 лет. FlareTrack не получает и не отправляет мою дату рождения.</string>
     <string name="challenge_leave_title">Выйти из соревнования?</string>
     <string name="challenge_leave_message">Удалённый профиль соревнования и все еженедельные результаты будут удалены. Личные данные о еде, весе, тренировках и Health Connect останутся на устройстве.</string>
     <string name="challenge_leave_confirm">Выйти и удалить</string>

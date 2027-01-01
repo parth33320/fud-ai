@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Stabil</string>
     <string name="kitchen_scale_settling">Menunggu stabil…</string>
     <string name="kitchen_scale_lost">Koneksi terputus. Nyalakan lagi timbanganmu.</string>
-    <string name="kitchen_scale_unreadable">Timbangan ini terhubung, tetapi Fud AI tidak bisa membaca beratnya.</string>
-    <string name="kitchen_scale_not_yet">%1$s belum bisa dipakai dengan Fud AI.</string>
+    <string name="kitchen_scale_unreadable">Timbangan ini terhubung, tetapi FlareTrack tidak bisa membaca beratnya.</string>
+    <string name="kitchen_scale_not_yet">%1$s belum bisa dipakai dengan FlareTrack.</string>
     <string name="kitchen_scale_other">Pakai Timbangan Lain</string>
     <string name="kitchen_scale_supported">Timbangan yang Didukung</string>
-    <string name="kitchen_scale_supported_note">Hanya beberapa timbangan dapur yang bisa dipakai dengan Fud AI:</string>
+    <string name="kitchen_scale_supported_note">Hanya beberapa timbangan dapur yang bisa dipakai dengan FlareTrack:</string>
     <string name="kitchen_scale_problem_off">Bluetooth mati. Nyalakan untuk memakai timbangan dapur.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI perlu akses Bluetooth untuk membaca timbangan dapurmu.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack perlu akses Bluetooth untuk membaca timbangan dapurmu.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth tidak tersedia di perangkat ini.</string>
 </resources>

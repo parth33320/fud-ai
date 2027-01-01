@@ -2,10 +2,10 @@
 <!-- Voice assistant: the orb, its overlay and cards, Settings → Voice Assistant,
      and the Quick Settings tile, launcher shortcut and widget. -->
 <resources>
-    <string name="voice_talk_to_fud_ai">Fud AIと話す</string>
+    <string name="voice_talk_to_fud_ai">FlareTrackと話す</string>
     <string name="voice_shortcut_short">話す</string>
     <string name="voice_shortcut_disabled">このショートカットは利用できません。</string>
-    <string name="voice_widget_description">Fud AIを開いて、アシスタントとの音声会話を始めます。</string>
+    <string name="voice_widget_description">FlareTrackを開いて、アシスタントとの音声会話を始めます。</string>
 
     <!-- Providers -->
     <string name="voice_provider_automatic">自動</string>
@@ -72,7 +72,7 @@
 
     <!-- Notices -->
     <string name="voice_action_try_again">再試行</string>
-    <string name="voice_action_talk_again">Fud AIと話す</string>
+    <string name="voice_action_talk_again">FlareTrackと話す</string>
     <string name="voice_action_see_plans">PlusとProのプランを見る</string>
     <string name="voice_action_buy_credits">クレジットを購入</string>
     <string name="voice_action_add_key">APIキーを追加</string>
@@ -80,23 +80,23 @@
     <string name="voice_action_voice_settings">音声アシスタント</string>
     <string name="voice_action_open_settings">設定を開く</string>
     <string name="voice_notice_setup_title">音声アシスタント</string>
-    <string name="voice_notice_setup_body">話しかけるだけで食事を記録し、食べ物やバーコードをスキャンし、進捗について質問できます。音声アシスタントはFud AI PlusまたはProプラン、またはご自身のGemini・OpenAI・xAI・QwenのAPIキーで動作します。</string>
+    <string name="voice_notice_setup_body">話しかけるだけで食事を記録し、食べ物やバーコードをスキャンし、進捗について質問できます。音声アシスタントはFlareTrack PlusまたはProプラン、またはご自身のGemini・OpenAI・xAI・QwenのAPIキーで動作します。</string>
     <string name="voice_notice_missing_key_title">%1$sのキーを追加</string>
     <string name="voice_notice_missing_key_body">音声アシスタントは%1$sに設定されており、APIキーが必要です。「AIモデル」で追加するか、音声アシスタントの設定で別のプロバイダーを選んでください。</string>
-    <string name="voice_notice_subscription_title">Fud AIの音声機能にはPlusまたはProプランが必要です</string>
-    <string name="voice_notice_subscription_body">Fud AIが提供する音声機能は、Plus（月20分）とPro（月100分）に含まれます。自分のGemini、OpenAI、xAI、Qwenのキーも利用できます。</string>
+    <string name="voice_notice_subscription_title">FlareTrackの音声機能にはPlusまたはProプランが必要です</string>
+    <string name="voice_notice_subscription_body">FlareTrackが提供する音声機能は、Plus（月20分）とPro（月100分）に含まれます。自分のGemini、OpenAI、xAI、Qwenのキーも利用できます。</string>
     <string name="voice_notice_minutes_title">音声の利用時間がなくなりました</string>
     <string name="voice_notice_minutes_body">今月のプランの音声時間を使い切りました。会話を続けるにはクレジットを購入するか（1分あたり4クレジット）、ご自身のGemini・OpenAI・xAI・Qwenのキーを使用してください。</string>
     <string name="voice_notice_limit_title">会話の上限に達しました</string>
     <string name="voice_notice_limit_body">この会話は15分の上限に達しました。続けるには新しい会話を始めてください。</string>
     <string name="voice_notice_mic_title">マイクへのアクセスが必要です</string>
-    <string name="voice_notice_mic_body">アシスタントと話すには、システム設定でFud AIによるマイクの使用を許可してください。</string>
+    <string name="voice_notice_mic_body">アシスタントと話すには、システム設定でFlareTrackによるマイクの使用を許可してください。</string>
     <string name="voice_notice_mic_busy_title">マイクを使用できません。</string>
     <string name="voice_notice_mic_busy_body">別のアプリがマイクを使用している可能性があります。そのアプリを閉じて、もう一度お試しください。</string>
     <string name="voice_notice_key_rejected_title">%1$sがキーを拒否しました</string>
     <string name="voice_notice_key_rejected_body">「AIモデル」で%1$sのAPIキー、課金設定、ライブ音声モデルへのアクセスを確認してください。</string>
     <string name="voice_notice_unauthorized_title">プランを確認できませんでした</string>
-    <string name="voice_notice_unauthorized_body">Fud AIはサブスクリプションを確認できませんでした。「設定」→「AIアクセス」で「購入を復元」をお試しください。</string>
+    <string name="voice_notice_unauthorized_body">FlareTrackはサブスクリプションを確認できませんでした。「設定」→「AIアクセス」で「購入を復元」をお試しください。</string>
     <string name="voice_notice_busy_title">リクエストが多すぎます</string>
     <string name="voice_notice_busy_body">現在、音声セッションが混み合っています。1分後にもう一度お試しください。</string>
     <string name="voice_notice_unavailable_title">現在、音声機能を利用できません。しばらくしてからもう一度お試しください。</string>
@@ -117,11 +117,11 @@
     <string name="voice_settings_using">%1$sを使用中</string>
     <string name="voice_settings_add_key">「AIモデル」で%1$sのキーを追加</string>
     <string name="voice_settings_key_missing">%1$sのAPIキーが保存されていません</string>
-    <string name="voice_settings_needs_plan">Fud AIの音声機能にはPlusまたはProプランが必要です</string>
+    <string name="voice_settings_needs_plan">FlareTrackの音声機能にはPlusまたはProプランが必要です</string>
     <string name="voice_settings_needs_setup">PlusかProに登録するか、Gemini・OpenAI・xAI・QwenのAPIキーを追加してください</string>
-    <string name="voice_settings_automatic_footer">「自動」は、AIモデルで選択中のプロバイダーがGemini・OpenAI・xAI・Qwenのいずれかでキーが保存されていればそれを使い、そうでなければPlusまたはProプランのFud AIを使います。自分のキーとはAIモデルに保存したキーのことです。</string>
+    <string name="voice_settings_automatic_footer">「自動」は、AIモデルで選択中のプロバイダーがGemini・OpenAI・xAI・Qwenのいずれかでキーが保存されていればそれを使い、そうでなければPlusまたはProプランのFlareTrackを使います。自分のキーとはAIモデルに保存したキーのことです。</string>
     <string name="voice_settings_auto_capture">写真の自動撮影</string>
-    <string name="voice_settings_auto_capture_footer">カメラが開いているとき、アシスタントは料理が見えた時点で撮影します。Gemini、Qwen、Fud AIはカメラを常に見ていて、OpenAIは話すたびに見ます。xAIとGPT-Liveは見ることができません。</string>
+    <string name="voice_settings_auto_capture_footer">カメラが開いているとき、アシスタントは料理が見えた時点で撮影します。Gemini、Qwen、FlareTrackはカメラを常に見ていて、OpenAIは話すたびに見ます。xAIとGPT-Liveは見ることができません。</string>
     <string name="voice_settings_confirm_saves">保存前に確認</string>
     <string name="voice_settings_confirm_saves_footer">記録や変更のたびに承認用のカードを表示します。オフの場合はすぐに保存され、8秒間は取り消せます。</string>
     <string name="voice_settings_save_to_coach">会話をコーチに保存</string>
@@ -130,17 +130,17 @@
     <string name="voice_settings_minutes_with_credits">%1$s + クレジットで%2$s</string>
     <string name="voice_settings_minutes_footer">Plusには月20分、Proには月100分が含まれます（UTC）。それを超えると音声はクレジットを使用します（15秒ごとに1クレジット）。</string>
     <string name="voice_settings_open_title">すばやく開く</string>
-    <string name="voice_settings_open_body">ホームのオーブをタップするか、クイック設定に「Fud AIと話す」タイルを追加するか、アプリアイコンを長押しして「Fud AIと話す」を選ぶか、ホーム画面にウィジェットを追加してください。どの方法でもすぐに聞き取りが始まります。</string>
+    <string name="voice_settings_open_body">ホームのオーブをタップするか、クイック設定に「FlareTrackと話す」タイルを追加するか、アプリアイコンを長押しして「FlareTrackと話す」を選ぶか、ホーム画面にウィジェットを追加してください。どの方法でもすぐに聞き取りが始まります。</string>
     <string name="voice_settings_add_tile">クイック設定タイルを追加</string>
     <string name="voice_settings_add_widget">ホーム画面にウィジェットを追加</string>
-    <string name="voice_settings_privacy_footer">音声、字幕、アシスタントが見るカメラ画像、操作の結果は、利用するプロバイダー（Fud AI Plus/ProではGoogle）に送信されます。Fud AIのサーバーには使用量カウンターと課金記録が保存され、会話の内容は保存されません。</string>
+    <string name="voice_settings_privacy_footer">音声、字幕、アシスタントが見るカメラ画像、操作の結果は、利用するプロバイダー（FlareTrack Plus/ProではGoogle）に送信されます。FlareTrackのサーバーには使用量カウンターと課金記録が保存され、会話の内容は保存されません。</string>
 
     <!-- Voice preview -->
     <string name="voice_preview_start">音声を試聴</string>
     <string name="voice_preview_stop">試聴を停止</string>
     <string name="voice_preview_preparing">試聴を準備中…</string>
-    <string name="voice_preview_sample">こんにちは、あなたのFud AIアシスタントです。これが私の声です。</string>
+    <string name="voice_preview_sample">こんにちは、あなたのFlareTrackアシスタントです。これが私の声です。</string>
     <string name="voice_preview_failed">この音声サンプルを再生できませんでした。もう一度お試しください。</string>
     <string name="voice_preview_busy">音声を試聴する前に、現在の音声会話を終了してください。</string>
-    <string name="voice_preview_usage">マイクを使わずに短いサンプルを再生します。APIクレジットまたはFud AIの音声利用時間を消費します。</string>
+    <string name="voice_preview_usage">マイクを使わずに短いサンプルを再生します。APIクレジットまたはFlareTrackの音声利用時間を消費します。</string>
 </resources>

@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">Naměřil %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">Podle tvého profilu, za celý den</string>
     <string name="calorie_breakdown_workouts">Zapsané tréninky</string>
-    <string name="calorie_breakdown_source_workouts">Odhad Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Odhad FlareTrack</string>
     <string name="calorie_breakdown_not_measured">Pro tento den není žádná naměřená energie.</string>
     <string name="calorie_breakdown_home_note">Domovská obrazovka porovnává, co sníš, s udržováním za celý den.</string>
     <string name="calorie_breakdown_estimates">Spálené kalorie jsou jen odhad a můžou být dost nepřesné.</string>

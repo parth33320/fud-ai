@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">Jouw 2026 Wrapped</string>
-    <string name="wrapped_banner_body">Jouw jaar op Fud AI, verhaal voor verhaal</string>
+    <string name="wrapped_banner_body">Jouw jaar op FlareTrack, verhaal voor verhaal</string>
     <string name="wrapped_previous">Vorige</string>
     <string name="wrapped_next">Volgende</string>
     <string name="wrapped_save">Opslaan</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">Kan afbeelding niet opslaan</string>
     <string name="wrapped_share_failed">Kan afbeelding niet delen</string>
     <string name="wrapped_progress">Kaart %1$d van %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">Jouw 2026 met Fud AI</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">Jouw 2026 met FlareTrack</string>
     <string name="wrapped_intro_body">Tijd om terug te blikken op je jaar</string>
     <string name="wrapped_intro_hint">Tik om te beginnen →</string>
     <string name="wrapped_logs_kicker">Jouw jaar in logs</string>
@@ -137,7 +137,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">Je Wrapped 2026 staat klaar 🎉</string>
-    <string name="wrapped_notification_body">Bekijk jouw jaar in Fud AI: je favoriete eten, je reeksen en je eetpersoonlijkheid.</string>
+    <string name="wrapped_notification_body">Bekijk jouw jaar in FlareTrack: je favoriete eten, je reeksen en je eetpersoonlijkheid.</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">Wrapped verbergen</string>

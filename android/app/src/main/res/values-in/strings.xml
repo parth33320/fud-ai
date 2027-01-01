@@ -4,16 +4,16 @@
     <string name="delete_food_count">Entri makanan: %1$d</string>
     <string name="delete_food_scope">Hanya entri makanan di pratinjau yang dihapus. Favorit, air, dan catatan lainnya tetap disimpan.</string>
     <string name="delete_food_health_toggle">Hapus juga data nutrisi yang cocok di Health Connect</string>
-    <string name="delete_food_local_warning">Ini hanya menghapus entri di pratinjau dari Fud AI. Salinan di Health Connect tetap disimpan.</string>
-    <string name="delete_food_health_warning">Ini menghapus entri di pratinjau dan juga meminta penghapusan data nutrisi yang cocok yang ditulis Fud AI di Health Connect.</string>
-    <string name="delete_food_health_failed">Entri makanan sudah dihapus di Fud AI, tetapi beberapa catatan Health Connect tidak bisa dihapus.</string>
+    <string name="delete_food_local_warning">Ini hanya menghapus entri di pratinjau dari FlareTrack. Salinan di Health Connect tetap disimpan.</string>
+    <string name="delete_food_health_warning">Ini menghapus entri di pratinjau dan juga meminta penghapusan data nutrisi yang cocok yang ditulis FlareTrack di Health Connect.</string>
+    <string name="delete_food_health_failed">Entri makanan sudah dihapus di FlareTrack, tetapi beberapa catatan Health Connect tidak bisa dihapus.</string>
     <string name="delete_food_failed">Penghapusan entri makanan tidak bisa diselesaikan. Periksa diarimu sebelum mencoba lagi.</string>
     <string name="optional_calorie_range">Rentang Kalori Opsional</string>
     <string name="calorie_floor">Batas bawah kalori (%1$s)</string>
     <string name="calorie_ceiling">Batas atas kalori (%1$s)</string>
     <string name="calorie_range_hint">Kosongkan salah satu batas jika tidak diperlukan. Rentang ini hanya sebagai acuan dan tidak mengubah targetmu.</string>
     <string name="settings_health_water_sync">Tulis catatan air ke Health Connect</string>
-    <string name="settings_health_water_sync_note">Nonaktif secara default. Menulis catatan air Fud AI yang baru atau diubah, termasuk perubahan dari impor diari. Menonaktifkannya tidak menghapus catatan yang sudah dibagikan.</string>
+    <string name="settings_health_water_sync_note">Nonaktif secara default. Menulis catatan air FlareTrack yang baru atau diubah, termasuk perubahan dari impor diari. Menonaktifkannya tidak menghapus catatan yang sudah dibagikan.</string>
     <string name="settings_health_water_import">Hitung Air dari Aplikasi Lain</string>
     <string name="settings_health_water_import_note">Menambahkan air yang disimpan aplikasi lain ke Health Connect, mulai dari hari kamu mengaktifkannya. Jika dinonaktifkan, catatan air yang sudah ada di sini tetap tersimpan.</string>
     <string name="settings_hide_voice_shortcut">Sembunyikan pintasan suara di aplikasi</string>
@@ -23,24 +23,24 @@
     <string name="failed_meal_draft_retry">Coba lagi draf tersimpan</string>
     <string name="failed_meal_draft_discard">Buang draf</string>
     <string name="failed_meal_draft_error">Draf makanan yang tersimpan tidak bisa dibuka.</string>
-    <string name="app_name">Fud AI</string>
+    <string name="app_name">FlareTrack</string>
     <string name="ai_photo_limit_note">Pengaturan AI-mu menerima hingga %1$d foto per permintaan.</string>
 
     <!-- Widgets -->
-    <string name="widget_calorie_label">Kalori Fud AI</string>
+    <string name="widget_calorie_label">Kalori FlareTrack</string>
     <string name="widget_calorie_description">Lihat sekilas kalori dan makro hari ini.</string>
-    <string name="widget_protein_label">Protein Fud AI</string>
+    <string name="widget_protein_label">Protein FlareTrack</string>
     <string name="widget_protein_description">Lihat sekilas progres protein hari ini.</string>
-    <string name="widget_water_label">Air Fud AI</string>
+    <string name="widget_water_label">Air FlareTrack</string>
     <string name="widget_water_description">Lihat sekilas progres air hari ini.</string>
     <string name="widget_nutrients_label">Nutrisi</string>
     <string name="widget_nutrients_description">Sampai 8 nutrisi pilihanmu dalam satu daftar.</string>
     <string name="widget_log_food_label">Catat Makanan</string>
-    <string name="widget_log_food_description">Ketuk untuk membuka Fud AI langsung ke metode pencatatan pilihanmu.</string>
+    <string name="widget_log_food_description">Ketuk untuk membuka FlareTrack langsung ke metode pencatatan pilihanmu.</string>
     <string name="widget_log_food_choose">Pilih metode pencatatan yang terbuka saat kamu mengetuk widget.</string>
-    <string name="widget_water_disabled">Aktifkan Pelacakan Air di Fud AI</string>
+    <string name="widget_water_disabled">Aktifkan Pelacakan Air di FlareTrack</string>
     <string name="widget_open_to_refresh">Buka aplikasi untuk memperbarui</string>
-    <string name="widget_refresh_needed_description">Widget Fud AI perlu diperbarui. Buka Fud AI.</string>
+    <string name="widget_refresh_needed_description">Widget FlareTrack perlu diperbarui. Buka FlareTrack.</string>
     <string name="widget_today">Hari Ini</string>
     <string name="widget_protein">Protein</string>
     <string name="widget_calories">Kalori</string>
@@ -51,7 +51,7 @@
     <string name="widget_kj_left_format">%1$d kJ tersisa</string>
     <string name="widget_g_left_format">%1$dg tersisa</string>
     <string name="widget_left_format">%1$s tersisa</string>
-    <string name="widget_enable_in_app">Aktifkan di Fud AI</string>
+    <string name="widget_enable_in_app">Aktifkan di FlareTrack</string>
     <string name="widget_kcal">kkal</string>
     <string name="widget_protein_g">g protein</string>
     <string name="widget_value_unit_format">%1$d%2$s / %3$d%4$s</string>
@@ -132,10 +132,10 @@
     <string name="usda_fooddata_central">USDA FoodData Central</string>
     <string name="usda_fdc_api_key_placeholder">Kunci API (opsional)</string>
     <string name="usda_fdc_get_key">Dapatkan kunci API gratis</string>
-    <string name="usda_fdc_settings_footer">Kalau Open Food Facts dan label tersimpanmu tidak punya data nutrisi untuk barcode yang dipindai, Fud AI mencarinya di USDA FoodData Central (sebagian besar produk AS) dengan kunci gratismu sendiri. Hanya barcode yang dikirim, dan tanpa kunci tidak ada yang dikirim.</string>
+    <string name="usda_fdc_settings_footer">Kalau Open Food Facts dan label tersimpanmu tidak punya data nutrisi untuk barcode yang dipindai, FlareTrack mencarinya di USDA FoodData Central (sebagian besar produk AS) dengan kunci gratismu sendiri. Hanya barcode yang dikirim, dan tanpa kunci tidak ada yang dikirim.</string>
     <string name="usda_reference_values_title">Nilai Acuan USDA</string>
     <string name="usda_reference_values_toggle">Pakai Nilai USDA untuk Perkiraan AI</string>
-    <string name="usda_reference_values_footer">Saat AI menyebutkan makanan umum yang cocok, Fud AI mengganti perkiraan kalori dan makronya dengan nilai dari USDA FoodData Central, dihitung dari perkiraan beratnya. Datanya tersimpan di aplikasi, jadi tidak ada data tambahan yang dikirim dan tidak perlu kunci. Berat porsi tetap berupa perkiraan.</string>
+    <string name="usda_reference_values_footer">Saat AI menyebutkan makanan umum yang cocok, FlareTrack mengganti perkiraan kalori dan makronya dengan nilai dari USDA FoodData Central, dihitung dari perkiraan beratnya. Datanya tersimpan di aplikasi, jadi tidak ada data tambahan yang dikirim dan tidak perlu kunci. Berat porsi tetap berupa perkiraan.</string>
     <string name="usda_reference_mark_description">Nilai dari USDA FoodData Central</string>
     <string name="usda_reference_ingredients_caption">Tanda USDA menunjukkan bahan yang kalori dan makronya berasal dari USDA FoodData Central sesuai perkiraan beratnya.</string>
     <string name="usda_reference_single_food_caption">Nutrisi dari USDA FoodData Central: %1$s</string>
@@ -296,7 +296,7 @@
 
     <!-- Onboarding -->
     <string name="onboarding_back">Kembali</string>
-    <string name="onboarding_logo_description">Logo Fud AI</string>
+    <string name="onboarding_logo_description">Logo FlareTrack</string>
     <string name="onboarding_welcome_line1">Makan Cerdas,</string>
     <string name="onboarding_welcome_line2">Hidup Lebih Baik</string>
     <string name="onboarding_welcome_subtitle">Tinggal foto, catat, dan hidup lebih sehat.\nUrusan nutrisi jadi lebih simpel.</string>
@@ -370,7 +370,7 @@
     <string name="onboarding_health_connect">Hubungkan</string>
 
     <string name="onboarding_ai_choice_title">Siapkan AI-mu</string>
-    <string name="onboarding_ai_choice_subtitle">Pilih cara menjalankan AI di Fud AI. Apa pun pilihanmu, aplikasinya tetap gratis.</string>
+    <string name="onboarding_ai_choice_subtitle">Pilih cara menjalankan AI di FlareTrack. Apa pun pilihanmu, aplikasinya tetap gratis.</string>
     <string name="onboarding_ai_byok_subtitle">Tambahkan kunci penyedia AI milikmu sendiri — mendukung Gemini, OpenAI, Groq, dan lainnya.</string>
     <string name="onboarding_ai_byok_card_title">Bring Your Own Key</string>
     <string name="onboarding_ai_byok_card_subtitle">Gratis selamanya — tanpa batas dengan kuncimu sendiri. Gemini, OpenAI, Groq &amp; lainnya.</string>
@@ -711,7 +711,7 @@
         <item quantity="other">%1$d hitungan kalori latihan · ketuk untuk melihat atau menghapus</item>
     </plurals>
     <string name="progress_workout_delete_title">Hapus kalori latihan?</string>
-    <string name="progress_workout_delete_message">Ini menghapus kalori latihan yang dihitung dari Fud AI dan Health Connect. Rencana di diari latihanmu tetap tersimpan.</string>
+    <string name="progress_workout_delete_message">Ini menghapus kalori latihan yang dihitung dari FlareTrack dan Health Connect. Rencana di diari latihanmu tetap tersimpan.</string>
     <plurals name="progress_history_count_format">
         <item quantity="other">%1$d entri · ketuk untuk melihat atau menghapus</item>
     </plurals>
@@ -731,7 +731,7 @@
     <string name="progress_steps_no_range">Tidak ada data langkah dalam rentang ini</string>
     <string name="progress_steps_footnote">Total langkah harian dari Health Connect.</string>
     <string name="progress_steps_weekly_note">Batang menunjukkan rata-rata langkah harian untuk setiap minggu.</string>
-    <string name="progress_steps_history_note">Health Connect hanya membagikan langkah mulai sekitar 30 hari sebelum kamu menghubungkan Fud AI, jadi hari-hari yang lebih lama mungkin tidak ada.</string>
+    <string name="progress_steps_history_note">Health Connect hanya membagikan langkah mulai sekitar 30 hari sebelum kamu menghubungkan FlareTrack, jadi hari-hari yang lebih lama mungkin tidak ada.</string>
     <string name="progress_steps_chart_description">Grafik langkah dari %1$s sampai %2$s. Total %3$s langkah; hari terbaik %4$s langkah.</string>
 
     <string name="progress_calories_section">Kalori</string>
@@ -867,7 +867,7 @@
     <string name="settings_maintenance_from_logs">Berdasarkan catatanmu</string>
     <string name="settings_maintenance_starting">Perkiraan awal</string>
     <string name="settings_activity_count_all">Hitung semua olahragamu, bukan cuma langkah.</string>
-    <string name="settings_trains_outside_app">Aku berolahraga di luar Fud AI</string>
+    <string name="settings_trains_outside_app">Aku berolahraga di luar FlareTrack</string>
     <string name="settings_maintenance_deficit_format">Defisit: %1$,d kkal/hari</string>
     <string name="settings_maintenance_deficit_format_kj">Defisit: %1$,d kJ/hari</string>
     <string name="settings_maintenance_surplus_format">Surplus: %1$,d kkal/hari</string>
@@ -999,7 +999,7 @@
     <string name="home_menu_reuse_meal">Pakai Lagi Makanan</string>
     <string name="settings_notif_water_reminder">Pengingat Minum Air</string>
     <string name="settings_battery_opt">Pengoptimalan Baterai</string>
-    <string name="settings_battery_opt_value">Kecualikan Fud AI</string>
+    <string name="settings_battery_opt_value">Kecualikan FlareTrack</string>
 
     <string name="settings_ai_provider">Penyedia</string>
     <string name="settings_ai_model">Model</string>
@@ -1067,7 +1067,7 @@
     <string name="settings_rebalance_blocked_title">Tidak Bisa Diseimbangkan</string>
     <string name="settings_rebalance_blocked_message">Kalori dan kedua makro lainnya terkunci, jadi tidak ada yang bisa menyesuaikan perubahan ini. Buka kunci kalori atau makro lain, lalu coba lagi.</string>
     <string name="settings_adaptive_locks_title">Target Adaptif Aktif</string>
-    <string name="settings_adaptive_locks_message">Matikan Target Adaptif untuk mengunci atau mengatur sendiri kalori dan makromu. Selama fitur ini aktif, Fud AI menghitungnya ulang untukmu setiap minggu.</string>
+    <string name="settings_adaptive_locks_message">Matikan Target Adaptif untuk mengunci atau mengatur sendiri kalori dan makromu. Selama fitur ini aktif, FlareTrack menghitungnya ulang untukmu setiap minggu.</string>
     <string name="settings_recalc_title">Hitung ulang target?</string>
     <string name="settings_recalc_message">Mengembalikan kalori dan makro ke nilai bawaan rumus berdasarkan tinggi/berat badan/aktivitas/targetmu. Semua makro yang disematkan akan dilepas.</string>
     <string name="settings_recalc_confirm">Hitung Ulang</string>
@@ -1076,16 +1076,16 @@
     <string name="settings_invalid_goal_gain">Untuk menaikkan berat badan, targetnya harus di atas berat badanmu saat ini.</string>
     <string name="settings_permission_title">Perlu izin</string>
 
-    <string name="settings_notifications_denied">Izin notifikasi ditolak. Aktifkan di Pengaturan Sistem → Aplikasi → Fud AI → Notifikasi untuk menerima pengingat.</string>
+    <string name="settings_notifications_denied">Izin notifikasi ditolak. Aktifkan di Pengaturan Sistem → Aplikasi → FlareTrack → Notifikasi untuk menerima pengingat.</string>
 
     <!-- Notification copy -->
     <string name="notif_weight_log_title">Waktunya timbang badan</string>
     <string name="notif_weight_log_text">Catat berat badan hari ini supaya grafik progresmu tetap akurat.</string>
     <string name="notif_body_fat_log_title">Cek lemak tubuh</string>
     <string name="notif_body_fat_log_text">Catat % lemak tubuh hari ini untuk memantau tren komposisi tubuhmu.</string>
-    <string name="settings_health_denied">Health Connect tidak memberikan akses. Buka Health Connect dan izinkan jenis data yang ingin kamu sinkronkan dengan Fud AI. Target berbasis energi memerlukan Kalori Aktif dan Kalori Total.</string>
+    <string name="settings_health_denied">Health Connect tidak memberikan akses. Buka Health Connect dan izinkan jenis data yang ingin kamu sinkronkan dengan FlareTrack. Target berbasis energi memerlukan Kalori Aktif dan Kalori Total.</string>
     <string name="settings_health_unavailable">Instal atau perbarui Health Connect dari Play Store, lalu ketuk tombolnya lagi.</string>
-    <string name="settings_health_profile_unsupported">Health Connect bisa menampilkan Fud AI sebagai sudah disetujui, tetapi Android tidak mengizinkan Health Connect dari Profil Kerja, Ruang Privasi, atau profil aplikasi kloning. Instal dan buka Fud AI di profil utama ponselmu.</string>
+    <string name="settings_health_profile_unsupported">Health Connect bisa menampilkan FlareTrack sebagai sudah disetujui, tetapi Android tidak mengizinkan Health Connect dari Profil Kerja, Ruang Privasi, atau profil aplikasi kloning. Instal dan buka FlareTrack di profil utama ponselmu.</string>
     <string name="settings_health_system_unavailable">Layanan sistem Health Connect tidak tersedia. Layanan ini memerlukan Android 9 atau yang lebih baru; di ponsel yang lebih baru, instal update sistem Android dan Google Play, mulai ulang, lalu coba lagi.</string>
     <string name="settings_get_health_connect">Dapatkan Health Connect</string>
 
@@ -1214,7 +1214,7 @@
     <string name="notif_summary_line_protein_left_kj">Tersisa %1$d kJ dan %2$d g protein</string>
     <string name="notif_summary_line_left_kj">%1$d kJ tersisa</string>
 
-    <string name="widget_all_metrics_label">Fud AI Hari Ini</string>
+    <string name="widget_all_metrics_label">FlareTrack Hari Ini</string>
     <string name="widget_all_metrics_description">Lihat kalori, protein, karbohidrat, dan lemak hari ini dalam satu widget.</string>
 
     <!-- Workouts tab (exercise library ported from Delts) -->
@@ -1233,7 +1233,7 @@
     <string name="workout_mine_empty_subtitle">Gerakan yang kamu buat akan muncul di sini.</string>
     <string name="workout_exercise_take_photo">Ambil foto</string>
     <string name="workout_exercise_camera_denied_title">Perlu akses kamera</string>
-    <string name="workout_exercise_camera_denied_message">Izinkan Fud AI memakai kamera di pengaturan sistem untuk mengambil foto gerakan.</string>
+    <string name="workout_exercise_camera_denied_message">Izinkan FlareTrack memakai kamera di pengaturan sistem untuk mengambil foto gerakan.</string>
     <string name="workout_exercise_ai_fill">Isi dengan AI</string>
     <string name="workout_exercise_ai_fill_hint">“Isi dengan AI” mengirim foto ini ke penyedia AI-mu. Periksa detail yang disarankan sebelum menyimpan.</string>
     <string name="filter_all">Semua</string>
@@ -1241,7 +1241,7 @@
     <string name="hide_details">Sembunyikan detail</string>
     <string name="instructions">Petunjuk</string>
     <string name="watch_on_youtube">Tonton di YouTube</string>
-    <string name="watch_on_youtube_hint">Membuka pencarian YouTube — bukan video resmi Fud AI</string>
+    <string name="watch_on_youtube_hint">Membuka pencarian YouTube — bukan video resmi FlareTrack</string>
     <string name="label_category">Kategori</string>
     <string name="label_equipment">Alat</string>
     <string name="label_force">Jenis Gaya</string>
@@ -1287,15 +1287,15 @@
     <string name="cloud_backup_now">Cadangkan sekarang</string>
     <string name="cloud_backup_restore_now">Pulihkan sekarang</string>
     <string name="cloud_backup_delete">Hapus cadangan cloud</string>
-    <string name="cloud_backup_delete_message">Menghapus file Fud AI dari Google Drive milikmu. Ponsel ini tidak berubah.</string>
+    <string name="cloud_backup_delete_message">Menghapus file FlareTrack dari Google Drive milikmu. Ponsel ini tidak berubah.</string>
     <string name="cloud_backup_last">Cadangan terakhir: %1$s</string>
     <string name="cloud_backup_signed_in">Masuk sebagai %1$s</string>
     <string name="cloud_backup_sign_out">Keluar</string>
     <string name="cloud_backup_switch_account">Ganti akun Google</string>
     <string name="cloud_backup_turn_on">Aktifkan</string>
     <string name="cloud_backup_sign_in_failed">Proses masuk ke Google belum selesai. Coba lagi.</string>
-    <string name="cloud_backup_error_not_backup">Ini bukan cadangan Fud AI.</string>
-    <string name="cloud_backup_error_needs_newer_app">Cadangan ini memerlukan Fud AI versi lebih baru.</string>
+    <string name="cloud_backup_error_not_backup">Ini bukan cadangan FlareTrack.</string>
+    <string name="cloud_backup_error_needs_newer_app">Cadangan ini memerlukan FlareTrack versi lebih baru.</string>
     <string name="cloud_backup_error_no_backup">Cadangan Google Drive tidak ditemukan.</string>
     <string name="cloud_backup_error_sign_in_required">Masuk ke Google Drive dulu.</string>
     <string name="cloud_backup_error_no_token">Google tidak memberikan token akses.</string>
@@ -1309,7 +1309,7 @@
     <string name="cloud_backup_error_network">Tidak bisa terhubung ke Google Drive. Periksa koneksimu dan coba lagi.</string>
     <string name="cloud_backup_error_corrupt">File cadangan rusak atau tidak lengkap. Coba lagi.</string>
     <string name="cloud_backup_error_local_io">Ada file di ponsel ini yang tidak bisa dibaca atau ditulis.</string>
-    <string name="cloud_backup_sign_in_unregistered">Google tidak mengenali versi aplikasi ini untuk cadangan Drive. Kalau kamu menginstalnya dari Google Play, hubungi dukungan Fud AI.</string>
+    <string name="cloud_backup_sign_in_unregistered">Google tidak mengenali versi aplikasi ini untuk cadangan Drive. Kalau kamu menginstalnya dari Google Play, hubungi dukungan FlareTrack.</string>
     <string name="cloud_backup_restore_no_space">Penyimpanan kosong tidak cukup untuk memulihkan cadangan ini. Kosongkan sebagian ruang dan coba lagi.</string>
     <string name="export_diary_title">Ekspor Diari Makanan</string>
     <string name="import_diary_title">Impor Diari Makanan</string>
@@ -1369,7 +1369,7 @@
     <string name="cd_open_camera">Buka kamera</string>
     <string name="cd_close_camera">Tutup kamera</string>
     <string name="cd_save_photo">Simpan foto</string>
-    <string name="gallery_folder_name">Fud AI</string>
+    <string name="gallery_folder_name">FlareTrack</string>
     <string name="photo_saved_to_gallery">Foto tersimpan</string>
     <string name="photo_save_failed">Tidak bisa menyimpan foto</string>
     <string name="photo_save_permission_denied">Akses foto ditolak</string>
@@ -1465,7 +1465,7 @@
     <string name="settings_pace_gain_format">Naik %1$s/minggu</string>
     <string name="vm_health_connect_needed">Perlu Health Connect</string>
     <string name="vm_not_enough_energy">Data Energi Belum Cukup</string>
-    <string name="vm_adaptive_on_message">Target Adaptif aktif. Fud AI akan memeriksa seminggu sekali setelah data makanan dan berat badan cukup.</string>
+    <string name="vm_adaptive_on_message">Target Adaptif aktif. FlareTrack akan memeriksa seminggu sekali setelah data makanan dan berat badan cukup.</string>
     <string name="vm_goals_updated_format">Diperbarui menjadi %1$s.</string>
     <string name="vm_goals_recalculated">Target Dihitung Ulang</string>
     <plurals name="import_add_meals_title">
@@ -1505,11 +1505,11 @@
     <string name="notif_channel_body_fat">Pengingat Catat Lemak Tubuh</string>
     <string name="notif_channel_body_fat_desc">Pengingat harian untuk mencatat lemak tubuh.</string>
     <string name="notif_channel_updates">Pembaruan Aplikasi</string>
-    <string name="notif_channel_updates_desc">Versi baru Fud AI tersedia di Play Store.</string>
+    <string name="notif_channel_updates_desc">Versi baru FlareTrack tersedia di Play Store.</string>
     <string name="notif_channel_water">Pengingat Minum Air</string>
     <string name="notif_channel_water_desc">Pengingat harian untuk minum air dan mencatatnya.</string>
     <string name="notif_water_title">Waktunya Minum</string>
-    <string name="notif_water_text">Minum air dulu, lalu catat di Fud AI.</string>
+    <string name="notif_water_text">Minum air dulu, lalu catat di FlareTrack.</string>
     <string name="notif_channel_fasting">Puasa</string>
     <string name="notif_channel_fasting_desc">Memberi tahu saat puasa yang berjalan mencapai targetnya.</string>
     <string name="notif_fasting_goal_title">Target Puasa Tercapai</string>
@@ -1530,9 +1530,9 @@
     <string name="water_progress">%1$d / %2$d ml</string>
     <string name="unit_ml">ml</string>
     <string name="notif_update_title">Update tersedia</string>
-    <string name="notif_update_text">Versi baru Fud AI sudah siap. Ketuk untuk update.</string>
+    <string name="notif_update_text">Versi baru FlareTrack sudah siap. Ketuk untuk update.</string>
     <string name="notif_channel_announcements">Pengumuman</string>
-    <string name="notif_channel_announcements_desc">Kabar sesekali dari Fud AI yang dikirim satu kali saja, seperti peluncuran di Product Hunt.</string>
+    <string name="notif_channel_announcements_desc">Kabar sesekali dari FlareTrack yang dikirim satu kali saja, seperti peluncuran di Product Hunt.</string>
     <string name="notif_product_hunt_title">Fud AI sudah hadir di Product Hunt 🚀</string>
     <string name="notif_product_hunt_text">Kami baru saja meluncur! Ketuk untuk memberi suara dan bantu lebih banyak orang menemukan Fud AI.</string>
 
@@ -1543,9 +1543,9 @@
     <string name="post_update_meet_dev_title">Kenalan dengan pengembangnya</string>
     <string name="post_update_meet_dev_greeting">Hai, aku Apoorv 👋</string>
     <string name="post_update_meet_dev_body">Aku membuat Fud AI sendirian dan secara terbuka. Mampir dan sapa aku, kirim masukan, atau ikuti saja perkembangannya — itu benar-benar membantu.</string>
-    <string name="post_update_outside_workouts_title">Kamu berolahraga di luar Fud AI?</string>
+    <string name="post_update_outside_workouts_title">Kamu berolahraga di luar FlareTrack?</string>
     <string name="settings_not_medical_title">Bukan saran medis</string>
-    <string name="settings_not_medical_body" formatted="false">Fud AI adalah alat perkiraan, bukan alat klinis. Rumus prediksi punya margin kesalahan bawaan (biasanya ±10% untuk BMR). Konsultasikan dengan ahli gizi terdaftar, dokter, atau tenaga profesional kedokteran olahraga sebelum mengubah pola makan secara signifikan — terutama jika kamu memiliki kondisi medis, sedang hamil atau menyusui, berusia di bawah 18 tahun, atau sedang menangani gangguan makan.</string>
+    <string name="settings_not_medical_body" formatted="false">FlareTrack adalah alat perkiraan, bukan alat klinis. Rumus prediksi punya margin kesalahan bawaan (biasanya ±10% untuk BMR). Konsultasikan dengan ahli gizi terdaftar, dokter, atau tenaga profesional kedokteran olahraga sebelum mengubah pola makan secara signifikan — terutama jika kamu memiliki kondisi medis, sedang hamil atau menyusui, berusia di bawah 18 tahun, atau sedang menangani gangguan makan.</string>
     <string name="settings_waist_cm_format">Lingkar pinggang %1$.0f cm</string>
     <string name="settings_waist_in_format">Lingkar pinggang %1$.0f in</string>
     <string name="export_range_today">Hari Ini</string>
@@ -1553,8 +1553,8 @@
     <string name="export_range_month">Bulan ini</string>
     <string name="export_range_all">Semua waktu</string>
     <string name="export_range_custom">Khusus</string>
-    <string name="vm_health_connect_needed_msg">Izinkan Fud AI membaca Kalori Aktif dan Kalori Total di Health Connect, lalu aktifkan lagi Energi Terbakar.</string>
-    <string name="vm_not_enough_energy_msg">Fud AI memerlukan data energi terbaru dari Health Connect untuk minimal 3 hari sebelum bisa memakai kalori terbakar hasil pengukuranmu.</string>
+    <string name="vm_health_connect_needed_msg">Izinkan FlareTrack membaca Kalori Aktif dan Kalori Total di Health Connect, lalu aktifkan lagi Energi Terbakar.</string>
+    <string name="vm_not_enough_energy_msg">FlareTrack memerlukan data energi terbaru dari Health Connect untuk minimal 3 hari sebelum bisa memakai kalori terbakar hasil pengukuranmu.</string>
     <string name="nutrient_short_sat_fat">Lemak Jenuh</string>
     <string name="nutrient_short_vit_a">Vit A</string>
     <string name="nutrient_short_vit_c">Vit C</string>
@@ -1582,7 +1582,7 @@
     <string name="ingredients_weight">Berat Badan</string>
     <string name="ingredients_footer">Perubahan bahan otomatis memperbarui total kalori dan makro makanan ini.</string>
     <string name="recipe_servings_title">Jumlah porsi dalam resep</string>
-    <string name="recipe_servings_footer">Atur ini setelah menambahkan semua bahan. Fud AI membagi resepnya supaya kamu mencatat 1 porsi, dan Makanan Tersimpan memakai ukuran porsi itu.</string>
+    <string name="recipe_servings_footer">Atur ini setelah menambahkan semua bahan. FlareTrack membagi resepnya supaya kamu mencatat 1 porsi, dan Makanan Tersimpan memakai ukuran porsi itu.</string>
     <string name="cd_recipe_servings_fewer">Kurangi porsi</string>
     <string name="cd_recipe_servings_more">Tambah porsi</string>
     <string name="combine_action">Gabungkan</string>
@@ -1592,7 +1592,7 @@
     <string name="progressive_meal_title">Makanan Bertahap</string>
     <string name="progressive_meal_description">Foto 1 → 2 → 3 mengikuti setiap bahan yang ditambahkan ke piring yang sama. Selisih angka timbangan yang terlihat menjadi berat bahan.</string>
     <string name="progressive_meal_info_title">Cara kerja Makanan Bertahap</string>
-    <string name="progressive_meal_info_body">Pakai ini kalau setiap foto menunjukkan piring yang sama setelah satu bahan lagi ditambahkan. Urutkan fotonya dengan benar dan pastikan layar timbangan terlihat. Fud AI memakai selisih antara angka timbangan yang berurutan untuk memperkirakan setiap bahan baru. Biarkan nonaktif kalau foto-fotonya hanya menunjukkan makanan yang sama dari sudut berbeda.</string>
+    <string name="progressive_meal_info_body">Pakai ini kalau setiap foto menunjukkan piring yang sama setelah satu bahan lagi ditambahkan. Urutkan fotonya dengan benar dan pastikan layar timbangan terlihat. FlareTrack memakai selisih antara angka timbangan yang berurutan untuk memperkirakan setiap bahan baru. Biarkan nonaktif kalau foto-fotonya hanya menunjukkan makanan yang sama dari sudut berbeda.</string>
     <string name="settings_add_menu_title">Menu +</string>
     <string name="settings_add_menu_food_section">Menu Tambah Makanan</string>
     <string name="settings_add_menu_groups">Grup</string>
@@ -1611,7 +1611,7 @@
     <string name="settings_quick_actions">Tindakan Cepat</string>
     <string name="settings_app_icon_shortcuts">Pintasan Ikon Aplikasi</string>
     <string name="settings_quick_action_number">Tindakan Cepat %1$d</string>
-    <string name="settings_quick_actions_footer">Tahan ikon aplikasi Fud AI untuk memakai pintasan ini. Setiap slot langsung membuka tindakan yang dipilih.</string>
+    <string name="settings_quick_actions_footer">Tahan ikon aplikasi FlareTrack untuk memakai pintasan ini. Setiap slot langsung membuka tindakan yang dipilih.</string>
     <string name="about_whisper_notices">Pemberitahuan pihak ketiga Whisper Base</string>
     <string name="about_whisper_notices_load_error">Tidak bisa memuat pemberitahuan pihak ketiga Whisper Base.</string>
     <string name="about_sherpa_notices">Pemberitahuan Sherpa-ONNX dan model suara</string>
@@ -1678,14 +1678,14 @@
     <string name="quick_action_recent">Terbaru</string>
     <string name="quick_action_manual">Manual</string>
     <string name="coach_transcribing">Mentranskripsikan…</string>
-    <string name="import_error_invalid_file">Ini bukan file JSON diari makanan Fud AI yang valid.</string>
+    <string name="import_error_invalid_file">Ini bukan file JSON diari makanan FlareTrack yang valid.</string>
     <string name="import_error_unsupported_format">Format diari makanan ini tidak didukung.</string>
     <string name="import_error_no_entries">Diari yang dipilih tidak berisi entri makanan atau air.</string>
     <string name="import_error_invalid_date">Diari berisi tanggal atau waktu yang tidak valid: %1$s.</string>
     <string name="import_error_invalid_meal">Diari berisi jenis waktu makan yang tidak dikenal: %1$s.</string>
     <string name="import_error_invalid_water">Diari berisi entri air yang tidak valid.</string>
     <string name="import_error_invalid_entry">Diari berisi entri makanan yang tidak valid: %1$s.</string>
-    <string name="body_measurements_intro" formatted="false">Opsional. Fud AI mengolahnya menjadi rasio pinggang-pinggul, rasio pinggang-tinggi badan, persentase lemak tubuh, dan ukuran rangka tubuh, lalu memakainya saat menghitung ulang targetmu dan di Coach.</string>
+    <string name="body_measurements_intro" formatted="false">Opsional. FlareTrack mengolahnya menjadi rasio pinggang-pinggul, rasio pinggang-tinggi badan, persentase lemak tubuh, dan ukuran rangka tubuh, lalu memakainya saat menghitung ulang targetmu dan di Coach.</string>
     <string name="barcode_fallback_name">Barcode %1$s</string>
     <string name="exercise_database_metadata">Metadata database</string>
     <string name="workout_all_exercises">Semua gerakan</string>
@@ -1735,7 +1735,7 @@
     <string name="workout_text_question_sets">Berapa set dan repetisi %1$s yang kamu lakukan?</string>
     <string name="workout_rpe_scale_strength">Kekuatan 1–10</string>
     <string name="settings_recalculate_failed_title">Tidak Bisa Menghitung Ulang</string>
-    <string name="settings_recalculate_failed_message">Fud AI tidak bisa terhubung ke penyedia AI-mu, jadi targetmu tidak berubah. Periksa penyedia AI dan kunci API di Pengaturan, lalu coba lagi.</string>
+    <string name="settings_recalculate_failed_message">FlareTrack tidak bisa terhubung ke penyedia AI-mu, jadi targetmu tidak berubah. Periksa penyedia AI dan kunci API di Pengaturan, lalu coba lagi.</string>
     <string name="calculation_open_source_link">Buka sumber</string>
     <string name="about_version_unknown">Tidak diketahui</string>
     <string name="about_update_build">build %1$d</string>
@@ -1828,7 +1828,7 @@
     <string name="challenge_points_so_far">Poinmu minggu ini sampai sekarang</string>
     <string name="challenge_rule_food">Makanan apa pun yang dicatat hari itu.</string>
     <string name="challenge_rule_nutrition" formatted="false">Maksimal 25 untuk kalori: poin penuh kalau selisihnya dalam 5% dari targetmu, makin jauh makin sedikit. Maksimal 15 untuk protein, penuh saat targetmu tercapai.</string>
-    <string name="challenge_rule_workout">Latihan di Fud AI, atau dari Health Connect kalau kamu mengaktifkannya.</string>
+    <string name="challenge_rule_workout">Latihan di FlareTrack, atau dari Health Connect kalau kamu mengaktifkannya.</string>
     <string name="challenge_rule_water">Poin penuh saat target airmu tercapai, sebagian poin selama menuju ke sana.</string>
     <string name="challenge_rule_total">Maksimal 100 poin sehari, 700 seminggu. Poin hari ini berubah seiring kamu mencatat. Kalau dua orang seri, yang menang adalah yang lebih banyak hari mencatat makanan, lalu yang lebih dulu mencapai poin itu.</string>
     <string name="challenge_what_others_see">Yang dilihat orang lain</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Minutnik przerwy</string>
-    <string name="settings_rest_timer_footer">Odlicza czas po zapisaniu serii w dzisiejszym dzienniku. Przy włączonych powiadomieniach Fud AI da znać o końcu przerwy, gdy aplikacja działa w tle.</string>
+    <string name="settings_rest_timer_footer">Odlicza czas po zapisaniu serii w dzisiejszym dzienniku. Przy włączonych powiadomieniach FlareTrack da znać o końcu przerwy, gdy aplikacja działa w tle.</string>
     <string name="workout_rest_off">Wyłączone</string>
     <string name="workout_rest_label">Przerwa</string>
     <string name="workout_rest_add_15">+15 s</string>

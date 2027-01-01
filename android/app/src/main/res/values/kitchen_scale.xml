@@ -17,13 +17,13 @@
     <!-- The weight on the scale is still changing. -->
     <string name="kitchen_scale_settling">Settling…</string>
     <string name="kitchen_scale_lost">Connection lost. Turn your scale back on.</string>
-    <string name="kitchen_scale_unreadable">This scale connected, but Fud AI can\'t read its weight.</string>
+    <string name="kitchen_scale_unreadable">This scale connected, but FlareTrack can\'t read its weight.</string>
     <!-- The placeholder is the Bluetooth name of a coffee scale, such as Decent Scale. -->
-    <string name="kitchen_scale_not_yet">%1$s doesn\'t work with Fud AI yet.</string>
+    <string name="kitchen_scale_not_yet">%1$s doesn\'t work with FlareTrack yet.</string>
     <string name="kitchen_scale_other">Use Another Scale</string>
     <string name="kitchen_scale_supported">Scales That Work</string>
-    <string name="kitchen_scale_supported_note">Only some kitchen scales work with Fud AI:</string>
+    <string name="kitchen_scale_supported_note">Only some kitchen scales work with FlareTrack:</string>
     <string name="kitchen_scale_problem_off">Bluetooth is off. Turn it on to use your kitchen scale.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI needs Bluetooth access to read your kitchen scale.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack needs Bluetooth access to read your kitchen scale.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth isn\'t available on this device.</string>
 </resources>

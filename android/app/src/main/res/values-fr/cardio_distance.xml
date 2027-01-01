@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Chaque barre correspond à une semaine. Les entraînements notés et importés comptent. Un entraînement présent dans les deux compte une fois.</string>
     <string name="cardio_pace_note">Plus la ligne est haute, plus c\'est rapide.</string>
     <string name="cardio_health_access">Distance des entraînements</string>
-    <string name="cardio_health_access_help">Affiche la distance des entraînements d’autres apps, avec leur allure ou leur vitesse. Fud AI ne fait que la lire.</string>
+    <string name="cardio_health_access_help">Affiche la distance des entraînements d’autres apps, avec leur allure ou leur vitesse. FlareTrack ne fait que la lire.</string>
 </resources>

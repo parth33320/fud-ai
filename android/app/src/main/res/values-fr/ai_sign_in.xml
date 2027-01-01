@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Remplacer votre clé enregistrée ?</string>
     <string name="ai_sign_in_replace_key_message">La connexion remplace la clé %1$s que vous avez enregistrée.</string>
     <string name="ai_sign_in_replace_sign_in_title">Remplacer votre connexion ?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Enregistrer une clé vous déconnecte de %1$s dans Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Enregistrer une clé vous déconnecte de %1$s dans FlareTrack.</string>
     <string name="ai_sign_in_replace">Remplacer</string>
     <string name="ai_sign_in_key_left_title">Déconnecté</string>
     <string name="ai_sign_in_key_left_message">La clé n’est plus sur ce téléphone, mais elle existe encore dans votre compte OpenRouter. Vous pouvez l’y supprimer.</string>

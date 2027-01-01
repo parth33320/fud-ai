@@ -15,7 +15,7 @@
     <string name="health_import_empty">Nu s-au găsit înregistrări nutriționale noi din alte aplicații în acest interval. Verifică dacă aplicația sursă a partajat alimentația cu Health Connect. Înregistrările importate anterior sunt omise, inclusiv cele eliminate din jurnal.</string>
     <string name="health_import_count">Înregistrări noi: %1$d · %2$d kcal</string>
     <string name="health_import_unnamed">Masă importată</string>
-    <string name="health_import_local_only">Acestea sunt copii locale. Editările și ștergerile rămân în Fud AI. Repetarea unui import omite înregistrările importate anterior; nu le actualizează.</string>
+    <string name="health_import_local_only">Acestea sunt copii locale. Editările și ștergerile rămân în FlareTrack. Repetarea unui import omite înregistrările importate anterior; nu le actualizează.</string>
     <string name="health_import_done">Au fost importate %1$d înregistrări în jurnal.</string>
     <string name="health_import_close">Închide</string>
     <string name="health_import_range_summary">Date solicitate: de la %1$s până la %2$s, inclusiv. Data dispozitivului: %3$s. Fus orar: %4$s.</string>

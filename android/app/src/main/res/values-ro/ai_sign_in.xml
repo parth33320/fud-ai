@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Înlocuiești cheia salvată?</string>
     <string name="ai_sign_in_replace_key_message">Conectarea înlocuiește cheia %1$s pe care ai salvat-o.</string>
     <string name="ai_sign_in_replace_sign_in_title">Înlocuiești conectarea?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Dacă salvezi o cheie, vei fi deconectat de la %1$s în Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Dacă salvezi o cheie, vei fi deconectat de la %1$s în FlareTrack.</string>
     <string name="ai_sign_in_replace">Înlocuiește</string>
     <string name="ai_sign_in_key_left_title">Deconectat</string>
     <string name="ai_sign_in_key_left_message">Cheia nu mai este pe acest telefon, dar există încă în contul tău OpenRouter. O poți șterge acolo.</string>

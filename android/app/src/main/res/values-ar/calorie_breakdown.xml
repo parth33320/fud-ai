@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">قاسه %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">من ملفك الشخصي، ليوم كامل</string>
     <string name="calorie_breakdown_workouts">التمارين المسجّلة</string>
-    <string name="calorie_breakdown_source_workouts">بتقدير Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">بتقدير FlareTrack</string>
     <string name="calorie_breakdown_not_measured">لا توجد طاقة مقاسة لهذا اليوم.</string>
     <string name="calorie_breakdown_home_note">تقارن الرئيسية ما أكلته بسعرات الحفاظ ليوم كامل.</string>
     <string name="calorie_breakdown_estimates">السعرات المحروقة تقديرية وقد تبتعد كثيرًا عن الواقع.</string>

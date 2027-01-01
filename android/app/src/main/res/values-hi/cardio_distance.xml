@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">हर बार एक सप्ताह है। आपके दर्ज किए और इंपोर्ट किए गए, दोनों वर्कआउट गिने जाते हैं। जो दोनों में है, वह एक बार गिना जाता है।</string>
     <string name="cardio_pace_note">रेखा जितनी ऊपर, उतना तेज़।</string>
     <string name="cardio_health_access">वर्कआउट की दूरी</string>
-    <string name="cardio_health_access_help">दूसरे ऐप्स के वर्कआउट की दूरी और उनकी पेस या गति दिखाता है। Fud AI इसे सिर्फ़ पढ़ता है।</string>
+    <string name="cardio_health_access_help">दूसरे ऐप्स के वर्कआउट की दूरी और उनकी पेस या गति दिखाता है। FlareTrack इसे सिर्फ़ पढ़ता है।</string>
 </resources>

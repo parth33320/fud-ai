@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Timer di recupero</string>
-    <string name="settings_rest_timer_footer">Avvia un conto alla rovescia quando registri una serie oggi. Con le notifiche attive, Fud AI ti avvisa quando il recupero finisce in background.</string>
+    <string name="settings_rest_timer_footer">Avvia un conto alla rovescia quando registri una serie oggi. Con le notifiche attive, FlareTrack ti avvisa quando il recupero finisce in background.</string>
     <string name="workout_rest_off">Disattivo</string>
     <string name="workout_rest_label">Recupero</string>
     <string name="workout_rest_add_15">+15 s</string>

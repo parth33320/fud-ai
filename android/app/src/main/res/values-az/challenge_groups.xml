@@ -12,7 +12,7 @@
     <string name="challenge_group_name">Qrupun adı</string>
     <string name="challenge_group_code">Dəvət kodu</string>
     <string name="challenge_group_invite">Dəvət et</string>
-    <string name="challenge_group_invite_text">Fud AI-də “%1$s” qrupuma qoşulun:\n%2$s\n\nVə ya bu kodu daxil edin: %3$s</string>
+    <string name="challenge_group_invite_text">FlareTrack-də “%1$s” qrupuma qoşulun:\n%2$s\n\nVə ya bu kodu daxil edin: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="one">%1$d üzv</item>
         <item quantity="other">%1$d üzv</item>

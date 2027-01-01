@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Dinlenme zamanlayıcısı</string>
-    <string name="settings_rest_timer_footer">Bugün bir set kaydettiğinizde geri sayım başlar. Bildirimler açıksa, uygulama arka plandayken dinlenme bittiğinde Fud AI sizi uyarır.</string>
+    <string name="settings_rest_timer_footer">Bugün bir set kaydettiğinizde geri sayım başlar. Bildirimler açıksa, uygulama arka plandayken dinlenme bittiğinde FlareTrack sizi uyarır.</string>
     <string name="workout_rest_off">Kapalı</string>
     <string name="workout_rest_label">Dinlenme</string>
     <string name="workout_rest_add_15">+15 sn</string>

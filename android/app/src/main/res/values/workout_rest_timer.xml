@@ -3,7 +3,7 @@
     <!-- Workouts setting: how long the rest countdown after a logged set runs. -->
     <string name="settings_rest_timer">Rest Timer</string>
     <!-- Footnote under the Rest Timer setting. Fud AI is the app name. -->
-    <string name="settings_rest_timer_footer">Counts down after you log a set today. With notifications on, Fud AI alerts you when rest ends in the background.</string>
+    <string name="settings_rest_timer_footer">Counts down after you log a set today. With notifications on, FlareTrack alerts you when rest ends in the background.</string>
     <!-- Rest Timer setting value when the countdown is turned off. -->
     <string name="workout_rest_off">Off</string>
     <!-- Label beside the rest countdown in the workout log. -->

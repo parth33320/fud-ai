@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Každý sloupec je jeden týden. Počítají se zapsané i importované tréninky. Trénink, který je v obou, se počítá jednou.</string>
     <string name="cardio_pace_note">Čím výš je čára, tím rychleji.</string>
     <string name="cardio_health_access">Vzdálenost tréninků</string>
-    <string name="cardio_health_access_help">Zobrazuje vzdálenost tréninků z jiných aplikací a jejich tempo nebo rychlost. Fud AI ji jen čte.</string>
+    <string name="cardio_health_access_help">Zobrazuje vzdálenost tréninků z jiných aplikací a jejich tempo nebo rychlost. FlareTrack ji jen čte.</string>
 </resources>

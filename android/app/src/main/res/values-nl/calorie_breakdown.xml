@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">Gemeten door %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">Op basis van je profiel, voor een hele dag</string>
     <string name="calorie_breakdown_workouts">Gelogde trainingen</string>
-    <string name="calorie_breakdown_source_workouts">Geschat door Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Geschat door FlareTrack</string>
     <string name="calorie_breakdown_not_measured">Er is geen gemeten energie voor deze dag.</string>
     <string name="calorie_breakdown_home_note">Home vergelijkt wat je at met je onderhoud voor een hele dag.</string>
     <string name="calorie_breakdown_estimates">Verbrande calorieën zijn schattingen en kunnen er flink naast zitten.</string>

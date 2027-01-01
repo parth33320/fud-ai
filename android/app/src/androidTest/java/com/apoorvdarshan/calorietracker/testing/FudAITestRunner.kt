@@ -44,8 +44,8 @@ class FudAITestApplication : FudAIApp() {
 }
 
 internal fun requireTestTarget(context: Context) {
-    check(BuildConfig.DEBUG && context.packageName == "com.apoorvdarshan.calorietracker.debug") {
-        "Instrumentation must target the dedicated Fud AI Debug package."
+    check(BuildConfig.DEBUG && context.packageName == "com.parth.flaretrack.debug") {
+        "Instrumentation must target the dedicated FlareTrack Debug package."
     }
     check(Build.HARDWARE == "ranchu" || Build.HARDWARE == "goldfish" ||
         Build.FINGERPRINT.startsWith("generic") || Build.MODEL.startsWith("sdk_gphone")) {

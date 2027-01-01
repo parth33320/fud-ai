@@ -15,7 +15,7 @@
     <string name="health_import_empty">In diesem Zeitraum wurden keine neuen Ernährungseinträge aus anderen Apps gefunden. Prüfe, ob deine Quell-App Ernährungsdaten mit Health Connect teilt. Bereits importierte Einträge werden übersprungen, auch solche, die aus deinem Tagebuch entfernt wurden.</string>
     <string name="health_import_count">%1$d neue Einträge · %2$d kcal</string>
     <string name="health_import_unnamed">Importierte Mahlzeit</string>
-    <string name="health_import_local_only">Dies sind lokale Kopien. Änderungen und Löschungen bleiben in Fud AI. Ein erneuter Import überspringt bereits importierte Einträge, er aktualisiert sie nicht.</string>
+    <string name="health_import_local_only">Dies sind lokale Kopien. Änderungen und Löschungen bleiben in FlareTrack. Ein erneuter Import überspringt bereits importierte Einträge, er aktualisiert sie nicht.</string>
     <string name="health_import_done">%1$d Einträge in dein Tagebuch importiert.</string>
     <string name="health_import_close">Schließen</string>
     <string name="health_import_range_summary">Angefragter Zeitraum: %1$s bis einschließlich %2$s. Gerätedatum: %3$s. Zeitzone: %4$s.</string>

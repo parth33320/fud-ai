@@ -481,7 +481,7 @@ class HealthKitManager {
                     guard let sample = sample as? HKQuantitySample else { return nil }
                     let source = sample.sourceRevision.source
                     let milliliters = Int(sample.quantity.doubleValue(for: .literUnit(with: .milli)).rounded())
-                    guard milliliters > 0, !source.bundleIdentifier.hasPrefix("com.apoorvdarshan.calorietracker") else { return nil }
+                    guard milliliters > 0, !source.bundleIdentifier.hasPrefix("com.parth.flaretrack") else { return nil }
                     return WaterEntry(
                         id: sample.uuid, date: sample.startDate, milliliters: milliliters,
                         source: ImportedHealthWorkout.sanitizedSource(source.name) ?? "Apple Health"

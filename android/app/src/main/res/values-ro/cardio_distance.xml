@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Fiecare bară este o săptămână. Se numără atât antrenamentele notate, cât și cele importate. Unul aflat în ambele se numără o dată.</string>
     <string name="cardio_pace_note">Cu cât linia e mai sus, cu atât ești mai rapid.</string>
     <string name="cardio_health_access">Distanța antrenamentelor</string>
-    <string name="cardio_health_access_help">Arată distanța antrenamentelor din alte aplicații, cu ritmul sau viteza lor. Fud AI doar o citește.</string>
+    <string name="cardio_health_access_help">Arată distanța antrenamentelor din alte aplicații, cu ritmul sau viteza lor. FlareTrack doar o citește.</string>
 </resources>

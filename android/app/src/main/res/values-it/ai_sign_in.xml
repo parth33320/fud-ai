@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Sostituire la chiave salvata?</string>
     <string name="ai_sign_in_replace_key_message">L’accesso sostituisce la chiave %1$s che hai salvato.</string>
     <string name="ai_sign_in_replace_sign_in_title">Sostituire l’accesso?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Se salvi una chiave, esci da %1$s in Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Se salvi una chiave, esci da %1$s in FlareTrack.</string>
     <string name="ai_sign_in_replace">Sostituisci</string>
     <string name="ai_sign_in_key_left_title">Disconnesso</string>
     <string name="ai_sign_in_key_left_message">La chiave non è più su questo telefono, ma esiste ancora nel tuo account OpenRouter. Puoi eliminarla lì.</string>

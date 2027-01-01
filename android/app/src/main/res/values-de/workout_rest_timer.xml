@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Pausentimer</string>
-    <string name="settings_rest_timer_footer">Startet einen Countdown, sobald du heute einen Satz einträgst. Mit aktivierten Mitteilungen meldet sich Fud AI, wenn die Pause im Hintergrund endet.</string>
+    <string name="settings_rest_timer_footer">Startet einen Countdown, sobald du heute einen Satz einträgst. Mit aktivierten Mitteilungen meldet sich FlareTrack, wenn die Pause im Hintergrund endet.</string>
     <string name="workout_rest_off">Aus</string>
     <string name="workout_rest_label">Pause</string>
     <string name="workout_rest_add_15">+15 s</string>

@@ -5,8 +5,11 @@ import java.time.Duration
 import java.time.Instant
 import kotlin.math.roundToInt
 
-/** Application id shared by Fud AI's release build and its `.debug` / `.debug2` variants. */
-internal const val FUD_AI_APPLICATION_ID = "com.apoorvdarshan.calorietracker"
+/**
+ * Application id shared by the release build and its `.debug` / `.debug2` variants (FlareTrack).
+ * The Kotlin namespace stays `com.apoorvdarshan.calorietracker`; this is only the installed package.
+ */
+internal const val FUD_AI_APPLICATION_ID = "com.parth.flaretrack"
 
 /** Every package name a Fud AI build writes Health Connect records under. */
 internal val FUD_AI_HEALTH_PACKAGES: Set<String> = setOf(

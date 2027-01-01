@@ -1,9 +1,9 @@
 <resources>
     <string name="bluetooth_scale_title">Balança Bluetooth</string>
-    <string name="bluetooth_scale_summary">Suba na balança com o Fud AI aberto e seu peso é registrado para você, junto com a gordura corporal se a sua balança medir.</string>
+    <string name="bluetooth_scale_summary">Suba na balança com o FlareTrack aberto e seu peso é registrado para você, junto com a gordura corporal se a sua balança medir.</string>
     <string name="bluetooth_scale_set_up">Configurar</string>
     <string name="bluetooth_scale_enable">Registrar peso da minha balança</string>
-    <string name="bluetooth_scale_enable_footer">Funciona enquanto o Fud AI está aberto. O Fud AI apenas escuta a balança e nunca altera os ajustes dela.</string>
+    <string name="bluetooth_scale_enable_footer">Funciona enquanto o FlareTrack está aberto. O FlareTrack apenas escuta a balança e nunca altera os ajustes dela.</string>
     <string name="bluetooth_scale_my_scale">Minha balança</string>
     <string name="bluetooth_scale_find">Buscar minha balança</string>
     <string name="bluetooth_scale_searching">Procurando balanças…</string>
@@ -21,14 +21,14 @@
     <string name="bluetooth_scale_copied">Copiado</string>
     <string name="bluetooth_scale_details_footer">Faça uma busca em cima da balança, depois copie os detalhes e envie para nós para que possamos adicioná-la. Eles incluem os nomes de dispositivos Bluetooth próximos.</string>
     <string name="bluetooth_scale_problem_off">O Bluetooth está desativado. Ative-o para ler sua balança.</string>
-    <string name="bluetooth_scale_problem_unauthorized">O Fud AI precisa de acesso ao Bluetooth para ler sua balança.</string>
+    <string name="bluetooth_scale_problem_unauthorized">O FlareTrack precisa de acesso ao Bluetooth para ler sua balança.</string>
     <string name="bluetooth_scale_problem_unsupported">Balanças Bluetooth não podem ser usadas neste dispositivo.</string>
     <string name="bluetooth_scale_from_scale">Da balança</string>
     <string name="bluetooth_scale_logged">%1$s registrados da sua balança</string>
     <string name="bluetooth_scale_question">Sua balança marcou %1$s. Registrar?</string>
     <string name="bluetooth_scale_ignore">Ignorar</string>
     <string name="bluetooth_scale_intro_path">Para ativar, vá em %1$s e escolha sua balança.</string>
-    <string name="bluetooth_scale_problem_location_permission">Esta versão do Android precisa da permissão de localização para encontrar dispositivos Bluetooth. O Fud AI não usa sua localização.</string>
+    <string name="bluetooth_scale_problem_location_permission">Esta versão do Android precisa da permissão de localização para encontrar dispositivos Bluetooth. O FlareTrack não usa sua localização.</string>
     <string name="bluetooth_scale_problem_location_off">A localização está desativada. Esta versão do Android precisa dela ativada para encontrar dispositivos Bluetooth.</string>
     <string name="bluetooth_scale_body_fat_note">A gordura corporal é estimada a partir do que a balança mede, quando ela envia isso, e pode ser diferente do app da balança.</string>
     <string name="bluetooth_scale_logged_with_body_fat">%1$s e %2$s de gordura corporal registrados da sua balança</string>

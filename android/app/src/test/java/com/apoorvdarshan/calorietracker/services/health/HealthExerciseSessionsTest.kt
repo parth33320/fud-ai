@@ -41,7 +41,7 @@ class HealthExerciseSessionsTest {
                 deviceName = "Garmin Forerunner 265",
                 lapDistanceMeters = 7_500.0
             ),
-            record.toExternalHealthExerciseSession(ownPackage = "com.apoorvdarshan.calorietracker")
+            record.toExternalHealthExerciseSession(ownPackage = "com.parth.flaretrack")
         )
     }
 
@@ -56,20 +56,20 @@ class HealthExerciseSessionsTest {
     @Test
     fun sessionsWrittenByAnyFudAiBuildAreNeverImported() {
         for (own in listOf(
-            "com.apoorvdarshan.calorietracker",
-            "com.apoorvdarshan.calorietracker.debug",
-            "com.apoorvdarshan.calorietracker.debug2"
+            "com.parth.flaretrack",
+            "com.parth.flaretrack.debug",
+            "com.parth.flaretrack.debug2"
         )) {
             assertNull(own, session(origin = own).toExternalHealthExerciseSession(ownPackage = own))
             assertNull(
                 own,
-                session(origin = own).toExternalHealthExerciseSession(ownPackage = "com.apoorvdarshan.calorietracker")
+                session(origin = own).toExternalHealthExerciseSession(ownPackage = "com.parth.flaretrack")
             )
         }
         // A similarly named but unrelated package is still another app.
         assertEquals(
-            "com.apoorvdarshan.calorietrackerfan",
-            session(origin = "com.apoorvdarshan.calorietrackerfan").toExternalHealthExerciseSession()?.originPackage
+            "com.parth.flaretrackfan",
+            session(origin = "com.parth.flaretrackfan").toExternalHealthExerciseSession()?.originPackage
         )
     }
 

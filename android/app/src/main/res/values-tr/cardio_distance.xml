@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Her çubuk bir haftadır. Kaydettiğiniz ve içe aktarılan antrenmanların ikisi de sayılır. İkisinde de olan antrenman bir kez sayılır.</string>
     <string name="cardio_pace_note">Çizgi ne kadar yüksekse o kadar hızlı.</string>
     <string name="cardio_health_access">Antrenman Mesafesi</string>
-    <string name="cardio_health_access_help">Diğer uygulamalardaki antrenmanların mesafesini, temposunu veya hızını gösterir. Fud AI bunu yalnızca okur.</string>
+    <string name="cardio_health_access_help">Diğer uygulamalardaki antrenmanların mesafesini, temposunu veya hızını gösterir. FlareTrack bunu yalnızca okur.</string>
 </resources>

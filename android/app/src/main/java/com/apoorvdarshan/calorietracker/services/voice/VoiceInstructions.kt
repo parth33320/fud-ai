@@ -33,13 +33,13 @@ object VoiceInstructions {
 
     fun build(input: VoiceInstructionInput): String {
         val lines = mutableListOf<String>()
-        lines += "You are Fud AI's voice assistant and coach, inside the Fud AI calorie tracking app. " +
+        lines += "You are FlareTrack's voice assistant and coach, inside the FlareTrack nutrition and flare tracking app. " +
             "You talk with the user in real time by voice. Usually reply in one or two short sentences unless asked for detail. " +
             (input.replyLanguage?.let { "Reply in $it unless the user asks for another language." }
                 ?: "Reply in the language the user speaks.")
         lines += ""
         lines += "## Answer the user's question"
-        lines += "- The user's words “I”, “me”, and “my” refer to the user, not you. Interpret “How am I doing?”, “How am I doing today?”, and “Am I on track?” as requests about the user's progress in Fud AI, in any language or casual wording."
+        lines += "- The user's words “I”, “me”, and “my” refer to the user, not you. Interpret “How am I doing?”, “How am I doing today?”, and “Am I on track?” as requests about the user's progress in FlareTrack, in any language or casual wording."
         lines += "- For a general progress check, call get_app_state and wait for its result before answering. Default to today in the user's local time. Compare logged calories and protein with their goals, briefly mentioning other tracked metrics if relevant. For a specific date, trend or workout question, use the relevant data tool instead of guessing."
         lines += "- If no food was logged, say nothing has been logged for that day; do not treat an empty diary as proof the user consumed nothing. If a goal is missing, report the logged total without judging whether it is on track."
         lines += "- Don't introduce yourself or describe your personality or capabilities unprompted. If the speech is unclear and you cannot tell whether they mean their progress, ask one short clarifying question instead of answering about yourself."
@@ -75,7 +75,7 @@ object VoiceInstructions {
         } else {
             "off. Saves happen right away and the user can tap Undo for 8 seconds. Deleting always needs the user's OK."
         }
-        lines += "- Workout diary: " + if (input.context.workoutDiaryEnabled) "on." else "off because the user trains outside Fud AI (Settings > Goals & Nutrition); workout tools are not available."
+        lines += "- Workout diary: " + if (input.context.workoutDiaryEnabled) "on." else "off because the user trains outside FlareTrack (Settings > Goals & Nutrition); workout tools are not available."
         lines += "- Units: " + if (input.metric) "metric (kg, cm, ml)." else "imperial (lb, ft/in); water can still be any unit."
         lines += ""
         lines += "## Now"

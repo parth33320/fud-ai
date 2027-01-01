@@ -15,7 +15,7 @@
     <string name="health_import_empty">W tym zakresie nie znaleziono nowych zapisów odżywiania z innych aplikacji. Sprawdź, czy aplikacja źródłowa udostępnia odżywianie w Health Connect. Wcześniej zaimportowane zapisy są pomijane, także te usunięte z dziennika.</string>
     <string name="health_import_count">Nowe zapisy: %1$d · %2$d kcal</string>
     <string name="health_import_unnamed">Zaimportowany posiłek</string>
-    <string name="health_import_local_only">To lokalne kopie. Edycje i usunięcia pozostają w Fud AI. Ponowny import pomija wcześniej zaimportowane zapisy; nie aktualizuje ich.</string>
+    <string name="health_import_local_only">To lokalne kopie. Edycje i usunięcia pozostają w FlareTrack. Ponowny import pomija wcześniej zaimportowane zapisy; nie aktualizuje ich.</string>
     <string name="health_import_done">Zaimportowano zapisy do dziennika: %1$d.</string>
     <string name="health_import_close">Zamknij</string>
     <string name="health_import_range_summary">Wybrane daty: od %1$s do %2$s włącznie. Data na urządzeniu: %3$s. Strefa czasowa: %4$s.</string>

@@ -3,7 +3,7 @@
     <!-- Workouts setting: how long the rest countdown after a logged set runs. -->
     <string name="settings_rest_timer">Timer Istirahat</string>
     <!-- Footnote under the Rest Timer setting. Fud AI is the app name. -->
-    <string name="settings_rest_timer_footer">Menghitung mundur setelah kamu mencatat set hari ini. Kalau notifikasi aktif, Fud AI memberi tahu saat istirahat selesai meski aplikasi sedang di latar belakang.</string>
+    <string name="settings_rest_timer_footer">Menghitung mundur setelah kamu mencatat set hari ini. Kalau notifikasi aktif, FlareTrack memberi tahu saat istirahat selesai meski aplikasi sedang di latar belakang.</string>
     <!-- Rest Timer setting value when the countdown is turned off. -->
     <string name="workout_rest_off">Nonaktif</string>
     <!-- Label beside the rest countdown in the workout log. -->

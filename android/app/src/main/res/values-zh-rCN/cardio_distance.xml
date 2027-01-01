@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">每根柱代表一周。你记录的和导入的锻炼都会计入，两边都有的只计一次。</string>
     <string name="cardio_pace_note">线越高，速度越快。</string>
     <string name="cardio_health_access">锻炼距离</string>
-    <string name="cardio_health_access_help">显示来自其他应用的锻炼距离，以及配速或速度。Fud AI 只读取这些数据。</string>
+    <string name="cardio_health_access_help">显示来自其他应用的锻炼距离，以及配速或速度。FlareTrack 只读取这些数据。</string>
 </resources>

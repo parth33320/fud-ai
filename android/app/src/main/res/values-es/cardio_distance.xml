@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Cada barra es una semana. Cuentan los entrenamientos que registraste y los importados. Uno que esté en ambos cuenta una vez.</string>
     <string name="cardio_pace_note">Cuanto más alta la línea, más rápido.</string>
     <string name="cardio_health_access">Distancia de los entrenos</string>
-    <string name="cardio_health_access_help">Muestra la distancia de los entrenos de otras apps, con su ritmo o velocidad. Fud AI solo la lee.</string>
+    <string name="cardio_health_access_help">Muestra la distancia de los entrenos de otras apps, con su ritmo o velocidad. FlareTrack solo la lee.</string>
 </resources>

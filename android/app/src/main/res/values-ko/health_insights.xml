@@ -26,7 +26,7 @@
     <string name="health_insights_how_calculated">계산 방법</string>
     <string name="health_insights_age_sheet_intro">건강 나이는 실제 나이에서 시작해 기록한 네 가지, 즉 체중, 활동, 식단 품질, 물에 따라 연수를 더하거나 뺍니다. 최근 28일을 사용합니다. 네 가지를 합쳐도 최대 8년 낮아지거나 12년 높아지며, 18 미만으로는 내려가지 않습니다.</string>
     <string name="health_insights_age_sheet_weight">체중: BMI, 즉 체중을 키의 제곱으로 나눈 값으로 계산합니다. BMI 20~25는 아무것도 더하지 않고, 그보다 낮거나 높으면 연수가 더해집니다. BMI가 25 이상이고 체지방을 기록했다면, 연수가 더 적게 나올 때 체지방을 대신 사용하므로 근육질 체형이 초과 체중으로 계산되지 않습니다.</string>
-    <string name="health_insights_age_sheet_activity">활동: Fud AI에 기록하거나 Health Connect에서 가져온 운동, 또는 Health Connect 걸음 수 접근이 이미 켜져 있다면 하루 걸음 수 중 더 많이 인정되는 쪽을 사용합니다. 둘 다 없으면 프로필의 활동 수준을 사용합니다. 모든 움직임을 기록하는 사람은 드물기 때문에, 기록한 활동이 활동 수준보다 1년을 넘게 불리하게 계산되지는 않습니다.</string>
+    <string name="health_insights_age_sheet_activity">활동: FlareTrack에 기록하거나 Health Connect에서 가져온 운동, 또는 Health Connect 걸음 수 접근이 이미 켜져 있다면 하루 걸음 수 중 더 많이 인정되는 쪽을 사용합니다. 둘 다 없으면 프로필의 활동 수준을 사용합니다. 모든 움직임을 기록하는 사람은 드물기 때문에, 기록한 활동이 활동 수준보다 1년을 넘게 불리하게 계산되지는 않습니다.</string>
     <string name="health_insights_age_sheet_diet">식단 품질: 5일 이상 점수가 있을 때 최근 28일의 식단 품질 점수를 사용합니다. 100점은 3년을 빼고, 50점은 변화가 없으며, 0점은 3년을 더합니다.</string>
     <string name="health_insights_age_sheet_water">물: 물을 기록한 날의 평균 섭취량을 하루 물 목표와 비교한 값으로, 7일 이상 기록이 있을 때 사용합니다. 근거가 약하기 때문에 어느 방향으로든 추정치를 최대 반년만 바꿉니다.</string>
     <string name="health_insights_age_sheet_limits">수치는 체중, 활동, 하루 걸음 수, 식사 패턴에 관한 대규모 인구 연구를 반올림해 읽은 값입니다. 개인이 아닌 사람들의 집단을 설명합니다. 기록한 내용으로 낸 추정치이며 의학적 평가가 아닙니다.</string>

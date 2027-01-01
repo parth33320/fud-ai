@@ -15,7 +15,7 @@
     <string name="health_import_empty">इस सीमा में दूसरे ऐप से कोई नया पोषण रिकॉर्ड नहीं मिला। जाँचें कि आपके स्रोत ऐप ने Health Connect के साथ पोषण साझा किया है। पहले इंपोर्ट किए गए रिकॉर्ड छोड़ दिए जाते हैं, जिनमें डायरी से हटाए गए रिकॉर्ड भी शामिल हैं।</string>
     <string name="health_import_count">%1$d नए रिकॉर्ड · %2$d kcal</string>
     <string name="health_import_unnamed">इंपोर्ट किया गया भोजन</string>
-    <string name="health_import_local_only">ये स्थानीय कॉपी हैं। बदलाव और हटाना Fud AI में ही रहते हैं। इंपोर्ट दोहराने पर पहले इंपोर्ट किए गए रिकॉर्ड छोड़ दिए जाते हैं; उन्हें अपडेट नहीं किया जाता।</string>
+    <string name="health_import_local_only">ये स्थानीय कॉपी हैं। बदलाव और हटाना FlareTrack में ही रहते हैं। इंपोर्ट दोहराने पर पहले इंपोर्ट किए गए रिकॉर्ड छोड़ दिए जाते हैं; उन्हें अपडेट नहीं किया जाता।</string>
     <string name="health_import_done">आपकी डायरी में %1$d रिकॉर्ड इंपोर्ट किए गए।</string>
     <string name="health_import_close">बंद करें</string>
     <string name="health_import_range_summary">अनुरोध की गई तारीख़ें: %1$s से %2$s तक (दोनों दिन शामिल)। डिवाइस की तारीख़: %3$s। समय क्षेत्र: %4$s।</string>

@@ -1,11 +1,11 @@
 <resources>
     <!-- Settings › Health &amp; Data › Bluetooth Scale. Shares its words with the iOS app's BluetoothScale.xcstrings. -->
     <string name="bluetooth_scale_title">Timbangan Bluetooth</string>
-    <string name="bluetooth_scale_summary">Naik ke timbangan saat Fud AI terbuka dan berat badanmu akan tercatat otomatis, termasuk lemak tubuh kalau timbanganmu mengukurnya.</string>
+    <string name="bluetooth_scale_summary">Naik ke timbangan saat FlareTrack terbuka dan berat badanmu akan tercatat otomatis, termasuk lemak tubuh kalau timbanganmu mengukurnya.</string>
     <!-- Beside Bluetooth Scale in Settings when no scale has been chosen yet, and the button that goes there. -->
     <string name="bluetooth_scale_set_up">Siapkan</string>
     <string name="bluetooth_scale_enable">Catat Berat Badan dari Timbangan Saya</string>
-    <string name="bluetooth_scale_enable_footer">Berfungsi saat Fud AI terbuka. Fud AI hanya membaca data dari timbanganmu dan tidak pernah mengubah pengaturannya.</string>
+    <string name="bluetooth_scale_enable_footer">Berfungsi saat FlareTrack terbuka. FlareTrack hanya membaca data dari timbanganmu dan tidak pernah mengubah pengaturannya.</string>
     <string name="bluetooth_scale_my_scale">Timbangan Saya</string>
     <string name="bluetooth_scale_find">Cari Timbangan Saya</string>
     <string name="bluetooth_scale_searching">Mencari timbangan…</string>
@@ -24,7 +24,7 @@
     <string name="bluetooth_scale_copied">Disalin</string>
     <string name="bluetooth_scale_details_footer">Lakukan pencarian sambil berdiri di atas timbangan, lalu salin detailnya dan kirimkan ke kami supaya bisa kami tambahkan. Detail itu mencakup nama perangkat Bluetooth di dekatmu.</string>
     <string name="bluetooth_scale_problem_off">Bluetooth mati. Nyalakan untuk membaca timbanganmu.</string>
-    <string name="bluetooth_scale_problem_unauthorized">Fud AI memerlukan akses Bluetooth untuk membaca timbanganmu.</string>
+    <string name="bluetooth_scale_problem_unauthorized">FlareTrack memerlukan akses Bluetooth untuk membaca timbanganmu.</string>
     <string name="bluetooth_scale_problem_unsupported">Timbangan Bluetooth tidak bisa dipakai di perangkat ini.</string>
     <!-- Beside Log Weight in Progress, and the title of the weigh-in it opens. -->
     <string name="bluetooth_scale_from_scale">Dari Timbangan</string>
@@ -36,7 +36,7 @@
     <!-- The one-time introduction. %1$s is the way there: Settings › Health &amp; Data › Bluetooth Scale. -->
     <string name="bluetooth_scale_intro_path">Untuk mengaktifkannya, buka %1$s dan pilih timbanganmu.</string>
     <!-- Android 11 and older only: a Bluetooth search needs Location there. -->
-    <string name="bluetooth_scale_problem_location_permission">Versi Android ini memerlukan izin Lokasi untuk menemukan perangkat Bluetooth. Fud AI tidak menggunakan lokasimu.</string>
+    <string name="bluetooth_scale_problem_location_permission">Versi Android ini memerlukan izin Lokasi untuk menemukan perangkat Bluetooth. FlareTrack tidak menggunakan lokasimu.</string>
     <string name="bluetooth_scale_problem_location_off">Lokasi nonaktif. Versi Android ini memerlukan Lokasi aktif untuk menemukan perangkat Bluetooth.</string>
     <string name="bluetooth_scale_body_fat_note">Lemak tubuh diperkirakan dari hasil ukur timbangan, kalau timbangan mengirimkannya, dan bisa berbeda dari aplikasi timbangan itu sendiri.</string>
     <string name="bluetooth_scale_logged_with_body_fat">%1$s dan lemak tubuh %2$s dari timbanganmu sudah dicatat</string>

@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">由 %1$s 测得</string>
     <string name="calorie_breakdown_source_resting_profile">根据你的个人资料，按一整天计算</string>
     <string name="calorie_breakdown_workouts">已记录的锻炼</string>
-    <string name="calorie_breakdown_source_workouts">由 Fud AI 估算</string>
+    <string name="calorie_breakdown_source_workouts">由 FlareTrack 估算</string>
     <string name="calorie_breakdown_not_measured">这一天没有测得的能量数据。</string>
     <string name="calorie_breakdown_home_note">主页会将你吃的热量与一整天的维持热量比较。</string>
     <string name="calorie_breakdown_estimates">消耗的热量是估算值，误差可能较大。</string>

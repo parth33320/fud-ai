@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">هل تريد استبدال مفتاحك المحفوظ؟</string>
     <string name="ai_sign_in_replace_key_message">تسجيل الدخول يستبدل مفتاح %1$s الذي حفظته.</string>
     <string name="ai_sign_in_replace_sign_in_title">هل تريد استبدال تسجيل دخولك؟</string>
-    <string name="ai_sign_in_replace_sign_in_message">حفظ مفتاح يسجّل خروجك من %1$s في Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">حفظ مفتاح يسجّل خروجك من %1$s في FlareTrack.</string>
     <string name="ai_sign_in_replace">استبدال</string>
     <string name="ai_sign_in_key_left_title">تم تسجيل الخروج</string>
     <string name="ai_sign_in_key_left_message">حُذف المفتاح من هذا الهاتف، لكنه لا يزال موجودًا في حسابك على OpenRouter. يمكنك حذفه هناك.</string>

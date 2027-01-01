@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">За даними %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">За вашим профілем, за цілий день</string>
     <string name="calorie_breakdown_workouts">Записані тренування</string>
-    <string name="calorie_breakdown_source_workouts">Оцінка Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Оцінка FlareTrack</string>
     <string name="calorie_breakdown_not_measured">За цей день немає виміряної енергії.</string>
     <string name="calorie_breakdown_home_note">Головна порівнює з’їдене з підтримкою за цілий день.</string>
     <string name="calorie_breakdown_estimates">Спалені калорії — це оцінка, вона може сильно помилятися.</string>

@@ -2,10 +2,10 @@
 <!-- Voice assistant: the orb, its overlay and cards, Settings → Voice Assistant,
      and the Quick Settings tile, launcher shortcut and widget. -->
 <resources>
-    <string name="voice_talk_to_fud_ai">Talk to Fud AI</string>
+    <string name="voice_talk_to_fud_ai">Talk to FlareTrack</string>
     <string name="voice_shortcut_short">Talk</string>
     <string name="voice_shortcut_disabled">This shortcut isn’t available.</string>
-    <string name="voice_widget_description">Opens Fud AI and starts a voice conversation with the assistant.</string>
+    <string name="voice_widget_description">Opens FlareTrack and starts a voice conversation with the assistant.</string>
 
     <!-- Providers -->
     <string name="voice_provider_automatic">Automatic</string>
@@ -73,7 +73,7 @@
 
     <!-- Notices -->
     <string name="voice_action_try_again">Try Again</string>
-    <string name="voice_action_talk_again">Talk to Fud AI</string>
+    <string name="voice_action_talk_again">Talk to FlareTrack</string>
     <string name="voice_action_see_plans">See Plus &amp; Pro Plans</string>
     <string name="voice_action_buy_credits">Buy Credits</string>
     <string name="voice_action_add_key">Add an API Key</string>
@@ -81,23 +81,23 @@
     <string name="voice_action_voice_settings">Voice Assistant</string>
     <string name="voice_action_open_settings">Open Settings</string>
     <string name="voice_notice_setup_title">Voice Assistant</string>
-    <string name="voice_notice_setup_body">Talk to log meals, scan food and barcodes, and ask about your progress. The voice assistant runs on a Fud AI Plus or Pro plan, or on your own Gemini, OpenAI, xAI or Qwen API key.</string>
+    <string name="voice_notice_setup_body">Talk to log meals, scan food and barcodes, and ask about your progress. The voice assistant runs on a FlareTrack Plus or Pro plan, or on your own Gemini, OpenAI, xAI or Qwen API key.</string>
     <string name="voice_notice_missing_key_title">Add your %1$s key</string>
     <string name="voice_notice_missing_key_body">The voice assistant is set to %1$s, which needs your API key. Add it in AI Models, or choose another provider in Voice Assistant settings.</string>
-    <string name="voice_notice_subscription_title">Fud AI voice needs a Plus or Pro plan</string>
-    <string name="voice_notice_subscription_body">Voice hosted by Fud AI comes with Plus (20 minutes a month) and Pro (100 minutes a month). You can also use your own Gemini, OpenAI, xAI or Qwen key.</string>
+    <string name="voice_notice_subscription_title">FlareTrack voice needs a Plus or Pro plan</string>
+    <string name="voice_notice_subscription_body">Voice hosted by FlareTrack comes with Plus (20 minutes a month) and Pro (100 minutes a month). You can also use your own Gemini, OpenAI, xAI or Qwen key.</string>
     <string name="voice_notice_minutes_title">You\'re out of voice minutes</string>
     <string name="voice_notice_minutes_body">Your plan\'s voice minutes for this month are used up. Buy credits to keep talking (4 credits a minute), or use your own Gemini, OpenAI, xAI or Qwen key.</string>
     <string name="voice_notice_limit_title">Conversation limit reached</string>
     <string name="voice_notice_limit_body">This conversation reached the 15-minute limit. Start a new one to keep going.</string>
     <string name="voice_notice_mic_title">Microphone access needed</string>
-    <string name="voice_notice_mic_body">Allow Fud AI to use the microphone in system settings to talk with the assistant.</string>
+    <string name="voice_notice_mic_body">Allow FlareTrack to use the microphone in system settings to talk with the assistant.</string>
     <string name="voice_notice_mic_busy_title">The microphone isn\'t available.</string>
     <string name="voice_notice_mic_busy_body">Another app may be using the microphone. Close it and try again.</string>
     <string name="voice_notice_key_rejected_title">%1$s rejected the key</string>
     <string name="voice_notice_key_rejected_body">Check your %1$s API key, its billing and its access to live voice models in AI Models.</string>
     <string name="voice_notice_unauthorized_title">Couldn’t verify your plan</string>
-    <string name="voice_notice_unauthorized_body">Fud AI couldn\'t verify your subscription. Try Restore Purchases in Settings → AI Access.</string>
+    <string name="voice_notice_unauthorized_body">FlareTrack couldn\'t verify your subscription. Try Restore Purchases in Settings → AI Access.</string>
     <string name="voice_notice_busy_title">Too many requests</string>
     <string name="voice_notice_busy_body">Too many voice sessions right now. Try again in a minute.</string>
     <string name="voice_notice_unavailable_title">Voice is unavailable right now. Try again later.</string>
@@ -118,11 +118,11 @@
     <string name="voice_settings_using">Using %1$s</string>
     <string name="voice_settings_add_key">Add your %1$s key in AI Models</string>
     <string name="voice_settings_key_missing">No %1$s API key saved</string>
-    <string name="voice_settings_needs_plan">Fud AI voice needs a Plus or Pro plan</string>
+    <string name="voice_settings_needs_plan">FlareTrack voice needs a Plus or Pro plan</string>
     <string name="voice_settings_needs_setup">Subscribe to Plus or Pro, or add a Gemini, OpenAI, xAI or Qwen API key</string>
-    <string name="voice_settings_automatic_footer">Automatic uses the selected voice-capable AI provider when configured. Otherwise, it uses Fud AI with a Plus or Pro plan.</string>
+    <string name="voice_settings_automatic_footer">Automatic uses the selected voice-capable AI provider when configured. Otherwise, it uses FlareTrack with a Plus or Pro plan.</string>
     <string name="voice_settings_auto_capture">Auto-Capture Photos</string>
-    <string name="voice_settings_auto_capture_footer">When the camera is open, the assistant takes the photo as soon as it sees the food. Gemini, Qwen and Fud AI see the camera continuously; OpenAI each time you speak; xAI and GPT-Live can\'t see it.</string>
+    <string name="voice_settings_auto_capture_footer">When the camera is open, the assistant takes the photo as soon as it sees the food. Gemini, Qwen and FlareTrack see the camera continuously; OpenAI each time you speak; xAI and GPT-Live can\'t see it.</string>
     <string name="voice_settings_confirm_saves">Confirm Before Saving</string>
     <string name="voice_settings_confirm_saves_footer">Show a card to approve each log or change. When off, changes save right away with an 8-second Undo.</string>
     <string name="voice_settings_save_to_coach">Save Conversations to Coach</string>
@@ -132,17 +132,17 @@
     <string name="voice_settings_minutes_with_credits">%1$s + %2$s from credits</string>
     <string name="voice_settings_minutes_footer">Plus includes 20 minutes and Pro 100 minutes a month (UTC). After that, voice uses credits: 1 credit per 15 seconds.</string>
     <string name="voice_settings_open_title">Open It Faster</string>
-    <string name="voice_settings_open_body">Tap the orb on Home, add the Talk to Fud AI tile to Quick Settings, long-press the app icon and choose Talk to Fud AI, or add the widget to your home screen. Each one starts listening right away.</string>
+    <string name="voice_settings_open_body">Tap the orb on Home, add the Talk to FlareTrack tile to Quick Settings, long-press the app icon and choose Talk to FlareTrack, or add the widget to your home screen. Each one starts listening right away.</string>
     <string name="voice_settings_add_tile">Add Quick Settings Tile</string>
     <string name="voice_settings_add_widget">Add Home Screen Widget</string>
-    <string name="voice_settings_privacy_footer">Your voice, captions, the camera frames the assistant sees and the results of its actions go to the provider you use (Google for Fud AI Plus/Pro). Fud AI’s server keeps usage counters and billing receipts, not conversation content.</string>
+    <string name="voice_settings_privacy_footer">Your voice, captions, the camera frames the assistant sees and the results of its actions go to the provider you use (Google for FlareTrack Plus/Pro). FlareTrack’s server keeps usage counters and billing receipts, not conversation content.</string>
 
     <!-- Voice preview -->
     <string name="voice_preview_start">Preview Voice</string>
     <string name="voice_preview_stop">Stop Preview</string>
     <string name="voice_preview_preparing">Preparing preview…</string>
-    <string name="voice_preview_sample">Hi, I’m your Fud AI assistant. This is how my voice sounds.</string>
+    <string name="voice_preview_sample">Hi, I’m your FlareTrack assistant. This is how my voice sounds.</string>
     <string name="voice_preview_failed">Couldn’t play this voice preview. Please try again.</string>
     <string name="voice_preview_busy">End your current voice conversation before previewing a voice.</string>
-    <string name="voice_preview_usage">Plays a short sample without using your microphone. Uses API credits or Fud AI voice minutes.</string>
+    <string name="voice_preview_usage">Plays a short sample without using your microphone. Uses API credits or FlareTrack voice minutes.</string>
 </resources>

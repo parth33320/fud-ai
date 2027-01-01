@@ -1,5 +1,5 @@
 <resources>
-    <string name="returning_entry">Fud AI\'ı daha önce kullandınız mı?</string>
+    <string name="returning_entry">FlareTrack\'ı daha önce kullandınız mı?</string>
     <string name="returning_title">Tekrar hoş geldiniz</string>
     <string name="returning_subtitle">Öğünlerinizi, kilonuzu ve antrenmanlarınızı geri getirin ya da sıfırdan başlayın.</string>
     <string name="returning_pick_hint">Birini ya da ikisini seçin.</string>
@@ -7,7 +7,7 @@
     <string name="returning_drive_detail">Tam yedeğiniz: günlük, fotoğraflar, antrenmanlar ve ayarlar; daha önce Drive yedeklemeyi açtıysanız.</string>
     <string name="returning_drive_note">Oturum açma yalnızca yedeğinizi bulmak için kullanılır.</string>
     <string name="returning_health_title">Health Connect\'ten içe aktar</string>
-    <string name="returning_health_detail">Fud AI\'nın Health Connect\'e kaydettiği öğünler, kilo, vücut yağı ve antrenman kalorileri. Bir yedekle birlikte yalnızca yedekte eksik olanlar eklenir.</string>
+    <string name="returning_health_detail">FlareTrack\'nın Health Connect\'e kaydettiği öğünler, kilo, vücut yağı ve antrenman kalorileri. Bir yedekle birlikte yalnızca yedekte eksik olanlar eklenir.</string>
     <string name="returning_health_update">Önce Play Store\'dan Health Connect\'i yükleyin veya güncelleyin.</string>
     <string name="returning_start_fresh">Sıfırdan başla</string>
     <string name="returning_continue_setup">Kuruluma devam et</string>
@@ -22,11 +22,11 @@
     <string name="returning_drive_restoring">Geri yükleniyor…</string>
     <string name="returning_drive_no_backup">Bu hesap için Google Drive yedeği bulunamadı.</string>
     <string name="returning_drive_unreachable">Google Drive\'a ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin.</string>
-    <string name="returning_drive_not_a_backup">Bu dosya bir Fud AI yedeği değil.</string>
-    <string name="returning_drive_needs_update">Bu yedek, Fud AI\'nın daha yeni bir sürümünden. Uygulamayı güncelleyip tekrar deneyin.</string>
+    <string name="returning_drive_not_a_backup">Bu dosya bir FlareTrack yedeği değil.</string>
+    <string name="returning_drive_needs_update">Bu yedek, FlareTrack\'nın daha yeni bir sürümünden. Uygulamayı güncelleyip tekrar deneyin.</string>
     <string name="returning_drive_setup_missing">Bu yedekte tamamlanmış bir kurulum yok, şimdi tamamlayalım.</string>
     <string name="returning_health_importing">Health Connect\'ten içe aktarılıyor…</string>
-    <string name="returning_health_nothing">Bu telefondaki Health Connect\'te Fud AI\'a ait veri yok. Öğünleriniz hâlâ eski telefonunuzdaysa orada Google Drive yedeklemesini açın, ardından burada geri yükleyin.</string>
+    <string name="returning_health_nothing">Bu telefondaki Health Connect\'te FlareTrack\'a ait veri yok. Öğünleriniz hâlâ eski telefonunuzdaysa orada Google Drive yedeklemesini açın, ardından burada geri yükleyin.</string>
     <string name="returning_health_nothing_new">Yedeğinizde Health Connect\'teki her şey zaten vardı.</string>
     <string name="returning_health_denied">Health Connect hiçbir veri paylaşmadı. Daha sonra Ayarlar\'dan bağlayabilirsiniz.</string>
     <string name="returning_health_read_failed">Health Connect\'teki verilerin tümü okunamadı. Tekrar deneyin.</string>

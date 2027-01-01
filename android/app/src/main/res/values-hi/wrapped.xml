@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">आपका 2026 Wrapped</string>
-    <string name="wrapped_banner_body">Fud AI पर आपका साल, एक-एक कहानी में</string>
+    <string name="wrapped_banner_body">FlareTrack पर आपका साल, एक-एक कहानी में</string>
     <string name="wrapped_previous">पिछला</string>
     <string name="wrapped_next">अगला</string>
     <string name="wrapped_save">सेव करें</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">इमेज सेव नहीं हो सकी</string>
     <string name="wrapped_share_failed">इमेज शेयर नहीं हो सकी</string>
     <string name="wrapped_progress">कार्ड %1$d / %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">Fud AI पर आपका 2026</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">FlareTrack पर आपका 2026</string>
     <string name="wrapped_intro_body">आइए, आपके साल पर एक नज़र डालें</string>
     <string name="wrapped_intro_hint">शुरू करने के लिए टैप करें →</string>
     <string name="wrapped_logs_kicker">लॉग में आपका साल</string>
@@ -137,7 +137,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">आपका 2026 Wrapped तैयार है 🎉</string>
-    <string name="wrapped_notification_body">Fud AI पर अपना साल देखें: आपके टॉप फ़ूड, स्ट्रीक्स और फ़ूड पर्सनैलिटी।</string>
+    <string name="wrapped_notification_body">FlareTrack पर अपना साल देखें: आपके टॉप फ़ूड, स्ट्रीक्स और फ़ूड पर्सनैलिटी।</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">Wrapped छिपाएँ</string>

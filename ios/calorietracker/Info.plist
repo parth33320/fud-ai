@@ -31,7 +31,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.apoorvdarshan.calorietracker</string>
+			<string>com.parth.flaretrack</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>fudai</string>

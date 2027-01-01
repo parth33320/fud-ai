@@ -12,7 +12,7 @@
     <string name="challenge_group_name">Groepsnaam</string>
     <string name="challenge_group_code">Uitnodigingscode</string>
     <string name="challenge_group_invite">Uitnodigen</string>
-    <string name="challenge_group_invite_text">Doe mee met mijn groep ‘%1$s’ in Fud AI:\n%2$s\n\nOf voer deze code in: %3$s</string>
+    <string name="challenge_group_invite_text">Doe mee met mijn groep ‘%1$s’ in FlareTrack:\n%2$s\n\nOf voer deze code in: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="one">%1$d lid</item>
         <item quantity="other">%1$d leden</item>

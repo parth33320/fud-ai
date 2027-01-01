@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">Diukur oleh %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">Dari profilmu, untuk sehari penuh</string>
     <string name="calorie_breakdown_workouts">Latihan yang dicatat</string>
-    <string name="calorie_breakdown_source_workouts">Perkiraan Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Perkiraan FlareTrack</string>
     <string name="calorie_breakdown_not_measured">Tidak ada energi terukur untuk hari ini.</string>
     <string name="calorie_breakdown_home_note">Beranda membandingkan yang kamu makan dengan kalori pemeliharaan sehari penuh.</string>
     <string name="calorie_breakdown_estimates">Kalori terbakar hanyalah perkiraan dan bisa cukup meleset.</string>

@@ -77,7 +77,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.apoorvdarshan.calorietracker"
+        applicationId = "com.parth.flaretrack"
         minSdk = 26
         targetSdk = 36
         versionCode = 60
@@ -129,7 +129,7 @@ android {
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
             // Literal placeholder so locale app_name strings can't override the label.
-            manifestPlaceholders["launcherAppName"] = "Fud AI Debug"
+            manifestPlaceholders["launcherAppName"] = "FlareTrack Debug"
             buildConfigField("String", "WORKOUT_VECTORS_BASE_URL", "\"$debugWorkoutVectorsBaseUrl\"")
             buildConfigField("String", "CHATGPT_LINK_BASE_URL", "\"$debugChatGptLinkBaseUrl\"")
             // .debug packages are unknown to Google Play, so debug builds use a
@@ -141,7 +141,7 @@ android {
             initWith(getByName("debug"))
             applicationIdSuffix = ".debug2"
             versionNameSuffix = "-debug2"
-            manifestPlaceholders["launcherAppName"] = "Fud AI Debug 2"
+            manifestPlaceholders["launcherAppName"] = "FlareTrack Debug 2"
             buildConfigField("String", "WORKOUT_VECTORS_BASE_URL", "\"$debugWorkoutVectorsBaseUrl\"")
             buildConfigField("String", "CHATGPT_LINK_BASE_URL", "\"$debugChatGptLinkBaseUrl\"")
             buildConfigField("String", "REVENUECAT_API_KEY", "\"$revenueCatTestStoreApiKey\"")

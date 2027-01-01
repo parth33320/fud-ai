@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">休息计时器</string>
-    <string name="settings_rest_timer_footer">今天记录一组后开始倒计时。开启通知后，应用在后台时休息结束，Fud AI 也会提醒你。</string>
+    <string name="settings_rest_timer_footer">今天记录一组后开始倒计时。开启通知后，应用在后台时休息结束，FlareTrack 也会提醒你。</string>
     <string name="workout_rest_off">关闭</string>
     <string name="workout_rest_label">休息</string>
     <string name="workout_rest_add_15">+15秒</string>

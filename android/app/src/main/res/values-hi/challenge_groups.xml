@@ -12,7 +12,7 @@
     <string name="challenge_group_name">समूह का नाम</string>
     <string name="challenge_group_code">आमंत्रण कोड</string>
     <string name="challenge_group_invite">आमंत्रित करें</string>
-    <string name="challenge_group_invite_text">Fud AI में मेरे समूह “%1$s” में शामिल हों:\n%2$s\n\nया यह कोड डालें: %3$s</string>
+    <string name="challenge_group_invite_text">FlareTrack में मेरे समूह “%1$s” में शामिल हों:\n%2$s\n\nया यह कोड डालें: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="one">%1$d सदस्य</item>
         <item quantity="other">%1$d सदस्य</item>

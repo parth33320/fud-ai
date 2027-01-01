@@ -26,7 +26,7 @@
     <string name="health_insights_how_calculated">計算方法</string>
     <string name="health_insights_age_sheet_intro">健康年齢は実年齢から始まり、記録している4つの項目（体重、運動、食事の質、水分）に応じて年数を足したり引いたりします。直近28日間を使います。4つを合わせても下げ幅は最大8年、上げ幅は最大12年で、18未満にはなりません。</string>
     <string name="health_insights_age_sheet_weight">体重：BMI（体重を身長の2乗で割った値）から計算します。BMI 20〜25では何も足さず、その範囲より下や上では年数が足されます。BMIが25以上で体脂肪を記録している場合は、年数が少なくなるなら体脂肪を代わりに使うため、筋肉質な体格が余分な体重として数えられません。</string>
-    <string name="health_insights_age_sheet_activity">運動：Fud AIで記録したワークアウトやHealth Connectから取り込んだワークアウト、またはHealth Connectの歩数へのアクセスがすでにオンなら1日の歩数のうち、より多く数えられるほうを使います。どちらもない場合はプロフィールの活動レベルを使います。すべての動きを記録する人は少ないため、記録した運動が活動レベルより1年を超えて不利に数えられることはありません。</string>
+    <string name="health_insights_age_sheet_activity">運動：FlareTrackで記録したワークアウトやHealth Connectから取り込んだワークアウト、またはHealth Connectの歩数へのアクセスがすでにオンなら1日の歩数のうち、より多く数えられるほうを使います。どちらもない場合はプロフィールの活動レベルを使います。すべての動きを記録する人は少ないため、記録した運動が活動レベルより1年を超えて不利に数えられることはありません。</string>
     <string name="health_insights_age_sheet_diet">食事の質：5日以上にスコアがあるとき、直近28日間の食事の質スコアを使います。スコア100で3年引き、50では変わらず、0で3年足します。</string>
     <string name="health_insights_age_sheet_water">水分：水分を記録した日の平均摂取量を1日の水分目標と比べたもので、7日以上の記録があるときに使います。根拠が弱いため、推定値への影響はどちらの方向にも最大半年です。</string>
     <string name="health_insights_age_sheet_limits">各数値は、体重、運動、1日の歩数、食事パターンに関する大規模な集団研究を丸めて読み取ったものです。あなた個人ではなく、人々の集団を表しています。これは記録内容からの推定値であり、医学的な評価ではありません。</string>

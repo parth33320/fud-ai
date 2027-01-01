@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="wrapped_footer" translatable="false">Fud AI Wrapped 2026 · fud-ai.app</string>
+    <string name="wrapped_footer" translatable="false">FlareTrack Wrapped 2026 · fud-ai.app</string>
     <string name="wrapped_banner_title">Your 2026 Wrapped</string>
-    <string name="wrapped_banner_body">Your year on Fud AI, one story at a time</string>
+    <string name="wrapped_banner_body">Your year on FlareTrack, one story at a time</string>
     <string name="wrapped_previous">Previous</string>
     <string name="wrapped_next">Next</string>
     <string name="wrapped_save">Save</string>
@@ -13,8 +13,8 @@
     <string name="wrapped_save_failed">Couldn\'t save the image</string>
     <string name="wrapped_share_failed">Couldn\'t share the image</string>
     <string name="wrapped_progress">Card %1$d of %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">Your 2026 on Fud AI</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">Your 2026 on FlareTrack</string>
     <string name="wrapped_intro_body">Let\'s look back at your year</string>
     <string name="wrapped_intro_hint">Tap to begin →</string>
     <string name="wrapped_logs_kicker">Your year in logs</string>
@@ -138,10 +138,10 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">Your 2026 Wrapped is ready 🎉</string>
-    <string name="wrapped_notification_body">See your year on Fud AI: your top foods, streaks and food personality.</string>
+    <string name="wrapped_notification_body">See your year on FlareTrack: your top foods, streaks and food personality.</string>
 
     <!-- Hiding Wrapped -->
-    <string name="wrapped_setting_title" translatable="false">Fud AI Wrapped</string>
+    <string name="wrapped_setting_title" translatable="false">FlareTrack Wrapped</string>
     <string name="wrapped_hide_action">Hide Wrapped</string>
     <string name="wrapped_hide_title">Hide your 2026 Wrapped?</string>
     <string name="wrapped_hide_body">The banner, the automatic showing and the notification stop. You can turn it back on in Settings.</string>

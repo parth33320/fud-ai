@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">%1$s से मापा गया</string>
     <string name="calorie_breakdown_source_resting_profile">आपकी प्रोफ़ाइल से, पूरे दिन के लिए</string>
     <string name="calorie_breakdown_workouts">लॉग किए गए वर्कआउट</string>
-    <string name="calorie_breakdown_source_workouts">Fud AI का अनुमान</string>
+    <string name="calorie_breakdown_source_workouts">FlareTrack का अनुमान</string>
     <string name="calorie_breakdown_not_measured">इस दिन की कोई मापी गई ऊर्जा नहीं है।</string>
     <string name="calorie_breakdown_home_note">होम आपके खाने की तुलना पूरे दिन के मेंटेनेंस से करता है।</string>
     <string name="calorie_breakdown_estimates">बर्न हुई कैलोरी अनुमान हैं और काफ़ी ग़लत हो सकती हैं।</string>

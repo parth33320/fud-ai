@@ -83,7 +83,7 @@ class CloudBackupArchiveTest {
         val error = runCatching { CloudBackupArchive.readDocument(tampered) }.exceptionOrNull()
         assertTrue(error is CloudBackupFormatException)
         assertFalse((error as CloudBackupFormatException).needsNewerApp)
-        assertEquals("Not a Fud AI backup", error.message)
+        assertEquals("Not a FlareTrack backup", error.message)
     }
 
     @Test

@@ -100,7 +100,7 @@ class AiSignInTest {
         val pending = keys.pendingSignIn()!!
         assertEquals("/auth", url.encodedPath)
         assertEquals("https://www.fud-ai.app/ai-sign-in/openrouter", url.queryParameter("callback_url"))
-        assertEquals("Fud AI", url.queryParameter("key_label"))
+        assertEquals("FlareTrack", url.queryParameter("key_label"))
         assertEquals("S256", url.queryParameter("code_challenge_method"))
         assertEquals(Pkce.challenge(pending.verifier), url.queryParameter("code_challenge"))
         assertEquals(pending.state, url.queryParameter("state"))

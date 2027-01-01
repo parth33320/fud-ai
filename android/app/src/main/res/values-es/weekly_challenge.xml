@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Siguiente</string>
     <string name="challenge_join_action">Unirme al reto</string>
     <string name="challenge_pending_delete_title">El borrado espera una conexión</string>
-    <string name="challenge_pending_delete_message">Tu perfil del reto está oculto en este dispositivo. Fud AI volverá a intentar borrar el perfil remoto y las puntuaciones semanales cuando tengas conexión.</string>
+    <string name="challenge_pending_delete_message">Tu perfil del reto está oculto en este dispositivo. FlareTrack volverá a intentar borrar el perfil remoto y las puntuaciones semanales cuando tengas conexión.</string>
     <string name="challenge_retry_deletion">Reintentar el borrado</string>
     <string name="challenge_category_overall">General</string>
     <string name="challenge_rank_format">N.º %1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Usa entre 1 y 30 letras, números, puntos o guiones bajos; sin puntos seguidos ni al final.</string>
     <string name="challenge_rules_consent">Acepto las Normas de la comunidad y usaré un perfil respetuoso que no suplante a nadie.</string>
     <string name="challenge_read_community_rules">Leer las Normas de la comunidad</string>
-    <string name="challenge_age_consent">Confirmo que tengo 18 años o más. Fud AI no accede a mi fecha de nacimiento ni la sube.</string>
+    <string name="challenge_age_consent">Confirmo que tengo 18 años o más. FlareTrack no accede a mi fecha de nacimiento ni la sube.</string>
     <string name="challenge_leave_title">¿Salir del reto?</string>
     <string name="challenge_leave_message">Esto borra tu perfil remoto del reto y todas las puntuaciones semanales. Tus datos privados de comida, peso, entrenamientos y Health Connect permanecen en tu dispositivo.</string>
     <string name="challenge_leave_confirm">Salir y borrar</string>

@@ -22,7 +22,7 @@ enum class VoiceMascot(
     @DrawableRes val glyph: Int
 ) {
     @SerialName("orb")
-    ORB("Fud AI", 0, 0, 0, null, 0f, 0f, R.drawable.ic_voice_orb),
+    ORB("FlareTrack", 0, 0, 0, null, 0f, 0f, R.drawable.ic_voice_orb),
     @SerialName("brulee")
     BRULEE("Brulee", R.drawable.voice_mascot, R.drawable.voice_mascot_color,
         R.drawable.voice_mascot_blink, null, 0.477f, 0.787f, R.drawable.ic_tile_mascot_brulee),

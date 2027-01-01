@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">已稳定</string>
     <string name="kitchen_scale_settling">正在稳定…</string>
     <string name="kitchen_scale_lost">连接已断开。请重新打开厨房秤。</string>
-    <string name="kitchen_scale_unreadable">此秤已连接，但 Fud AI 无法读取其重量。</string>
-    <string name="kitchen_scale_not_yet">%1$s 目前还不能与 Fud AI 搭配使用。</string>
+    <string name="kitchen_scale_unreadable">此秤已连接，但 FlareTrack 无法读取其重量。</string>
+    <string name="kitchen_scale_not_yet">%1$s 目前还不能与 FlareTrack 搭配使用。</string>
     <string name="kitchen_scale_other">使用其他秤</string>
     <string name="kitchen_scale_supported">支持的厨房秤</string>
-    <string name="kitchen_scale_supported_note">只有部分厨房秤可与 Fud AI 搭配使用：</string>
+    <string name="kitchen_scale_supported_note">只有部分厨房秤可与 FlareTrack 搭配使用：</string>
     <string name="kitchen_scale_problem_off">蓝牙已关闭。请打开蓝牙以使用厨房秤。</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI 需要蓝牙权限才能读取厨房秤。</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack 需要蓝牙权限才能读取厨房秤。</string>
     <string name="kitchen_scale_problem_unsupported">此设备不支持蓝牙。</string>
 </resources>

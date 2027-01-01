@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Stabilne</string>
     <string name="kitchen_scale_settling">Stabilizowanie…</string>
     <string name="kitchen_scale_lost">Utracono połączenie. Włącz wagę ponownie.</string>
-    <string name="kitchen_scale_unreadable">Waga jest połączona, ale Fud AI nie może odczytać z niej masy.</string>
-    <string name="kitchen_scale_not_yet">%1$s nie działa jeszcze z Fud AI.</string>
+    <string name="kitchen_scale_unreadable">Waga jest połączona, ale FlareTrack nie może odczytać z niej masy.</string>
+    <string name="kitchen_scale_not_yet">%1$s nie działa jeszcze z FlareTrack.</string>
     <string name="kitchen_scale_other">Użyj innej wagi</string>
     <string name="kitchen_scale_supported">Obsługiwane wagi</string>
-    <string name="kitchen_scale_supported_note">Tylko niektóre wagi kuchenne działają z Fud AI:</string>
+    <string name="kitchen_scale_supported_note">Tylko niektóre wagi kuchenne działają z FlareTrack:</string>
     <string name="kitchen_scale_problem_off">Bluetooth jest wyłączony. Włącz go, aby użyć wagi kuchennej.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI potrzebuje dostępu do Bluetooth, aby odczytać wagę kuchenną.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack potrzebuje dostępu do Bluetooth, aby odczytać wagę kuchenną.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth nie jest dostępny na tym urządzeniu.</string>
 </resources>

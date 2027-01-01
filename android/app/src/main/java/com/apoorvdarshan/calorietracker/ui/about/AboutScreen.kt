@@ -462,6 +462,13 @@ fun AboutFooter() {
             fontSize = 12.sp,
             color = settingsGrey
         )
+        // FlareTrack is a fork: credit the upstream project it is built on (MIT, see LICENSE).
+        Text(
+            stringResource(R.string.about_built_on),
+            fontSize = 12.sp,
+            color = settingsGrey,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center
+        )
     }
 }
 

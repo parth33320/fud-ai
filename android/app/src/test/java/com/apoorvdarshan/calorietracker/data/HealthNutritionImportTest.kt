@@ -43,7 +43,7 @@ class HealthNutritionImportTest {
         }
     }
 
-    private val own = "com.apoorvdarshan.calorietracker"
+    private val own = "com.parth.flaretrack"
     private fun record(id: String = "hc-1", origin: String = "com.huami.watch.hmwatchmanager") = ExternalNutrition(
         time = Instant.parse("2025-03-04T12:00:00Z"), name = "Lunch", mealType = MealType.LUNCH,
         calories = 450.4, protein = 25.0, carbs = 50.0, fat = 12.0,

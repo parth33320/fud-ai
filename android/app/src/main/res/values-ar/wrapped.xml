@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">ملخّص عامك 2026</string>
-    <string name="wrapped_banner_body">عامك على Fud AI، قصة تلو الأخرى</string>
+    <string name="wrapped_banner_body">عامك على FlareTrack، قصة تلو الأخرى</string>
     <string name="wrapped_previous">السابق</string>
     <string name="wrapped_next">التالي</string>
     <string name="wrapped_save">حفظ</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">تعذّر حفظ الصورة</string>
     <string name="wrapped_share_failed">تعذّرت مشاركة الصورة</string>
     <string name="wrapped_progress">البطاقة %1$d من %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">عامك 2026 مع Fud AI</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">عامك 2026 مع FlareTrack</string>
     <string name="wrapped_intro_body">هيا نستعيد عامك معًا</string>
     <string name="wrapped_intro_hint">اضغط للبدء →</string>
     <string name="wrapped_logs_kicker">عامك في السجلات</string>
@@ -189,7 +189,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">ملخّص عامك 2026 جاهز 🎉</string>
-    <string name="wrapped_notification_body">شاهد عامك على Fud AI: أطعمتك المفضلة، وسلاسلك المتتالية، وشخصيتك الغذائية.</string>
+    <string name="wrapped_notification_body">شاهد عامك على FlareTrack: أطعمتك المفضلة، وسلاسلك المتتالية، وشخصيتك الغذائية.</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">إخفاء Wrapped</string>

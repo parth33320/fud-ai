@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Ustáleno</string>
     <string name="kitchen_scale_settling">Ustaluje se…</string>
     <string name="kitchen_scale_lost">Spojení se přerušilo. Znovu zapněte váhu.</string>
-    <string name="kitchen_scale_unreadable">Váha se připojila, ale Fud AI nedokáže přečíst její údaj.</string>
-    <string name="kitchen_scale_not_yet">%1$s zatím s Fud AI nefunguje.</string>
+    <string name="kitchen_scale_unreadable">Váha se připojila, ale FlareTrack nedokáže přečíst její údaj.</string>
+    <string name="kitchen_scale_not_yet">%1$s zatím s FlareTrack nefunguje.</string>
     <string name="kitchen_scale_other">Použít jinou váhu</string>
     <string name="kitchen_scale_supported">Podporované váhy</string>
-    <string name="kitchen_scale_supported_note">S Fud AI fungují jen některé kuchyňské váhy:</string>
+    <string name="kitchen_scale_supported_note">S FlareTrack fungují jen některé kuchyňské váhy:</string>
     <string name="kitchen_scale_problem_off">Bluetooth je vypnutý. Zapněte ho, abyste mohli použít kuchyňskou váhu.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI potřebuje přístup k Bluetooth, aby mohla číst kuchyňskou váhu.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack potřebuje přístup k Bluetooth, aby mohla číst kuchyňskou váhu.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth není na tomto zařízení k dispozici.</string>
 </resources>

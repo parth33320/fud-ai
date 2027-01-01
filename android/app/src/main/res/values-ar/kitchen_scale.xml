@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">ثابت</string>
     <string name="kitchen_scale_settling">بانتظار الثبات…</string>
     <string name="kitchen_scale_lost">انقطع الاتصال. شغّل الميزان من جديد.</string>
-    <string name="kitchen_scale_unreadable">اتصل هذا الميزان، لكن Fud AI لا يستطيع قراءة وزنه.</string>
-    <string name="kitchen_scale_not_yet">لا يعمل %1$s مع Fud AI بعد.</string>
+    <string name="kitchen_scale_unreadable">اتصل هذا الميزان، لكن FlareTrack لا يستطيع قراءة وزنه.</string>
+    <string name="kitchen_scale_not_yet">لا يعمل %1$s مع FlareTrack بعد.</string>
     <string name="kitchen_scale_other">استخدام ميزان آخر</string>
     <string name="kitchen_scale_supported">الموازين المدعومة</string>
-    <string name="kitchen_scale_supported_note">تعمل بعض موازين المطبخ فقط مع Fud AI:</string>
+    <string name="kitchen_scale_supported_note">تعمل بعض موازين المطبخ فقط مع FlareTrack:</string>
     <string name="kitchen_scale_problem_off">البلوتوث متوقف. شغّله لاستخدام ميزان المطبخ.</string>
-    <string name="kitchen_scale_problem_unauthorized">يحتاج Fud AI إلى إذن البلوتوث لقراءة ميزان المطبخ.</string>
+    <string name="kitchen_scale_problem_unauthorized">يحتاج FlareTrack إلى إذن البلوتوث لقراءة ميزان المطبخ.</string>
     <string name="kitchen_scale_problem_unsupported">البلوتوث غير متاح على هذا الجهاز.</string>
 </resources>

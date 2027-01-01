@@ -12,7 +12,7 @@
     <string name="challenge_page_next">التالي</string>
     <string name="challenge_join_action">الانضمام إلى التحدي</string>
     <string name="challenge_pending_delete_title">الحذف بانتظار الاتصال</string>
-    <string name="challenge_pending_delete_message">تم إخفاء ملف التحدي على هذا الجهاز. سيعيد Fud AI محاولة حذف الملف البعيد والنتائج الأسبوعية عند الاتصال بالإنترنت.</string>
+    <string name="challenge_pending_delete_message">تم إخفاء ملف التحدي على هذا الجهاز. سيعيد FlareTrack محاولة حذف الملف البعيد والنتائج الأسبوعية عند الاتصال بالإنترنت.</string>
     <string name="challenge_retry_deletion">إعادة محاولة الحذف</string>
     <string name="challenge_category_overall">الإجمالي</string>
     <string name="challenge_rank_format">#%1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">استخدم من 1 إلى 30 حرفًا إنجليزيًا أو رقمًا أو نقطة أو شرطة سفلية؛ دون نقاط متتالية أو نقطة أخيرة.</string>
     <string name="challenge_rules_consent">أوافق على قواعد المجتمع وسأستخدم ملفًا محترمًا لا ينتحل شخصية أحد.</string>
     <string name="challenge_read_community_rules">قراءة قواعد المجتمع</string>
-    <string name="challenge_age_consent">أؤكد أن عمري 18 عامًا أو أكثر. لا يصل Fud AI إلى تاريخ ميلادي ولا يرفعه.</string>
+    <string name="challenge_age_consent">أؤكد أن عمري 18 عامًا أو أكثر. لا يصل FlareTrack إلى تاريخ ميلادي ولا يرفعه.</string>
     <string name="challenge_leave_title">مغادرة التحدي؟</string>
     <string name="challenge_leave_message">سيؤدي ذلك إلى حذف ملف التحدي البعيد وجميع النتائج الأسبوعية. تبقى بيانات الطعام والوزن والتمارين وHealth Connect الخاصة على جهازك.</string>
     <string name="challenge_leave_confirm">مغادرة وحذف</string>

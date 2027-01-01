@@ -95,10 +95,10 @@ class WaterHealthImportTest {
     )
 
     @Test fun readsOtherAppsRecordsButNeverFudAisOwn() {
-        fun read(record: HydrationRecord) = record.toExternalWater("com.apoorvdarshan.calorietracker.debug") { "Bottle" }
+        fun read(record: HydrationRecord) = record.toExternalWater("com.parth.flaretrack.debug") { "Bottle" }
         assertEquals(record("a", 250, noon.plusMillis(1)), read(hydration("com.example.bottle")))
-        assertNull(read(hydration("com.apoorvdarshan.calorietracker")))
-        assertNull(read(hydration("com.apoorvdarshan.calorietracker.debug")))
+        assertNull(read(hydration("com.parth.flaretrack")))
+        assertNull(read(hydration("com.parth.flaretrack.debug")))
         assertNull(read(hydration("com.example.bottle", ml = 0.4)))
         assertNull(read(hydration("com.example.bottle", id = "")))
     }

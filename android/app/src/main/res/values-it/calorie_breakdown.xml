@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">Misurato da %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">Dal tuo profilo, per un giorno intero</string>
     <string name="calorie_breakdown_workouts">Allenamenti registrati</string>
-    <string name="calorie_breakdown_source_workouts">Stimato da Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Stimato da FlareTrack</string>
     <string name="calorie_breakdown_not_measured">Non c’è energia misurata per questo giorno.</string>
     <string name="calorie_breakdown_home_note">La Home confronta quello che hai mangiato con il mantenimento di un giorno intero.</string>
     <string name="calorie_breakdown_estimates">Le calorie bruciate sono stime e possono sbagliare di molto.</string>

@@ -1,21 +1,21 @@
 <resources>
-    <string name="app_name">Fud AI</string>
+    <string name="app_name">FlareTrack</string>
 
     <!-- Widgets -->
-    <string name="widget_calorie_label">Fud AI 칼로리</string>
+    <string name="widget_calorie_label">FlareTrack 칼로리</string>
     <string name="widget_calorie_description">오늘의 칼로리와 매크로를 한눈에 확인하세요.</string>
-    <string name="widget_protein_label">Fud AI 단백질</string>
+    <string name="widget_protein_label">FlareTrack 단백질</string>
     <string name="widget_protein_description">오늘의 단백질 진행 상황을 한눈에 확인하세요.</string>
-    <string name="widget_water_label">Fud AI 수분</string>
+    <string name="widget_water_label">FlareTrack 수분</string>
     <string name="widget_water_description">오늘의 수분 섭취 진행 상황을 한눈에 확인하세요.</string>
     <string name="widget_nutrients_label">영양소</string>
     <string name="widget_nutrients_description">원하는 영양소를 최대 8개까지 목록으로 표시합니다.</string>
     <string name="widget_log_food_label">음식 기록</string>
-    <string name="widget_log_food_description">탭하면 선택한 기록 방법으로 Fud AI가 바로 열립니다.</string>
+    <string name="widget_log_food_description">탭하면 선택한 기록 방법으로 FlareTrack가 바로 열립니다.</string>
     <string name="widget_log_food_choose">위젯을 탭했을 때 열릴 기록 방법을 선택하세요.</string>
-    <string name="widget_water_disabled">Fud AI에서 수분 기록을 켜세요</string>
+    <string name="widget_water_disabled">FlareTrack에서 수분 기록을 켜세요</string>
     <string name="widget_open_to_refresh">새로 고치려면 앱을 여세요</string>
-    <string name="widget_refresh_needed_description">Fud AI 위젯을 새로 고쳐야 합니다. Fud AI를 여세요.</string>
+    <string name="widget_refresh_needed_description">FlareTrack 위젯을 새로 고쳐야 합니다. FlareTrack를 여세요.</string>
     <string name="widget_today">오늘</string>
     <string name="widget_protein">단백질</string>
     <string name="widget_calories">칼로리</string>
@@ -100,11 +100,11 @@
     <string name="notif_channel_body_fat">체지방 기록 알림</string>
     <string name="notif_channel_body_fat_desc">체지방 측정값을 기록하도록 매일 알려 줍니다.</string>
     <string name="notif_channel_updates">앱 업데이트</string>
-    <string name="notif_channel_updates_desc">Play 스토어에 Fud AI의 새 버전이 있습니다.</string>
+    <string name="notif_channel_updates_desc">Play 스토어에 FlareTrack의 새 버전이 있습니다.</string>
     <string name="notif_channel_water">물 알림</string>
     <string name="notif_channel_water_desc">물을 마시고 기록하도록 매일 알려 줍니다.</string>
     <string name="notif_water_title">수분 보충 시간</string>
-    <string name="notif_water_text">물을 마시고 Fud AI에 기록하세요.</string>
+    <string name="notif_water_text">물을 마시고 FlareTrack에 기록하세요.</string>
     <string name="grams_value_format">%1$dg</string>
     <string name="grams_value_decimal_format">%1$.1fg</string>
     <string name="kg_value_format">%1$.1f kg</string>
@@ -143,10 +143,10 @@
     <string name="usda_fooddata_central">USDA FoodData Central</string>
     <string name="usda_fdc_api_key_placeholder">API 키(선택 사항)</string>
     <string name="usda_fdc_get_key">무료 API 키 받기</string>
-    <string name="usda_fdc_settings_footer">스캔한 바코드의 영양 정보가 Open Food Facts와 저장된 라벨에 없으면 Fud AI가 사용자의 무료 키로 USDA FoodData Central(주로 미국 제품)에서 찾아봅니다. 바코드만 전송되며, 키가 없으면 아무것도 전송되지 않습니다.</string>
+    <string name="usda_fdc_settings_footer">스캔한 바코드의 영양 정보가 Open Food Facts와 저장된 라벨에 없으면 FlareTrack가 사용자의 무료 키로 USDA FoodData Central(주로 미국 제품)에서 찾아봅니다. 바코드만 전송되며, 키가 없으면 아무것도 전송되지 않습니다.</string>
     <string name="usda_reference_values_title">USDA 기준값</string>
     <string name="usda_reference_values_toggle">AI 추정에 USDA 값 사용</string>
-    <string name="usda_reference_values_footer">AI가 일치하는 일반 식품 이름을 제시하면 Fud AI가 칼로리와 매크로 추정치를 추정 무게로 계산한 USDA FoodData Central 값으로 바꿉니다. 데이터는 앱에 저장되어 있어 추가로 전송되는 것이 없고 키도 필요하지 않습니다. 분량의 무게는 여전히 추정치입니다.</string>
+    <string name="usda_reference_values_footer">AI가 일치하는 일반 식품 이름을 제시하면 FlareTrack가 칼로리와 매크로 추정치를 추정 무게로 계산한 USDA FoodData Central 값으로 바꿉니다. 데이터는 앱에 저장되어 있어 추가로 전송되는 것이 없고 키도 필요하지 않습니다. 분량의 무게는 여전히 추정치입니다.</string>
     <string name="usda_reference_mark_description">USDA FoodData Central 값</string>
     <string name="usda_reference_ingredients_caption">USDA 표시는 칼로리와 매크로가 추정 무게 기준 USDA FoodData Central 값인 재료를 나타냅니다.</string>
     <string name="usda_reference_single_food_caption">영양 정보 출처(USDA FoodData Central): %1$s</string>
@@ -293,7 +293,7 @@
 
     <!-- Onboarding -->
     <string name="onboarding_back">뒤로</string>
-    <string name="onboarding_logo_description">Fud AI 로고</string>
+    <string name="onboarding_logo_description">FlareTrack 로고</string>
     <string name="onboarding_welcome_line1">똑똑하게 먹고,</string>
     <string name="onboarding_welcome_line2">더 나은 삶을</string>
     <string name="onboarding_welcome_subtitle">사진을 찍고, 기록하고, 활기차게.\n간편해진 영양 관리.</string>
@@ -355,7 +355,7 @@
     <string name="onboarding_health_connect">연결</string>
 
     <string name="onboarding_ai_choice_title">AI 설정하기</string>
-    <string name="onboarding_ai_choice_subtitle">Fud AI에서 AI를 어떻게 사용할지 선택하세요. 두 방법 모두 앱은 무료입니다.</string>
+    <string name="onboarding_ai_choice_subtitle">FlareTrack에서 AI를 어떻게 사용할지 선택하세요. 두 방법 모두 앱은 무료입니다.</string>
     <string name="onboarding_ai_byok_subtitle">자체 AI 제공업체 키를 추가하세요 — Gemini, OpenAI, Groq 등을 지원합니다.</string>
     <string name="onboarding_ai_byok_card_title">자체 키 사용</string>
     <string name="onboarding_ai_byok_card_subtitle">영원히 무료 — 내 키로 무제한. Gemini, OpenAI, Groq 등.</string>
@@ -460,7 +460,7 @@
     <!-- Food sheets shared primitives -->
     <string name="sheet_serving">1회 제공량</string>
     <string name="recipe_servings_title">레시피 인분 수</string>
-    <string name="recipe_servings_footer">모든 재료를 추가한 뒤 설정하세요. Fud AI가 레시피를 나눠 1인분을 기록하고, 저장된 식사에도 그 1인분 크기가 유지됩니다.</string>
+    <string name="recipe_servings_footer">모든 재료를 추가한 뒤 설정하세요. FlareTrack가 레시피를 나눠 1인분을 기록하고, 저장된 식사에도 그 1인분 크기가 유지됩니다.</string>
     <string name="cd_recipe_servings_fewer">인분 줄이기</string>
     <string name="cd_recipe_servings_more">인분 늘리기</string>
     <string name="combine_action">합치기</string>
@@ -470,7 +470,7 @@
     <string name="progressive_meal_title">단계별 식사</string>
     <string name="progressive_meal_description">사진 1 → 2 → 3으로 같은 접시에 추가한 재료를 하나씩 따라갑니다. 저울에 보이는 차이가 재료 무게가 됩니다.</string>
     <string name="progressive_meal_info_title">단계별 식사 작동 방식</string>
-    <string name="progressive_meal_info_body">재료를 하나 더 넣은 뒤 같은 접시를 찍은 사진들일 때 사용하세요. 사진 순서를 유지하고 저울 표시가 보이도록 하세요. Fud AI는 연속된 저울 합계의 차이로 새로 추가된 재료를 추정합니다. 같은 식사를 다른 각도에서 찍은 사진이라면 꺼 두세요.</string>
+    <string name="progressive_meal_info_body">재료를 하나 더 넣은 뒤 같은 접시를 찍은 사진들일 때 사용하세요. 사진 순서를 유지하고 저울 표시가 보이도록 하세요. FlareTrack는 연속된 저울 합계의 차이로 새로 추가된 재료를 추정합니다. 같은 식사를 다른 각도에서 찍은 사진이라면 꺼 두세요.</string>
     <string name="settings_add_menu_title">+ 메뉴</string>
     <string name="settings_add_menu_food_section">음식 추가 메뉴</string>
     <string name="settings_add_menu_groups">그룹</string>
@@ -770,7 +770,7 @@
     <string name="settings_maintenance_from_logs">내 기록 기준</string>
     <string name="settings_maintenance_starting">초기 추정값</string>
     <string name="settings_activity_count_all">걸음 수뿐 아니라 모든 운동을 포함하세요.</string>
-    <string name="settings_trains_outside_app">Fud AI 밖에서 운동해요</string>
+    <string name="settings_trains_outside_app">FlareTrack 밖에서 운동해요</string>
     <string name="optional_calorie_range">칼로리 범위(선택 사항)</string>
     <string name="calorie_floor">칼로리 하한(%1$s)</string>
     <string name="calorie_ceiling">칼로리 상한(%1$s)</string>
@@ -869,7 +869,7 @@
     <string name="settings_water_quick_add_invalid">%1$s 이하의 양을 입력하세요.</string>
     <string name="settings_water_quick_add_footer">+ 메뉴에 표시되어 한 번의 탭으로 물을 기록할 수 있습니다.</string>
     <string name="settings_battery_opt">배터리 최적화</string>
-    <string name="settings_battery_opt_value">Fud AI 화이트리스트 추가</string>
+    <string name="settings_battery_opt_value">FlareTrack 화이트리스트 추가</string>
 
     <string name="settings_ai_provider">제공자</string>
     <string name="settings_ai_model">모델</string>
@@ -920,7 +920,7 @@
     <string name="settings_rebalance_blocked_title">재조정할 수 없음</string>
     <string name="settings_rebalance_blocked_message">칼로리와 나머지 두 매크로가 모두 잠겨 있어 이 변경을 반영할 항목이 없습니다. 칼로리나 다른 매크로의 잠금을 해제한 후 다시 시도하세요.</string>
     <string name="settings_adaptive_locks_title">적응형 목표가 켜져 있음</string>
-    <string name="settings_adaptive_locks_message">칼로리와 매크로를 잠그거나 직접 설정하려면 적응형 목표를 끄세요. 켜져 있는 동안에는 Fud AI가 매주 다시 계산합니다.</string>
+    <string name="settings_adaptive_locks_message">칼로리와 매크로를 잠그거나 직접 설정하려면 적응형 목표를 끄세요. 켜져 있는 동안에는 FlareTrack가 매주 다시 계산합니다.</string>
     <string name="settings_recalc_title">목표를 다시 계산할까요?</string>
     <string name="settings_recalc_message">키/체중/활동/목표를 기반으로 칼로리와 매크로를 공식 기본값으로 재설정합니다. 고정된 매크로는 모두 해제됩니다.</string>
     <string name="settings_recalc_confirm">다시 계산</string>
@@ -929,13 +929,13 @@
     <string name="settings_invalid_goal_gain">증량 목표는 현재 체중보다 높은 목표가 필요합니다.</string>
     <string name="settings_permission_title">권한 필요</string>
 
-    <string name="settings_notifications_denied">알림 권한이 거부되었습니다. 시스템 설정 → 앱 → Fud AI → 알림에서 활성화하여 알림을 받으세요.</string>
+    <string name="settings_notifications_denied">알림 권한이 거부되었습니다. 시스템 설정 → 앱 → FlareTrack → 알림에서 활성화하여 알림을 받으세요.</string>
 
     <!-- Notification copy -->
     <string name="notif_weight_log_title">체중 측정 시간</string>
     <string name="notif_weight_log_text">진행 차트를 정확하게 유지하려면 오늘의 체중을 기록하세요.</string>
     <string name="settings_health_unavailable">이 기기에서는 Health Connect를 사용할 수 없습니다. Play 스토어에서 설치한 후 토글을 다시 탭하세요.</string>
-    <string name="settings_health_profile_unsupported">Health Connect에 Fud AI가 승인된 것으로 표시될 수 있지만, Android는 업무 프로필, 비공개 스페이스, 복제된 앱 프로필에서 Health Connect를 허용하지 않습니다. 휴대폰의 기본 프로필에 Fud AI를 설치하고 여세요.</string>
+    <string name="settings_health_profile_unsupported">Health Connect에 FlareTrack가 승인된 것으로 표시될 수 있지만, Android는 업무 프로필, 비공개 스페이스, 복제된 앱 프로필에서 Health Connect를 허용하지 않습니다. 휴대폰의 기본 프로필에 FlareTrack를 설치하고 여세요.</string>
     <string name="settings_health_system_unavailable">Health Connect 시스템 서비스를 사용할 수 없습니다. Android 9 이상이 필요합니다. 최신 휴대폰이라면 Android 및 Google Play 시스템 업데이트를 설치하고 다시 시작한 후 다시 시도하세요.</string>
     <string name="settings_get_health_connect">Health Connect 받기</string>
 
@@ -1077,7 +1077,7 @@
         <item quantity="other">계산된 소모량 %1$d개 · 탭하여 보기 또는 삭제</item>
     </plurals>
     <string name="progress_workout_delete_title">운동 소모량을 삭제할까요?</string>
-    <string name="progress_workout_delete_message">Fud AI와 Health Connect에서 계산된 소모량을 삭제합니다. 운동 일지 계획은 그대로 저장됩니다.</string>
+    <string name="progress_workout_delete_message">FlareTrack와 Health Connect에서 계산된 소모량을 삭제합니다. 운동 일지 계획은 그대로 저장됩니다.</string>
     <string name="progress_workout_section">운동 활동</string>
     <string name="progress_workout_stat_workouts">운동</string>
     <string name="progress_workout_stat_total">총 소모량</string>
@@ -1095,7 +1095,7 @@
     <string name="workout_mine_empty_subtitle">직접 만든 운동이 여기에 표시됩니다.</string>
     <string name="workout_exercise_take_photo">사진 찍기</string>
     <string name="workout_exercise_camera_denied_title">카메라 접근 권한이 필요합니다</string>
-    <string name="workout_exercise_camera_denied_message">운동 사진을 찍으려면 시스템 설정에서 Fud AI의 카메라 사용을 허용하세요.</string>
+    <string name="workout_exercise_camera_denied_message">운동 사진을 찍으려면 시스템 설정에서 FlareTrack의 카메라 사용을 허용하세요.</string>
     <string name="workout_exercise_ai_fill">AI로 채우기</string>
     <string name="workout_exercise_ai_fill_hint">AI로 채우기는 이 사진을 사용 중인 AI 제공업체로 보냅니다. 저장하기 전에 제안된 내용을 확인하세요.</string>
     <string name="filter_all">전체</string>
@@ -1103,7 +1103,7 @@
     <string name="hide_details">세부 정보 숨기기</string>
     <string name="instructions">운동 방법</string>
     <string name="watch_on_youtube">YouTube에서 보기</string>
-    <string name="watch_on_youtube_hint">YouTube 검색을 엽니다. Fud AI 공식 동영상이 아닙니다</string>
+    <string name="watch_on_youtube_hint">YouTube 검색을 엽니다. FlareTrack 공식 동영상이 아닙니다</string>
     <string name="label_category">카테고리</string>
     <string name="label_equipment">기구</string>
     <string name="label_force">힘</string>
@@ -1126,14 +1126,14 @@
     <string name="progress_steps_no_range">이 기간의 걸음 수 데이터가 없습니다</string>
     <string name="progress_steps_footnote">Health Connect의 일일 걸음 수 합계입니다.</string>
     <string name="progress_steps_weekly_note">막대는 주별 하루 평균 걸음 수를 보여줍니다.</string>
-    <string name="progress_steps_history_note">Health Connect는 Fud AI를 연결하기 약 30일 전부터의 걸음 수만 공유하므로 그 이전 날짜는 빠질 수 있습니다.</string>
+    <string name="progress_steps_history_note">Health Connect는 FlareTrack를 연결하기 약 30일 전부터의 걸음 수만 공유하므로 그 이전 날짜는 빠질 수 있습니다.</string>
     <string name="progress_steps_chart_description">%1$s~%2$s 걸음 수 차트. 합계 %3$s보, 최고 기록일 %4$s보.</string>
     <string name="progress_log_body_fat">체지방 기록</string>
     <string name="progress_log_first_body_fat">추이를 보려면 첫 체지방률을 기록하세요</string>
     <string name="progress_log_body_fat_title">체지방 기록</string>
     <string name="notif_body_fat_log_title">체지방 체크인</string>
     <string name="notif_body_fat_log_text">체성분 추이를 확인하려면 오늘의 체지방률을 기록하세요.</string>
-    <string name="settings_health_denied">Health Connect에서 접근 권한을 허용하지 않았습니다. Health Connect를 열고 Fud AI가 동기화할 데이터 유형을 허용하세요. 에너지 기반 목표에는 활동 칼로리와 총 칼로리가 모두 필요합니다.</string>
+    <string name="settings_health_denied">Health Connect에서 접근 권한을 허용하지 않았습니다. Health Connect를 열고 FlareTrack가 동기화할 데이터 유형을 허용하세요. 에너지 기반 목표에는 활동 칼로리와 총 칼로리가 모두 필요합니다.</string>
     <string name="saved_meals_search_placeholder">저장된 음식 검색</string>
     <string name="saved_meals_no_match">일치하는 음식이 없습니다</string>
     <string name="settings_section_custom_instructions">사용자 지정 AI 지침</string>
@@ -1144,7 +1144,7 @@
     <string name="settings_section_fallback">폴백 제공자</string>
     <string name="settings_enable_fallback">폴백 사용</string>
     <string name="settings_fallback_footer">기본 제공자가 실패할 경우(과부하, 속도 제한, 네트워크 오류) 앱이 이 폴백으로 자동 재시도합니다. 기본과 동일한 제공자도 허용됩니다 — 다른 모델을 선택하세요.</string>
-    <string name="widget_all_metrics_label">Fud AI 오늘</string>
+    <string name="widget_all_metrics_label">FlareTrack 오늘</string>
     <string name="widget_all_metrics_description">오늘의 칼로리, 단백질, 탄수화물, 지방을 위젯 하나로 확인하세요.</string>
     <string name="settings_needs_health_connect">Health Connect 필요</string>
     <string name="settings_adaptive_goals">적응형 목표</string>
@@ -1180,15 +1180,15 @@
     <string name="cloud_backup_now">지금 백업</string>
     <string name="cloud_backup_restore_now">지금 복원</string>
     <string name="cloud_backup_delete">클라우드 백업 삭제</string>
-    <string name="cloud_backup_delete_message">Google 드라이브에서 Fud AI 파일을 삭제합니다. 이 휴대폰은 변경되지 않습니다.</string>
+    <string name="cloud_backup_delete_message">Google 드라이브에서 FlareTrack 파일을 삭제합니다. 이 휴대폰은 변경되지 않습니다.</string>
     <string name="cloud_backup_last">마지막 백업: %1$s</string>
     <string name="cloud_backup_signed_in">%1$s(으)로 로그인됨</string>
     <string name="cloud_backup_sign_out">로그아웃</string>
     <string name="cloud_backup_switch_account">Google 계정 전환</string>
     <string name="cloud_backup_turn_on">켜기</string>
     <string name="cloud_backup_sign_in_failed">Google 로그인이 완료되지 않았습니다. 다시 시도하세요.</string>
-    <string name="cloud_backup_error_not_backup">Fud AI 백업이 아닙니다.</string>
-    <string name="cloud_backup_error_needs_newer_app">이 백업을 사용하려면 최신 버전의 Fud AI가 필요합니다.</string>
+    <string name="cloud_backup_error_not_backup">FlareTrack 백업이 아닙니다.</string>
+    <string name="cloud_backup_error_needs_newer_app">이 백업을 사용하려면 최신 버전의 FlareTrack가 필요합니다.</string>
     <string name="cloud_backup_restore_no_space">이 백업을 복원할 저장 공간이 부족합니다. 공간을 확보한 후 다시 시도하세요.</string>
     <string name="export_diary_title">식사 일기 내보내기</string>
     <string name="import_diary_title">식사 일기 가져오기</string>
@@ -1265,9 +1265,9 @@
     <string name="water_progress">%1$d / %2$dml</string>
     <string name="unit_ml">ml</string>
     <string name="notif_update_title">업데이트 가능</string>
-    <string name="notif_update_text">Fud AI의 새 버전이 준비되었습니다. 탭하여 업데이트하세요.</string>
+    <string name="notif_update_text">FlareTrack의 새 버전이 준비되었습니다. 탭하여 업데이트하세요.</string>
     <string name="notif_channel_announcements">공지</string>
-    <string name="notif_channel_announcements_desc">Product Hunt 출시처럼 가끔 한 번씩 전하는 Fud AI 소식입니다.</string>
+    <string name="notif_channel_announcements_desc">Product Hunt 출시처럼 가끔 한 번씩 전하는 FlareTrack 소식입니다.</string>
     <string name="notif_product_hunt_title">Fud AI가 Product Hunt에 출시되었습니다 🚀</string>
     <string name="notif_product_hunt_text">방금 출시했습니다! 탭하여 투표하고 더 많은 사람이 Fud AI를 알 수 있게 도와주세요.</string>
     <string name="post_update_product_hunt_title">Fud AI가 Product Hunt에 공개되었습니다</string>
@@ -1276,7 +1276,7 @@
     <string name="post_update_meet_dev_title">개발자 소개</string>
     <string name="post_update_meet_dev_greeting">안녕하세요, Apoorv입니다 👋</string>
     <string name="post_update_meet_dev_body">저는 Fud AI를 혼자서 공개적으로 만들고 있습니다. 인사하거나 의견을 나누거나 그냥 지켜봐 주셔도 정말 큰 도움이 됩니다.</string>
-    <string name="post_update_outside_workouts_title">Fud AI 밖에서 운동하시나요?</string>
+    <string name="post_update_outside_workouts_title">FlareTrack 밖에서 운동하시나요?</string>
     <string name="home_menu_barcode">바코드</string>
     <string name="settings_calc_methods">계산 방법</string>
     <string name="settings_max_tokens">최대 응답 토큰</string>
@@ -1296,7 +1296,7 @@
     <string name="settings_pace_gain_format">주당 %1$s 증량</string>
     <string name="vm_health_connect_needed">Health Connect 필요</string>
     <string name="vm_not_enough_energy">에너지 데이터 부족</string>
-    <string name="vm_adaptive_on_message">적응형 목표가 켜져 있습니다. 음식과 체중 데이터가 충분히 쌓이면 Fud AI가 매주 한 번 확인합니다.</string>
+    <string name="vm_adaptive_on_message">적응형 목표가 켜져 있습니다. 음식과 체중 데이터가 충분히 쌓이면 FlareTrack가 매주 한 번 확인합니다.</string>
     <string name="vm_goals_recalculated">목표를 다시 계산했습니다</string>
     <plurals name="import_add_meals_title">
         <item quantity="other">공유된 식사 %1$d개 추가</item>
@@ -1305,7 +1305,7 @@
     <string name="import_add_to_log">기록에 추가</string>
     <string name="import_add_to_log_many_format">기록에 %1$d개 추가 · %2$dkcal</string>
     <string name="settings_not_medical_title">의학적 조언이 아닙니다</string>
-    <string name="settings_not_medical_body" formatted="false">Fud AI는 추정 도구이며 임상 기기가 아닙니다. 예측 공식에는 본질적인 오차가 있습니다(BMR의 경우 보통 ±10%). 식단을 크게 바꾸기 전에 공인 영양사, 의사 또는 스포츠 의학 전문가와 상담하세요. 특히 질환이 있거나, 임신 또는 수유 중이거나, 18세 미만이거나, 섭식 장애를 겪고 있다면 반드시 상담하세요.</string>
+    <string name="settings_not_medical_body" formatted="false">FlareTrack는 추정 도구이며 임상 기기가 아닙니다. 예측 공식에는 본질적인 오차가 있습니다(BMR의 경우 보통 ±10%). 식단을 크게 바꾸기 전에 공인 영양사, 의사 또는 스포츠 의학 전문가와 상담하세요. 특히 질환이 있거나, 임신 또는 수유 중이거나, 18세 미만이거나, 섭식 장애를 겪고 있다면 반드시 상담하세요.</string>
     <string name="settings_waist_cm_format">허리 %1$.0fcm</string>
     <string name="settings_waist_in_format">허리 %1$.0fin</string>
     <string name="export_range_today">오늘</string>
@@ -1313,8 +1313,8 @@
     <string name="export_range_month">이번 달</string>
     <string name="export_range_all">전체 기간</string>
     <string name="export_range_custom">사용자 지정</string>
-    <string name="vm_health_connect_needed_msg">Fud AI가 Health Connect에서 활동 칼로리와 총 칼로리를 읽을 수 있도록 허용한 다음 에너지 소모를 다시 켜세요.</string>
-    <string name="vm_not_enough_energy_msg">측정된 소모량을 사용하려면 Fud AI에 최근 3일 이상의 Health Connect 에너지 데이터가 필요합니다.</string>
+    <string name="vm_health_connect_needed_msg">FlareTrack가 Health Connect에서 활동 칼로리와 총 칼로리를 읽을 수 있도록 허용한 다음 에너지 소모를 다시 켜세요.</string>
+    <string name="vm_not_enough_energy_msg">측정된 소모량을 사용하려면 FlareTrack에 최근 3일 이상의 Health Connect 에너지 데이터가 필요합니다.</string>
     <string name="nutrient_short_sat_fat">포화지방</string>
     <string name="nutrient_short_vit_a">비타민 A</string>
     <string name="nutrient_short_vit_c">비타민 C</string>
@@ -1356,7 +1356,7 @@
     <string name="settings_quick_actions">빠른 동작</string>
     <string name="settings_app_icon_shortcuts">앱 아이콘 단축키</string>
     <string name="settings_quick_action_number">빠른 동작 %1$d</string>
-    <string name="settings_quick_actions_footer">Fud AI 앱 아이콘을 길게 눌러 이 단축키를 사용하세요. 각 슬롯은 선택한 동작을 바로 엽니다.</string>
+    <string name="settings_quick_actions_footer">FlareTrack 앱 아이콘을 길게 눌러 이 단축키를 사용하세요. 각 슬롯은 선택한 동작을 바로 엽니다.</string>
     <string name="about_litert_notices">LiteRT-LM 서드 파티 고지사항</string>
     <string name="about_litert_notices_load_error">LiteRT-LM 서드 파티 고지사항을 불러올 수 없습니다.</string>
     <string name="settings_model_source">모델 출처</string>
@@ -1404,7 +1404,7 @@
     <string name="cd_open_camera">카메라 열기</string>
     <string name="cd_close_camera">카메라 닫기</string>
     <string name="cd_save_photo">사진 저장</string>
-    <string name="gallery_folder_name">Fud AI</string>
+    <string name="gallery_folder_name">FlareTrack</string>
     <string name="photo_saved_to_gallery">사진 저장됨</string>
     <string name="photo_save_failed">사진을 저장할 수 없습니다</string>
     <string name="photo_save_permission_denied">사진 접근이 거부되었습니다</string>
@@ -1570,14 +1570,14 @@
     <string name="quick_action_recent">최근</string>
     <string name="quick_action_manual">수동</string>
     <string name="coach_transcribing">받아쓰는 중…</string>
-    <string name="import_error_invalid_file">유효한 Fud AI 식단 일지 JSON 파일이 아닙니다.</string>
+    <string name="import_error_invalid_file">유효한 FlareTrack 식단 일지 JSON 파일이 아닙니다.</string>
     <string name="import_error_unsupported_format">이 식단 일지 형식은 지원되지 않습니다.</string>
     <string name="import_error_no_entries">선택한 일지에 음식이나 물 기록이 없습니다.</string>
     <string name="import_error_invalid_date">일지에 잘못된 날짜 또는 시간이 있습니다: %1$s.</string>
     <string name="import_error_invalid_meal">일지에 알 수 없는 식사 유형이 있습니다: %1$s.</string>
     <string name="import_error_invalid_water">일지에 잘못된 물 기록이 있습니다.</string>
     <string name="import_error_invalid_entry">일지에 잘못된 음식 기록이 있습니다: %1$s.</string>
-    <string name="body_measurements_intro" formatted="false">선택 사항입니다. Fud AI는 이를 허리-엉덩이 비율, 허리-신장 비율, 체지방률, 체격으로 변환하고 목표 재계산 시와 코치에서 활용합니다.</string>
+    <string name="body_measurements_intro" formatted="false">선택 사항입니다. FlareTrack는 이를 허리-엉덩이 비율, 허리-신장 비율, 체지방률, 체격으로 변환하고 목표 재계산 시와 코치에서 활용합니다.</string>
     <string name="barcode_fallback_name">바코드 %1$s</string>
     <string name="exercise_database_metadata">데이터베이스 메타데이터</string>
     <string name="workout_all_exercises">모든 운동</string>
@@ -1627,7 +1627,7 @@
     <string name="workout_text_question_sets">%1$s을(를) 몇 세트, 몇 회 했나요?</string>
     <string name="workout_rpe_scale_strength">근력 1–10</string>
     <string name="settings_recalculate_failed_title">다시 계산할 수 없음</string>
-    <string name="settings_recalculate_failed_message">Fud AI가 AI 제공업체에 연결하지 못해 목표가 변경되지 않았습니다. 설정에서 AI 제공업체와 API 키를 확인한 후 다시 시도하세요.</string>
+    <string name="settings_recalculate_failed_message">FlareTrack가 AI 제공업체에 연결하지 못해 목표가 변경되지 않았습니다. 설정에서 AI 제공업체와 API 키를 확인한 후 다시 시도하세요.</string>
     <string name="calculation_open_source_link">출처 열기</string>
     <string name="about_version_unknown">알 수 없음</string>
     <string name="about_update_build">빌드 %1$d</string>
@@ -1687,18 +1687,18 @@
     <string name="voice_qwen_workspace_clear">워크스페이스 지우기</string>
     <string name="delete_food_count">음식 항목: %1$d개</string>
     <string name="delete_food_health_toggle">Health Connect의 해당 영양 데이터도 삭제</string>
-    <string name="delete_food_local_warning">미리보기에 표시된 항목을 Fud AI에서만 삭제합니다. Health Connect에 있는 사본은 유지됩니다.</string>
-    <string name="delete_food_health_warning">미리보기에 표시된 항목을 삭제하고, Fud AI가 Health Connect에 기록한 해당 영양 데이터의 삭제도 요청합니다.</string>
-    <string name="delete_food_health_failed">Fud AI의 음식 항목은 삭제했지만 일부 Health Connect 기록은 삭제하지 못했습니다.</string>
+    <string name="delete_food_local_warning">미리보기에 표시된 항목을 FlareTrack에서만 삭제합니다. Health Connect에 있는 사본은 유지됩니다.</string>
+    <string name="delete_food_health_warning">미리보기에 표시된 항목을 삭제하고, FlareTrack가 Health Connect에 기록한 해당 영양 데이터의 삭제도 요청합니다.</string>
+    <string name="delete_food_health_failed">FlareTrack의 음식 항목은 삭제했지만 일부 Health Connect 기록은 삭제하지 못했습니다.</string>
     <string name="delete_food_failed">음식 항목 삭제를 완료하지 못했습니다. 일기를 확인한 후 다시 시도하세요.</string>
     <string name="settings_health_water_sync">Health Connect에 물 기록 쓰기</string>
-    <string name="settings_health_water_sync_note">기본적으로 꺼져 있습니다. Fud AI에서 새로 추가하거나 변경한 물 기록(일기 가져오기로 인한 변경 포함)을 Health Connect에 씁니다. 꺼도 이미 공유된 기록은 삭제되지 않습니다.</string>
+    <string name="settings_health_water_sync_note">기본적으로 꺼져 있습니다. FlareTrack에서 새로 추가하거나 변경한 물 기록(일기 가져오기로 인한 변경 포함)을 Health Connect에 씁니다. 꺼도 이미 공유된 기록은 삭제되지 않습니다.</string>
     <string name="settings_health_water_import">다른 앱의 물 기록 포함</string>
     <string name="settings_health_water_import_note">이 설정을 켠 날부터 다른 앱이 Health Connect에 저장한 물을 추가합니다. 꺼도 이미 여기에 있는 물 기록은 유지됩니다.</string>
     <string name="failed_meal_draft_save">초안으로 저장</string>
     <string name="failed_meal_draft_retry">저장된 초안 다시 시도</string>
     <string name="failed_meal_draft_error">저장된 식사 초안을 열 수 없습니다.</string>
-    <string name="widget_enable_in_app">Fud AI에서 켜기</string>
+    <string name="widget_enable_in_app">FlareTrack에서 켜기</string>
     <string name="ai_provider_local_gemma_e4b">Gemma 4 E4B(온디바이스)</string>
     <string name="settings_speech_model">음성 변환 모델</string>
     <string name="voice_qwen_workspace_help">Alibaba Model Studio 싱가포르 리전의 워크스페이스 ID와 해당 워크스페이스의 키를 입력하세요. Qwen Live는 채팅 API 키를 사용하지 않습니다.</string>
@@ -1749,7 +1749,7 @@
     <string name="cloud_backup_error_network">Google 드라이브에 연결할 수 없습니다. 연결 상태를 확인하고 다시 시도하세요.</string>
     <string name="cloud_backup_error_corrupt">백업 파일이 손상되었거나 완전하지 않습니다. 다시 시도하세요.</string>
     <string name="cloud_backup_error_local_io">이 휴대폰의 파일을 읽거나 쓸 수 없습니다.</string>
-    <string name="cloud_backup_sign_in_unregistered">Google에서 이 빌드를 Google 드라이브 백업용으로 인식하지 못합니다. Google Play에서 설치했다면 Fud AI 지원팀에 문의하세요.</string>
+    <string name="cloud_backup_sign_in_unregistered">Google에서 이 빌드를 Google 드라이브 백업용으로 인식하지 못합니다. Google Play에서 설치했다면 FlareTrack 지원팀에 문의하세요.</string>
     <string name="vm_goals_updated_format">업데이트했습니다: %1$s.</string>
     <string name="about_sherpa_notices_load_error">Sherpa-ONNX 고지사항을 불러올 수 없습니다.</string>
     <string name="workout_day_push">밀기</string>
@@ -1822,7 +1822,7 @@
     <string name="challenge_nutrition_now">%1$s / %2$s · 단백질 %3$s / %4$sg</string>
     <string name="challenge_workout_done">완료</string>
     <string name="challenge_count_health_workouts">Health Connect 운동 포함</string>
-    <string name="challenge_rule_workout">Fud AI에 기록한 운동입니다. 설정을 켜면 Health Connect의 운동도 포함됩니다.</string>
+    <string name="challenge_rule_workout">FlareTrack에 기록한 운동입니다. 설정을 켜면 Health Connect의 운동도 포함됩니다.</string>
     <string name="home_planned">예정</string>
     <string name="home_planned_hint">예정된 음식은 그날이 되면 반영됩니다.</string>
     <string name="onboarding_target_below_healthy_weight">이 목표는 키에 맞는 건강 체중 범위보다 낮습니다. 먼저 의사와 상담하세요.</string>

@@ -15,7 +15,7 @@
     <string name="health_import_empty">Nenhum registro novo de nutrição de outros apps foi encontrado neste intervalo. Verifique se o app de origem compartilhou a nutrição com o Health Connect. Registros já importados são ignorados, inclusive os removidos do seu diário.</string>
     <string name="health_import_count">%1$d registros novos · %2$d kcal</string>
     <string name="health_import_unnamed">Refeição importada</string>
-    <string name="health_import_local_only">Estas são cópias locais. Edições e exclusões ficam no Fud AI. Repetir uma importação ignora registros já importados; ela não os atualiza.</string>
+    <string name="health_import_local_only">Estas são cópias locais. Edições e exclusões ficam no FlareTrack. Repetir uma importação ignora registros já importados; ela não os atualiza.</string>
     <string name="health_import_done">%1$d registros importados para o seu diário.</string>
     <string name="health_import_close">Fechar</string>
     <string name="health_import_range_summary">Datas solicitadas: de %1$s a %2$s, inclusive. Data do dispositivo: %3$s. Fuso horário: %4$s.</string>

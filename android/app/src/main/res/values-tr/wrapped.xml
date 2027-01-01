@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">2026 Wrapped\'in</string>
-    <string name="wrapped_banner_body">Fud AI\'daki yılın, hikâye hikâye</string>
+    <string name="wrapped_banner_body">FlareTrack\'daki yılın, hikâye hikâye</string>
     <string name="wrapped_previous">Önceki</string>
     <string name="wrapped_next">Sonraki</string>
     <string name="wrapped_save">Kaydet</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">Görsel kaydedilemedi</string>
     <string name="wrapped_share_failed">Görsel paylaşılamadı</string>
     <string name="wrapped_progress">Kart %1$d / %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">Fud AI\'da 2026\'n</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">FlareTrack\'da 2026\'n</string>
     <string name="wrapped_intro_body">Hadi yılına birlikte göz atalım</string>
     <string name="wrapped_intro_hint">Başlamak için dokun →</string>
     <string name="wrapped_logs_kicker">Kayıtlarla yılın</string>
@@ -137,7 +137,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">2026 Wrapped\'in hazır 🎉</string>
-    <string name="wrapped_notification_body">Fud AI\'daki yılına göz at: en sevdiğin yiyecekler, serilerin ve yemek kişiliğin.</string>
+    <string name="wrapped_notification_body">FlareTrack\'daki yılına göz at: en sevdiğin yiyecekler, serilerin ve yemek kişiliğin.</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">Wrapped\'i gizle</string>

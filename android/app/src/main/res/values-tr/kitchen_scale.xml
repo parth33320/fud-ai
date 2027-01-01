@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Sabit</string>
     <string name="kitchen_scale_settling">Sabitleniyor…</string>
     <string name="kitchen_scale_lost">Bağlantı koptu. Tartını yeniden aç.</string>
-    <string name="kitchen_scale_unreadable">Bu tartı bağlandı ama Fud AI ağırlığını okuyamıyor.</string>
-    <string name="kitchen_scale_not_yet">%1$s henüz Fud AI ile çalışmıyor.</string>
+    <string name="kitchen_scale_unreadable">Bu tartı bağlandı ama FlareTrack ağırlığını okuyamıyor.</string>
+    <string name="kitchen_scale_not_yet">%1$s henüz FlareTrack ile çalışmıyor.</string>
     <string name="kitchen_scale_other">Başka Tartı Kullan</string>
     <string name="kitchen_scale_supported">Desteklenen Tartılar</string>
-    <string name="kitchen_scale_supported_note">Yalnızca bazı mutfak tartıları Fud AI ile çalışır:</string>
+    <string name="kitchen_scale_supported_note">Yalnızca bazı mutfak tartıları FlareTrack ile çalışır:</string>
     <string name="kitchen_scale_problem_off">Bluetooth kapalı. Mutfak tartını kullanmak için aç.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI’ın mutfak tartını okumak için Bluetooth erişimine ihtiyacı var.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack’ın mutfak tartını okumak için Bluetooth erişimine ihtiyacı var.</string>
     <string name="kitchen_scale_problem_unsupported">Bu cihazda Bluetooth kullanılamıyor.</string>
 </resources>

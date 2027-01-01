@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">나의 2026 Wrapped</string>
-    <string name="wrapped_banner_body">Fud AI와 함께한 한 해, 한 장씩 만나보세요</string>
+    <string name="wrapped_banner_body">FlareTrack와 함께한 한 해, 한 장씩 만나보세요</string>
     <string name="wrapped_previous">이전</string>
     <string name="wrapped_next">다음</string>
     <string name="wrapped_save">저장</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">이미지를 저장하지 못했어요</string>
     <string name="wrapped_share_failed">이미지를 공유하지 못했어요</string>
     <string name="wrapped_progress">카드 %1$d/%2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">Fud AI와 함께한 나의 2026년</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">FlareTrack와 함께한 나의 2026년</string>
     <string name="wrapped_intro_body">올 한 해를 돌아볼까요?</string>
     <string name="wrapped_intro_hint">탭해서 시작 →</string>
     <string name="wrapped_logs_kicker">기록으로 본 한 해</string>
@@ -124,7 +124,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">2026 Wrapped가 준비됐어요 🎉</string>
-    <string name="wrapped_notification_body">Fud AI에서 보낸 한 해를 확인하세요: 자주 먹은 음식, 연속 기록, 음식 성향까지.</string>
+    <string name="wrapped_notification_body">FlareTrack에서 보낸 한 해를 확인하세요: 자주 먹은 음식, 연속 기록, 음식 성향까지.</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">Wrapped 숨기기</string>

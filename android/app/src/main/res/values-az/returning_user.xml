@@ -1,5 +1,5 @@
 <resources>
-    <string name="returning_entry">Əvvəllər Fud AI-dan istifadə etmisiniz?</string>
+    <string name="returning_entry">Əvvəllər FlareTrack-dan istifadə etmisiniz?</string>
     <string name="returning_title">Yenidən xoş gəlmisiniz</string>
     <string name="returning_subtitle">Yeməklərinizi, çəkinizi və məşqlərinizi geri qaytarın və ya sıfırdan başlayın.</string>
     <string name="returning_pick_hint">Birini və ya hər ikisini seçin.</string>
@@ -7,7 +7,7 @@
     <string name="returning_drive_detail">Tam ehtiyat nüsxəniz: gündəlik, fotolar, məşqlər və ayarlar, əgər əvvəllər Drive ehtiyat nüsxəsini aktiv etmisinizsə.</string>
     <string name="returning_drive_note">Giriş yalnız ehtiyat nüsxənizi tapmaq üçün istifadə olunur.</string>
     <string name="returning_health_title">Health Connect-dən idxal et</string>
-    <string name="returning_health_detail">Fud AI-ın Health Connect-ə saxladığı yeməklər, çəki, bədən yağı və məşq kaloriləri. Ehtiyat nüsxə ilə birlikdə yalnız onda çatışmayanlar əlavə olunur.</string>
+    <string name="returning_health_detail">FlareTrack-ın Health Connect-ə saxladığı yeməklər, çəki, bədən yağı və məşq kaloriləri. Ehtiyat nüsxə ilə birlikdə yalnız onda çatışmayanlar əlavə olunur.</string>
     <string name="returning_health_update">Əvvəlcə Health Connect-i Play Store-dan quraşdırın və ya yeniləyin.</string>
     <string name="returning_start_fresh">Sıfırdan başla</string>
     <string name="returning_continue_setup">Quraşdırmaya davam et</string>
@@ -22,11 +22,11 @@
     <string name="returning_drive_restoring">Bərpa edilir…</string>
     <string name="returning_drive_no_backup">Bu hesab üçün Google Drive ehtiyat nüsxəsi tapılmadı.</string>
     <string name="returning_drive_unreachable">Google Drive-a qoşulmaq mümkün olmadı. Bağlantınızı yoxlayın və yenidən cəhd edin.</string>
-    <string name="returning_drive_not_a_backup">Bu fayl Fud AI ehtiyat nüsxəsi deyil.</string>
-    <string name="returning_drive_needs_update">Bu ehtiyat nüsxə Fud AI-ın daha yeni versiyasındandır. Tətbiqi yeniləyin, sonra yenidən cəhd edin.</string>
+    <string name="returning_drive_not_a_backup">Bu fayl FlareTrack ehtiyat nüsxəsi deyil.</string>
+    <string name="returning_drive_needs_update">Bu ehtiyat nüsxə FlareTrack-ın daha yeni versiyasındandır. Tətbiqi yeniləyin, sonra yenidən cəhd edin.</string>
     <string name="returning_drive_setup_missing">Bu ehtiyat nüsxədə tamamlanmış quraşdırma yoxdur, gəlin onu indi tamamlayaq.</string>
     <string name="returning_health_importing">Health Connect-dən idxal edilir…</string>
-    <string name="returning_health_nothing">Bu telefondakı Health Connect-də Fud AI-dan heç nə yoxdur. Yeməkləriniz hələ köhnə telefondadırsa, orada Google Drive ehtiyat nüsxəsini yandırın, sonra burada bərpa edin.</string>
+    <string name="returning_health_nothing">Bu telefondakı Health Connect-də FlareTrack-dan heç nə yoxdur. Yeməkləriniz hələ köhnə telefondadırsa, orada Google Drive ehtiyat nüsxəsini yandırın, sonra burada bərpa edin.</string>
     <string name="returning_health_nothing_new">Ehtiyat nüsxənizdə Health Connect-dəki hər şey artıq var idi.</string>
     <string name="returning_health_denied">Health Connect heç bir məlumat paylaşmadı. Onu sonra Parametrlər bölməsində qoşa bilərsiniz.</string>
     <string name="returning_health_read_failed">Health Connect-dən bütün məlumatları oxumaq alınmadı. Yenidən cəhd edin.</string>

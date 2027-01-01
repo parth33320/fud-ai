@@ -10,7 +10,7 @@
     <string name="ai_sign_in_replace_key_title">Replace your saved key?</string>
     <string name="ai_sign_in_replace_key_message">Signing in replaces the %1$s key you saved.</string>
     <string name="ai_sign_in_replace_sign_in_title">Replace your sign-in?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Saving a key signs you out of %1$s in Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Saving a key signs you out of %1$s in FlareTrack.</string>
     <string name="ai_sign_in_replace">Replace</string>
     <string name="ai_sign_in_key_left_title">Signed out</string>
     <string name="ai_sign_in_key_left_message">The key is off this phone, but it still exists in your OpenRouter account. You can delete it there.</string>

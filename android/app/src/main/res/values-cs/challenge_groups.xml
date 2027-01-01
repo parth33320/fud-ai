@@ -12,7 +12,7 @@
     <string name="challenge_group_name">Název skupiny</string>
     <string name="challenge_group_code">Kód pozvánky</string>
     <string name="challenge_group_invite">Pozvat</string>
-    <string name="challenge_group_invite_text">Připoj se k mé skupině „%1$s“ ve Fud AI:\n%2$s\n\nNebo zadej tento kód: %3$s</string>
+    <string name="challenge_group_invite_text">Připoj se k mé skupině „%1$s“ ve FlareTrack:\n%2$s\n\nNebo zadej tento kód: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="one">%1$d člen</item>
         <item quantity="few">%1$d členové</item>

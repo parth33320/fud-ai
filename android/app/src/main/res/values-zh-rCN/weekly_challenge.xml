@@ -12,7 +12,7 @@
     <string name="challenge_page_next">下一页</string>
     <string name="challenge_join_action">加入挑战</string>
     <string name="challenge_pending_delete_title">连接后将删除</string>
-    <string name="challenge_pending_delete_message">此设备上已隐藏您的挑战个人资料。联网后，Fud AI 将再次尝试删除远程个人资料和每周得分。</string>
+    <string name="challenge_pending_delete_message">此设备上已隐藏您的挑战个人资料。联网后，FlareTrack 将再次尝试删除远程个人资料和每周得分。</string>
     <string name="challenge_retry_deletion">重试删除</string>
     <string name="challenge_category_overall">综合</string>
     <string name="challenge_rank_format">第 %1$d 名</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">请使用 1–30 个英文字母、数字、句点或下划线；句点不能连续或位于末尾。</string>
     <string name="challenge_rules_consent">我接受社区规则，并会使用尊重他人且不冒充他人的个人资料。</string>
     <string name="challenge_read_community_rules">阅读社区规则</string>
-    <string name="challenge_age_consent">我确认已年满 18 岁。Fud AI 不会访问或上传我的出生日期。</string>
+    <string name="challenge_age_consent">我确认已年满 18 岁。FlareTrack 不会访问或上传我的出生日期。</string>
     <string name="challenge_leave_title">退出挑战？</string>
     <string name="challenge_leave_message">这将删除您的远程挑战个人资料和所有每周得分。您的私密食物、体重、锻炼和 Health Connect 数据仍保留在设备上。</string>
     <string name="challenge_leave_confirm">退出并删除</string>

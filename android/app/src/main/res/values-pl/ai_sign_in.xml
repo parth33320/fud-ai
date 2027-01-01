@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Zastąpić zapisany klucz?</string>
     <string name="ai_sign_in_replace_key_message">Logowanie zastąpi zapisany klucz %1$s.</string>
     <string name="ai_sign_in_replace_sign_in_title">Zastąpić logowanie?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Zapisanie klucza wyloguje Cię z %1$s w Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Zapisanie klucza wyloguje Cię z %1$s w FlareTrack.</string>
     <string name="ai_sign_in_replace">Zastąp</string>
     <string name="ai_sign_in_key_left_title">Wylogowano</string>
     <string name="ai_sign_in_key_left_message">Klucza nie ma już na tym telefonie, ale nadal istnieje na Twoim koncie OpenRouter. Możesz go tam usunąć.</string>

@@ -1,9 +1,9 @@
 <resources>
     <string name="bluetooth_scale_title">Bilancia Bluetooth</string>
-    <string name="bluetooth_scale_summary">Sali sulla bilancia mentre Fud AI è aperta e il tuo peso viene registrato per te, insieme al grasso corporeo se la bilancia lo misura.</string>
+    <string name="bluetooth_scale_summary">Sali sulla bilancia mentre FlareTrack è aperta e il tuo peso viene registrato per te, insieme al grasso corporeo se la bilancia lo misura.</string>
     <string name="bluetooth_scale_set_up">Configura</string>
     <string name="bluetooth_scale_enable">Registra il peso dalla mia bilancia</string>
-    <string name="bluetooth_scale_enable_footer">Funziona mentre Fud AI è aperta. Fud AI ascolta soltanto la bilancia e non ne modifica mai le impostazioni.</string>
+    <string name="bluetooth_scale_enable_footer">Funziona mentre FlareTrack è aperta. FlareTrack ascolta soltanto la bilancia e non ne modifica mai le impostazioni.</string>
     <string name="bluetooth_scale_my_scale">La mia bilancia</string>
     <string name="bluetooth_scale_find">Trova la mia bilancia</string>
     <string name="bluetooth_scale_searching">Ricerca di bilance…</string>
@@ -21,14 +21,14 @@
     <string name="bluetooth_scale_copied">Copiato</string>
     <string name="bluetooth_scale_details_footer">Avvia una ricerca mentre sei sulla bilancia, poi copia i dettagli e inviaceli così possiamo aggiungerla. Includono i nomi dei dispositivi Bluetooth vicini.</string>
     <string name="bluetooth_scale_problem_off">Il Bluetooth è disattivato. Attivalo per leggere la bilancia.</string>
-    <string name="bluetooth_scale_problem_unauthorized">Fud AI ha bisogno dell’accesso al Bluetooth per leggere la bilancia.</string>
+    <string name="bluetooth_scale_problem_unauthorized">FlareTrack ha bisogno dell’accesso al Bluetooth per leggere la bilancia.</string>
     <string name="bluetooth_scale_problem_unsupported">Le bilance Bluetooth non possono essere usate su questo dispositivo.</string>
     <string name="bluetooth_scale_from_scale">Dalla bilancia</string>
     <string name="bluetooth_scale_logged">%1$s registrati dalla tua bilancia</string>
     <string name="bluetooth_scale_question">La bilancia ha letto %1$s. Registrarlo?</string>
     <string name="bluetooth_scale_ignore">Ignora</string>
     <string name="bluetooth_scale_intro_path">Per attivarla, vai in %1$s e scegli la tua bilancia.</string>
-    <string name="bluetooth_scale_problem_location_permission">Questa versione di Android ha bisogno dell’autorizzazione alla posizione per trovare i dispositivi Bluetooth. Fud AI non usa la tua posizione.</string>
+    <string name="bluetooth_scale_problem_location_permission">Questa versione di Android ha bisogno dell’autorizzazione alla posizione per trovare i dispositivi Bluetooth. FlareTrack non usa la tua posizione.</string>
     <string name="bluetooth_scale_problem_location_off">La posizione è disattivata. Questa versione di Android ha bisogno che sia attiva per trovare i dispositivi Bluetooth.</string>
     <string name="bluetooth_scale_body_fat_note">Il grasso corporeo è stimato da ciò che la bilancia misura, quando lo invia, e può differire dall’app della bilancia.</string>
     <string name="bluetooth_scale_logged_with_body_fat">Registrati %1$s e %2$s di grasso corporeo dalla bilancia</string>

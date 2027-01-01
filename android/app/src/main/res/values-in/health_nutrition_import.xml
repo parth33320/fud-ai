@@ -20,7 +20,7 @@
     <string name="health_import_count">%1$d catatan baru · %2$d kkal</string>
     <string name="health_import_count_kj">%1$d catatan baru · %2$d kJ</string>
     <string name="health_import_unnamed">Makanan yang diimpor</string>
-    <string name="health_import_local_only">Ini adalah salinan lokal. Perubahan dan penghapusan hanya berlaku di Fud AI. Mengulang impor akan melewati catatan yang pernah diimpor, bukan memperbaruinya.</string>
+    <string name="health_import_local_only">Ini adalah salinan lokal. Perubahan dan penghapusan hanya berlaku di FlareTrack. Mengulang impor akan melewati catatan yang pernah diimpor, bukan memperbaruinya.</string>
     <string name="health_import_done">%1$d catatan diimpor ke diarimu.</string>
     <string name="health_import_close">Tutup</string>
 </resources>

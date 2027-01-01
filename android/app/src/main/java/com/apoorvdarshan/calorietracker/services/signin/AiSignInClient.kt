@@ -33,7 +33,7 @@ class AiSignInClient(
         // No limit is suggested: the person picks one on OpenRouter's page.
         AiSignInProvider.OPENROUTER -> openRouter.newBuilder("auth")!!
             .addQueryParameter("callback_url", pending.provider.returnUrl)
-            .addQueryParameter("key_label", "Fud AI")
+            .addQueryParameter("key_label", "FlareTrack")
         AiSignInProvider.HUGGING_FACE -> huggingFace.newBuilder("oauth/authorize")!!
             .addQueryParameter("client_id", HUGGING_FACE_CLIENT_ID)
             .addQueryParameter("redirect_uri", pending.provider.returnUrl)

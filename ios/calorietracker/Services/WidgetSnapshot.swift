@@ -94,8 +94,8 @@ struct WidgetSnapshot: Codable, Equatable {
     /// Start through goal of the active fast. A fast can span several diary days.
     var fastingWindow: DateInterval? = nil
 
-    private static let productionAppGroupID = "group.com.apoorvdarshan.calorietracker"
-    private static let debugAppGroupID = "group.com.apoorvdarshan.calorietracker.debug"
+    private static let productionAppGroupID = "group.com.parth.flaretrack"
+    private static let debugAppGroupID = "group.com.parth.flaretrack.debug"
     private static let key = "widget_snapshot_v1"
     private static let fileName = "widget_snapshot_v1.json"
     static let watchPayloadKey = "widget_snapshot_data_v1"

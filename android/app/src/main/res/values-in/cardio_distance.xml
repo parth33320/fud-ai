@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Setiap batang adalah satu minggu. Latihan yang kamu catat dan yang diimpor sama-sama dihitung. Latihan yang ada di keduanya dihitung sekali.</string>
     <string name="cardio_pace_note">Makin tinggi garisnya, makin cepat.</string>
     <string name="cardio_health_access">Jarak Latihan</string>
-    <string name="cardio_health_access_help">Menampilkan jarak latihan dari aplikasi lain beserta pace atau kecepatannya. Fud AI hanya membacanya.</string>
+    <string name="cardio_health_access_help">Menampilkan jarak latihan dari aplikasi lain beserta pace atau kecepatannya. FlareTrack hanya membacanya.</string>
 </resources>

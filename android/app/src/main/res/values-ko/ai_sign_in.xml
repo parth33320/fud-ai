@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">저장된 키를 바꿀까요?</string>
     <string name="ai_sign_in_replace_key_message">로그인하면 저장한 %1$s 키가 바뀝니다.</string>
     <string name="ai_sign_in_replace_sign_in_title">로그인을 바꿀까요?</string>
-    <string name="ai_sign_in_replace_sign_in_message">키를 저장하면 Fud AI에서 %1$s 로그아웃됩니다.</string>
+    <string name="ai_sign_in_replace_sign_in_message">키를 저장하면 FlareTrack에서 %1$s 로그아웃됩니다.</string>
     <string name="ai_sign_in_replace">바꾸기</string>
     <string name="ai_sign_in_key_left_title">로그아웃됨</string>
     <string name="ai_sign_in_key_left_message">이 휴대폰에서 키를 지웠지만 OpenRouter 계정에는 아직 남아 있습니다. 그곳에서 삭제할 수 있습니다.</string>

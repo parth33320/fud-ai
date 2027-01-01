@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">Stabil</string>
     <string name="kitchen_scale_settling">Se stabilizează…</string>
     <string name="kitchen_scale_lost">Conexiune pierdută. Pornește din nou cântarul.</string>
-    <string name="kitchen_scale_unreadable">Cântarul s-a conectat, dar Fud AI nu îi poate citi greutatea.</string>
-    <string name="kitchen_scale_not_yet">%1$s nu funcționează încă cu Fud AI.</string>
+    <string name="kitchen_scale_unreadable">Cântarul s-a conectat, dar FlareTrack nu îi poate citi greutatea.</string>
+    <string name="kitchen_scale_not_yet">%1$s nu funcționează încă cu FlareTrack.</string>
     <string name="kitchen_scale_other">Folosește alt cântar</string>
     <string name="kitchen_scale_supported">Cântare compatibile</string>
-    <string name="kitchen_scale_supported_note">Doar unele cântare de bucătărie funcționează cu Fud AI:</string>
+    <string name="kitchen_scale_supported_note">Doar unele cântare de bucătărie funcționează cu FlareTrack:</string>
     <string name="kitchen_scale_problem_off">Bluetooth este oprit. Pornește-l pentru a folosi cântarul de bucătărie.</string>
-    <string name="kitchen_scale_problem_unauthorized">Fud AI are nevoie de acces la Bluetooth pentru a citi cântarul de bucătărie.</string>
+    <string name="kitchen_scale_problem_unauthorized">FlareTrack are nevoie de acces la Bluetooth pentru a citi cântarul de bucătărie.</string>
     <string name="kitchen_scale_problem_unsupported">Bluetooth nu este disponibil pe acest dispozitiv.</string>
 </resources>

@@ -31,7 +31,7 @@ class VoiceInstructionsTest {
     @Test
     fun instructionsCarryPersonaRulesDataAndDate() {
         val text = VoiceInstructions.build(input())
-        assertTrue(text.startsWith("You are Fud AI's voice assistant and coach"))
+        assertTrue(text.startsWith("You are FlareTrack's voice assistant and coach"))
         assertTrue(text.contains("Your name for this session is \"Brulee\""))
         assertTrue(text.contains("Reply in the language the user speaks."))
         assertTrue(text.contains("Never invent numbers"))

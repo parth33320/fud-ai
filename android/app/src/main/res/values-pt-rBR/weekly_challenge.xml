@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Próxima</string>
     <string name="challenge_join_action">Participar do desafio</string>
     <string name="challenge_pending_delete_title">Exclusão aguardando conexão</string>
-    <string name="challenge_pending_delete_message">Seu perfil do desafio está oculto neste dispositivo. O Fud AI tentará excluir novamente o perfil remoto e as pontuações semanais quando você estiver on-line.</string>
+    <string name="challenge_pending_delete_message">Seu perfil do desafio está oculto neste dispositivo. O FlareTrack tentará excluir novamente o perfil remoto e as pontuações semanais quando você estiver on-line.</string>
     <string name="challenge_retry_deletion">Tentar excluir novamente</string>
     <string name="challenge_category_overall">Geral</string>
     <string name="challenge_rank_format">Nº %1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Use de 1 a 30 letras, números, pontos ou sublinhados; sem pontos consecutivos ou no final.</string>
     <string name="challenge_rules_consent">Aceito as Regras da comunidade e usarei um perfil respeitoso, sem fingir ser outra pessoa.</string>
     <string name="challenge_read_community_rules">Ler as Regras da comunidade</string>
-    <string name="challenge_age_consent">Confirmo que tenho 18 anos ou mais. O Fud AI não acessa nem envia minha data de nascimento.</string>
+    <string name="challenge_age_consent">Confirmo que tenho 18 anos ou mais. O FlareTrack não acessa nem envia minha data de nascimento.</string>
     <string name="challenge_leave_title">Sair do desafio?</string>
     <string name="challenge_leave_message">Isso exclui seu perfil remoto do desafio e todas as pontuações semanais. Seus dados privados de alimentos, peso, treinos e Health Connect permanecem no dispositivo.</string>
     <string name="challenge_leave_confirm">Sair e excluir</string>

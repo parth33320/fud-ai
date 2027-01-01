@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Hər sütun bir həftədir. Qeyd etdiyiniz və idxal olunan məşqlər birlikdə sayılır. Hər ikisində olan məşq bir dəfə sayılır.</string>
     <string name="cardio_pace_note">Xətt nə qədər yuxarıdırsa, o qədər sürətlidir.</string>
     <string name="cardio_health_access">Məşq məsafəsi</string>
-    <string name="cardio_health_access_help">Digər tətbiqlərdəki məşqlərin məsafəsini, tempini və ya sürətini göstərir. Fud AI onu yalnız oxuyur.</string>
+    <string name="cardio_health_access_help">Digər tətbiqlərdəki məşqlərin məsafəsini, tempini və ya sürətini göstərir. FlareTrack onu yalnız oxuyur.</string>
 </resources>

@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">保存済みのキーを置き換えますか？</string>
     <string name="ai_sign_in_replace_key_message">サインインすると、保存した%1$sのキーが置き換えられます。</string>
     <string name="ai_sign_in_replace_sign_in_title">サインインを置き換えますか？</string>
-    <string name="ai_sign_in_replace_sign_in_message">キーを保存すると、Fud AIで%1$sからサインアウトします。</string>
+    <string name="ai_sign_in_replace_sign_in_message">キーを保存すると、FlareTrackで%1$sからサインアウトします。</string>
     <string name="ai_sign_in_replace">置き換える</string>
     <string name="ai_sign_in_key_left_title">サインアウトしました</string>
     <string name="ai_sign_in_key_left_message">キーはこのスマートフォンから削除されましたが、OpenRouterのアカウントには残っています。そちらで削除できます。</string>

@@ -10,7 +10,7 @@
     <string name="ai_sign_in_replace_key_title">Ganti kunci yang tersimpan?</string>
     <string name="ai_sign_in_replace_key_message">Kalau kamu masuk, kunci %1$s yang kamu simpan akan diganti.</string>
     <string name="ai_sign_in_replace_sign_in_title">Ganti akun yang sedang masuk?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Kalau kamu menyimpan kunci, kamu akan keluar dari %1$s di Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Kalau kamu menyimpan kunci, kamu akan keluar dari %1$s di FlareTrack.</string>
     <string name="ai_sign_in_replace">Ganti</string>
     <string name="ai_sign_in_key_left_title">Sudah keluar</string>
     <string name="ai_sign_in_key_left_message">Kunci sudah dihapus dari ponsel ini, tetapi masih ada di akun OpenRouter kamu. Kamu bisa menghapusnya di sana.</string>

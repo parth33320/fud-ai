@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Jeder Balken ist eine Woche. Eingetragene und importierte Trainings zählen beide. Ein Training, das in beiden steht, zählt einmal.</string>
     <string name="cardio_pace_note">Je höher die Linie, desto schneller.</string>
     <string name="cardio_health_access">Distanz der Trainings</string>
-    <string name="cardio_health_access_help">Zeigt die Distanz von Trainings aus anderen Apps mit Tempo oder Geschwindigkeit. Fud AI liest sie nur.</string>
+    <string name="cardio_health_access_help">Zeigt die Distanz von Trainings aus anderen Apps mit Tempo oder Geschwindigkeit. FlareTrack liest sie nur.</string>
 </resources>

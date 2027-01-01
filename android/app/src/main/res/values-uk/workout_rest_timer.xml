@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Таймер відпочинку</string>
-    <string name="settings_rest_timer_footer">Запускає зворотний відлік після запису підходу за сьогодні. Якщо сповіщення ввімкнено, Fud AI повідомить про кінець відпочинку, навіть коли застосунок у фоні.</string>
+    <string name="settings_rest_timer_footer">Запускає зворотний відлік після запису підходу за сьогодні. Якщо сповіщення ввімкнено, FlareTrack повідомить про кінець відпочинку, навіть коли застосунок у фоні.</string>
     <string name="workout_rest_off">Вимк.</string>
     <string name="workout_rest_label">Відпочинок</string>
     <string name="workout_rest_add_15">+15 с</string>

@@ -1,9 +1,9 @@
 <resources>
     <string name="bluetooth_scale_title">Waga Bluetooth</string>
-    <string name="bluetooth_scale_summary">Stań na wadze, gdy Fud AI jest otwarta, a Twoja waga zapisze się sama, razem z tkanką tłuszczową, jeśli waga ją mierzy.</string>
+    <string name="bluetooth_scale_summary">Stań na wadze, gdy FlareTrack jest otwarta, a Twoja waga zapisze się sama, razem z tkanką tłuszczową, jeśli waga ją mierzy.</string>
     <string name="bluetooth_scale_set_up">Skonfiguruj</string>
     <string name="bluetooth_scale_enable">Zapisuj wagę z mojej wagi</string>
-    <string name="bluetooth_scale_enable_footer">Działa, gdy Fud AI jest otwarta. Fud AI tylko nasłuchuje wagi i nigdy nie zmienia jej ustawień.</string>
+    <string name="bluetooth_scale_enable_footer">Działa, gdy FlareTrack jest otwarta. FlareTrack tylko nasłuchuje wagi i nigdy nie zmienia jej ustawień.</string>
     <string name="bluetooth_scale_my_scale">Moja waga</string>
     <string name="bluetooth_scale_find">Znajdź moją wagę</string>
     <string name="bluetooth_scale_searching">Szukanie wag…</string>
@@ -21,14 +21,14 @@
     <string name="bluetooth_scale_copied">Skopiowano</string>
     <string name="bluetooth_scale_details_footer">Uruchom wyszukiwanie, stojąc na wadze, a potem skopiuj szczegóły i wyślij je nam, abyśmy mogli ją dodać. Zawierają nazwy urządzeń Bluetooth w pobliżu.</string>
     <string name="bluetooth_scale_problem_off">Bluetooth jest wyłączony. Włącz go, aby odczytać wagę.</string>
-    <string name="bluetooth_scale_problem_unauthorized">Fud AI potrzebuje dostępu do Bluetooth, aby odczytać wagę.</string>
+    <string name="bluetooth_scale_problem_unauthorized">FlareTrack potrzebuje dostępu do Bluetooth, aby odczytać wagę.</string>
     <string name="bluetooth_scale_problem_unsupported">Na tym urządzeniu nie można używać wag Bluetooth.</string>
     <string name="bluetooth_scale_from_scale">Z wagi</string>
     <string name="bluetooth_scale_logged">Zapisano %1$s z Twojej wagi</string>
     <string name="bluetooth_scale_question">Twoja waga pokazała %1$s. Zapisać?</string>
     <string name="bluetooth_scale_ignore">Ignoruj</string>
     <string name="bluetooth_scale_intro_path">Aby to włączyć, przejdź do %1$s i wybierz swoją wagę.</string>
-    <string name="bluetooth_scale_problem_location_permission">Ta wersja Androida potrzebuje uprawnienia do lokalizacji, aby znajdować urządzenia Bluetooth. Fud AI nie korzysta z Twojej lokalizacji.</string>
+    <string name="bluetooth_scale_problem_location_permission">Ta wersja Androida potrzebuje uprawnienia do lokalizacji, aby znajdować urządzenia Bluetooth. FlareTrack nie korzysta z Twojej lokalizacji.</string>
     <string name="bluetooth_scale_problem_location_off">Lokalizacja jest wyłączona. Ta wersja Androida potrzebuje jej włączonej, aby znajdować urządzenia Bluetooth.</string>
     <string name="bluetooth_scale_body_fat_note">Tkanka tłuszczowa jest szacowana na podstawie pomiaru wagi, jeśli waga go wysyła, i może różnić się od wyniku w aplikacji wagi.</string>
     <string name="bluetooth_scale_logged_with_body_fat">Zapisano %1$s i %2$s tkanki tłuszczowej z wagi</string>

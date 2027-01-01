@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Minuteur de repos</string>
-    <string name="settings_rest_timer_footer">Lance un compte à rebours quand vous enregistrez une série aujourd’hui. Avec les notifications activées, Fud AI vous prévient de la fin du repos en arrière-plan.</string>
+    <string name="settings_rest_timer_footer">Lance un compte à rebours quand vous enregistrez une série aujourd’hui. Avec les notifications activées, FlareTrack vous prévient de la fin du repos en arrière-plan.</string>
     <string name="workout_rest_off">Désactivé</string>
     <string name="workout_rest_label">Repos</string>
     <string name="workout_rest_add_15">+15 s</string>

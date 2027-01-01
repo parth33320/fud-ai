@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">Твій Wrapped 2026</string>
-    <string name="wrapped_banner_body">Твій рік у Fud AI — історія за історією</string>
+    <string name="wrapped_banner_body">Твій рік у FlareTrack — історія за історією</string>
     <string name="wrapped_previous">Назад</string>
     <string name="wrapped_next">Далі</string>
     <string name="wrapped_save">Зберегти</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">Не вдалося зберегти зображення</string>
     <string name="wrapped_share_failed">Не вдалося поділитися зображенням</string>
     <string name="wrapped_progress">Картка %1$d з %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">Твій 2026 у Fud AI</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">Твій 2026 у FlareTrack</string>
     <string name="wrapped_intro_body">Озирнімося на твій рік</string>
     <string name="wrapped_intro_hint">Торкнися, щоб почати →</string>
     <string name="wrapped_logs_kicker">Твій рік у записах</string>
@@ -163,7 +163,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">Твій Wrapped 2026 готовий 🎉</string>
-    <string name="wrapped_notification_body">Переглянь свій рік у Fud AI: улюблені страви, серії та твою гастрономічну особистість.</string>
+    <string name="wrapped_notification_body">Переглянь свій рік у FlareTrack: улюблені страви, серії та твою гастрономічну особистість.</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">Сховати Wrapped</string>

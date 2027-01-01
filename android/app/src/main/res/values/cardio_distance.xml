@@ -28,5 +28,5 @@
     <string name="cardio_chart_note">Each bar is one week. Workouts you logged and imported ones both count. A workout that is in both counts once.</string>
     <string name="cardio_pace_note">Higher on this line is faster.</string>
     <string name="cardio_health_access">Workout Distance</string>
-    <string name="cardio_health_access_help">Shows how far workouts from other apps went, with their pace or speed. Fud AI only reads it.</string>
+    <string name="cardio_health_access_help">Shows how far workouts from other apps went, with their pace or speed. FlareTrack only reads it.</string>
 </resources>

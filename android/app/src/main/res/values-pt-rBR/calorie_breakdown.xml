@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">Medido pelo %1$s</string>
     <string name="calorie_breakdown_source_resting_profile">Pelo seu perfil, para um dia inteiro</string>
     <string name="calorie_breakdown_workouts">Treinos registrados</string>
-    <string name="calorie_breakdown_source_workouts">Estimado pelo Fud AI</string>
+    <string name="calorie_breakdown_source_workouts">Estimado pelo FlareTrack</string>
     <string name="calorie_breakdown_not_measured">Não há energia medida para este dia.</string>
     <string name="calorie_breakdown_home_note">O Início compara o que você comeu com a manutenção de um dia inteiro.</string>
     <string name="calorie_breakdown_estimates">As calorias queimadas são estimativas e podem errar bastante.</string>

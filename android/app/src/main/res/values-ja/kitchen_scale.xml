@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">安定</string>
     <string name="kitchen_scale_settling">安定するのを待っています…</string>
     <string name="kitchen_scale_lost">接続が切れました。スケールの電源を入れ直してください。</string>
-    <string name="kitchen_scale_unreadable">このスケールに接続しましたが、Fud AIは重さを読み取れません。</string>
-    <string name="kitchen_scale_not_yet">%1$sはまだFud AIに対応していません。</string>
+    <string name="kitchen_scale_unreadable">このスケールに接続しましたが、FlareTrackは重さを読み取れません。</string>
+    <string name="kitchen_scale_not_yet">%1$sはまだFlareTrackに対応していません。</string>
     <string name="kitchen_scale_other">別のスケールを使う</string>
     <string name="kitchen_scale_supported">対応しているスケール</string>
-    <string name="kitchen_scale_supported_note">Fud AIで使えるキッチンスケールは一部だけです：</string>
+    <string name="kitchen_scale_supported_note">FlareTrackで使えるキッチンスケールは一部だけです：</string>
     <string name="kitchen_scale_problem_off">Bluetoothがオフです。キッチンスケールを使うにはオンにしてください。</string>
-    <string name="kitchen_scale_problem_unauthorized">キッチンスケールを読み取るには、Fud AIにBluetoothの使用を許可してください。</string>
+    <string name="kitchen_scale_problem_unauthorized">キッチンスケールを読み取るには、FlareTrackにBluetoothの使用を許可してください。</string>
     <string name="kitchen_scale_problem_unsupported">このデバイスではBluetoothを使えません。</string>
 </resources>

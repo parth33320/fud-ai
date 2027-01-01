@@ -12,12 +12,12 @@
     <string name="kitchen_scale_steady">안정됨</string>
     <string name="kitchen_scale_settling">안정되는 중…</string>
     <string name="kitchen_scale_lost">연결이 끊겼습니다. 저울을 다시 켜세요.</string>
-    <string name="kitchen_scale_unreadable">저울이 연결되었지만 Fud AI가 무게를 읽을 수 없습니다.</string>
-    <string name="kitchen_scale_not_yet">%1$s은(는) 아직 Fud AI에서 사용할 수 없습니다.</string>
+    <string name="kitchen_scale_unreadable">저울이 연결되었지만 FlareTrack가 무게를 읽을 수 없습니다.</string>
+    <string name="kitchen_scale_not_yet">%1$s은(는) 아직 FlareTrack에서 사용할 수 없습니다.</string>
     <string name="kitchen_scale_other">다른 저울 사용</string>
     <string name="kitchen_scale_supported">지원되는 저울</string>
-    <string name="kitchen_scale_supported_note">일부 주방 저울만 Fud AI에서 사용할 수 있습니다:</string>
+    <string name="kitchen_scale_supported_note">일부 주방 저울만 FlareTrack에서 사용할 수 있습니다:</string>
     <string name="kitchen_scale_problem_off">블루투스가 꺼져 있습니다. 주방 저울을 사용하려면 켜세요.</string>
-    <string name="kitchen_scale_problem_unauthorized">주방 저울을 읽으려면 Fud AI에 블루투스 접근 권한이 필요합니다.</string>
+    <string name="kitchen_scale_problem_unauthorized">주방 저울을 읽으려면 FlareTrack에 블루투스 접근 권한이 필요합니다.</string>
     <string name="kitchen_scale_problem_unsupported">이 기기에서는 블루투스를 사용할 수 없습니다.</string>
 </resources>

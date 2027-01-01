@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Każdy słupek to jeden tydzień. Liczą się treningi zapisane i zaimportowane. Trening, który jest w obu miejscach, liczy się raz.</string>
     <string name="cardio_pace_note">Im wyżej linia, tym szybciej.</string>
     <string name="cardio_health_access">Dystans treningów</string>
-    <string name="cardio_health_access_help">Pokazuje dystans treningów z innych aplikacji oraz ich tempo lub prędkość. Fud AI tylko go odczytuje.</string>
+    <string name="cardio_health_access_help">Pokazuje dystans treningów z innych aplikacji oraz ich tempo lub prędkość. FlareTrack tylko go odczytuje.</string>
 </resources>

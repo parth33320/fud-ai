@@ -15,7 +15,7 @@
     <string name="health_import_empty">Bu aralıkta diğer uygulamalardan yeni beslenme kaydı bulunamadı. Kaynak uygulamanızın beslenme verilerini Health Connect ile paylaştığını kontrol edin. Daha önce içe aktarılan kayıtlar, günlüğünüzden kaldırılanlar dahil, atlanır.</string>
     <string name="health_import_count">%1$d yeni kayıt · %2$d kcal</string>
     <string name="health_import_unnamed">İçe aktarılan öğün</string>
-    <string name="health_import_local_only">Bunlar yerel kopyalardır. Düzenlemeler ve silmeler Fud AI\'da kalır. İçe aktarmayı tekrarlamak daha önce içe aktarılan kayıtları atlar; onları güncellemez.</string>
+    <string name="health_import_local_only">Bunlar yerel kopyalardır. Düzenlemeler ve silmeler FlareTrack\'da kalır. İçe aktarmayı tekrarlamak daha önce içe aktarılan kayıtları atlar; onları güncellemez.</string>
     <string name="health_import_done">Günlüğünüze %1$d kayıt içe aktarıldı.</string>
     <string name="health_import_close">Kapat</string>
     <string name="health_import_range_summary">İstenen tarihler: %1$s – %2$s (ilk ve son gün dahil). Cihaz tarihi: %3$s. Saat dilimi: %4$s.</string>

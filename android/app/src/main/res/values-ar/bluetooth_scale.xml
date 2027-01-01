@@ -1,9 +1,9 @@
 <resources>
     <string name="bluetooth_scale_title">ميزان بلوتوث</string>
-    <string name="bluetooth_scale_summary">قف على ميزانك وتطبيق Fud AI مفتوح، وسيُسجَّل وزنك تلقائيًا، مع دهون الجسم إن كان ميزانك يقيسها.</string>
+    <string name="bluetooth_scale_summary">قف على ميزانك وتطبيق FlareTrack مفتوح، وسيُسجَّل وزنك تلقائيًا، مع دهون الجسم إن كان ميزانك يقيسها.</string>
     <string name="bluetooth_scale_set_up">إعداد</string>
     <string name="bluetooth_scale_enable">تسجيل الوزن من ميزاني</string>
-    <string name="bluetooth_scale_enable_footer">يعمل ما دام Fud AI مفتوحًا. يكتفي Fud AI بالاستماع إلى ميزانك ولا يغيّر إعداداته أبدًا.</string>
+    <string name="bluetooth_scale_enable_footer">يعمل ما دام FlareTrack مفتوحًا. يكتفي FlareTrack بالاستماع إلى ميزانك ولا يغيّر إعداداته أبدًا.</string>
     <string name="bluetooth_scale_my_scale">ميزاني</string>
     <string name="bluetooth_scale_find">البحث عن ميزاني</string>
     <string name="bluetooth_scale_searching">جارٍ البحث عن موازين…</string>
@@ -21,14 +21,14 @@
     <string name="bluetooth_scale_copied">تم النسخ</string>
     <string name="bluetooth_scale_details_footer">ابحث وأنت واقف على ميزانك، ثم انسخ التفاصيل وأرسلها إلينا لنضيفه. تتضمن التفاصيل أسماء أجهزة البلوتوث القريبة منك.</string>
     <string name="bluetooth_scale_problem_off">البلوتوث متوقف. شغّله لقراءة ميزانك.</string>
-    <string name="bluetooth_scale_problem_unauthorized">يحتاج Fud AI إلى إذن البلوتوث لقراءة ميزانك.</string>
+    <string name="bluetooth_scale_problem_unauthorized">يحتاج FlareTrack إلى إذن البلوتوث لقراءة ميزانك.</string>
     <string name="bluetooth_scale_problem_unsupported">لا يمكن استخدام موازين البلوتوث على هذا الجهاز.</string>
     <string name="bluetooth_scale_from_scale">من الميزان</string>
     <string name="bluetooth_scale_logged">تم تسجيل %1$s من ميزانك</string>
     <string name="bluetooth_scale_question">أظهر ميزانك %1$s. هل تريد تسجيله؟</string>
     <string name="bluetooth_scale_ignore">تجاهل</string>
     <string name="bluetooth_scale_intro_path">لتشغيله، انتقل إلى %1$s واختر ميزانك.</string>
-    <string name="bluetooth_scale_problem_location_permission">يحتاج هذا الإصدار من Android إلى إذن الموقع للعثور على أجهزة البلوتوث. لا يستخدم Fud AI موقعك.</string>
+    <string name="bluetooth_scale_problem_location_permission">يحتاج هذا الإصدار من Android إلى إذن الموقع للعثور على أجهزة البلوتوث. لا يستخدم FlareTrack موقعك.</string>
     <string name="bluetooth_scale_problem_location_off">خدمة الموقع متوقفة. يحتاج هذا الإصدار من Android إلى تشغيلها للعثور على أجهزة البلوتوث.</string>
     <string name="bluetooth_scale_body_fat_note">تُقدَّر نسبة الدهون مما يقيسه الميزان إن كان يرسله، وقد تختلف عن تطبيق الميزان نفسه.</string>
     <string name="bluetooth_scale_logged_with_body_fat">تم تسجيل %1$s و%2$s دهون الجسم من ميزانك</string>

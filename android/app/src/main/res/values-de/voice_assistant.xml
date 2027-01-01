@@ -2,10 +2,10 @@
 <!-- Voice assistant: the orb, its overlay and cards, Settings → Voice Assistant,
      and the Quick Settings tile, launcher shortcut and widget. -->
 <resources>
-    <string name="voice_talk_to_fud_ai">Mit Fud AI sprechen</string>
+    <string name="voice_talk_to_fud_ai">Mit FlareTrack sprechen</string>
     <string name="voice_shortcut_short">Sprechen</string>
     <string name="voice_shortcut_disabled">Dieser Kurzbefehl ist nicht verfügbar.</string>
-    <string name="voice_widget_description">Öffnet Fud AI und startet ein Sprachgespräch mit dem Assistenten.</string>
+    <string name="voice_widget_description">Öffnet FlareTrack und startet ein Sprachgespräch mit dem Assistenten.</string>
 
     <!-- Providers -->
     <string name="voice_provider_automatic">Automatisch</string>
@@ -73,7 +73,7 @@
 
     <!-- Notices -->
     <string name="voice_action_try_again">Erneut versuchen</string>
-    <string name="voice_action_talk_again">Mit Fud AI sprechen</string>
+    <string name="voice_action_talk_again">Mit FlareTrack sprechen</string>
     <string name="voice_action_see_plans">Plus- &amp; Pro-Abos ansehen</string>
     <string name="voice_action_buy_credits">Credits kaufen</string>
     <string name="voice_action_add_key">API-Schlüssel hinzufügen</string>
@@ -81,23 +81,23 @@
     <string name="voice_action_voice_settings">Sprachassistent</string>
     <string name="voice_action_open_settings">Einstellungen öffnen</string>
     <string name="voice_notice_setup_title">Sprachassistent</string>
-    <string name="voice_notice_setup_body">Sprich, um Mahlzeiten einzutragen, Essen und Barcodes zu scannen und nach deinem Fortschritt zu fragen. Der Sprachassistent läuft mit einem Fud AI Plus- oder Pro-Abo oder mit deinem eigenen API-Schlüssel von Gemini, OpenAI, xAI oder Qwen.</string>
+    <string name="voice_notice_setup_body">Sprich, um Mahlzeiten einzutragen, Essen und Barcodes zu scannen und nach deinem Fortschritt zu fragen. Der Sprachassistent läuft mit einem FlareTrack Plus- oder Pro-Abo oder mit deinem eigenen API-Schlüssel von Gemini, OpenAI, xAI oder Qwen.</string>
     <string name="voice_notice_missing_key_title">Deinen %1$s-Schlüssel hinzufügen</string>
     <string name="voice_notice_missing_key_body">Der Sprachassistent ist auf %1$s eingestellt und benötigt deinen API-Schlüssel. Füge ihn unter KI-Modelle hinzu oder wähle in den Einstellungen des Sprachassistenten einen anderen Anbieter.</string>
-    <string name="voice_notice_subscription_title">Die Sprachfunktion von Fud AI braucht ein Plus- oder Pro-Abo</string>
-    <string name="voice_notice_subscription_body">Der von Fud AI bereitgestellte Sprachassistent ist in Plus (20 Minuten im Monat) und Pro (100 Minuten im Monat) enthalten. Du kannst auch deinen eigenen Gemini-, OpenAI-, xAI- oder Qwen-Schlüssel verwenden.</string>
+    <string name="voice_notice_subscription_title">Die Sprachfunktion von FlareTrack braucht ein Plus- oder Pro-Abo</string>
+    <string name="voice_notice_subscription_body">Der von FlareTrack bereitgestellte Sprachassistent ist in Plus (20 Minuten im Monat) und Pro (100 Minuten im Monat) enthalten. Du kannst auch deinen eigenen Gemini-, OpenAI-, xAI- oder Qwen-Schlüssel verwenden.</string>
     <string name="voice_notice_minutes_title">Deine Sprachminuten sind aufgebraucht</string>
     <string name="voice_notice_minutes_body">Die Sprachminuten deines Abos für diesen Monat sind aufgebraucht. Kauf Credits, um weiterzusprechen (4 Credits pro Minute), oder nutze deinen eigenen Schlüssel von Gemini, OpenAI, xAI oder Qwen.</string>
     <string name="voice_notice_limit_title">Gesprächslimit erreicht</string>
     <string name="voice_notice_limit_body">Dieses Gespräch hat das Limit von 15 Minuten erreicht. Starte ein neues, um weiterzumachen.</string>
     <string name="voice_notice_mic_title">Mikrofonzugriff erforderlich</string>
-    <string name="voice_notice_mic_body">Erlaube Fud AI in den Systemeinstellungen den Mikrofonzugriff, um mit dem Assistenten zu sprechen.</string>
+    <string name="voice_notice_mic_body">Erlaube FlareTrack in den Systemeinstellungen den Mikrofonzugriff, um mit dem Assistenten zu sprechen.</string>
     <string name="voice_notice_mic_busy_title">Das Mikrofon ist nicht verfügbar.</string>
     <string name="voice_notice_mic_busy_body">Möglicherweise verwendet eine andere App das Mikrofon. Schließe sie und versuche es erneut.</string>
     <string name="voice_notice_key_rejected_title">%1$s hat den Schlüssel abgelehnt</string>
     <string name="voice_notice_key_rejected_body">Prüfe unter KI-Modelle deinen %1$s-API-Schlüssel, dessen Abrechnung und den Zugriff auf Live-Sprachmodelle.</string>
     <string name="voice_notice_unauthorized_title">Dein Abo konnte nicht überprüft werden</string>
-    <string name="voice_notice_unauthorized_body">Fud AI konnte dein Abo nicht bestätigen. Tippe in Einstellungen → KI-Zugang auf „Käufe wiederherstellen“.</string>
+    <string name="voice_notice_unauthorized_body">FlareTrack konnte dein Abo nicht bestätigen. Tippe in Einstellungen → KI-Zugang auf „Käufe wiederherstellen“.</string>
     <string name="voice_notice_busy_title">Zu viele Anfragen</string>
     <string name="voice_notice_busy_body">Gerade laufen zu viele Sprachsitzungen. Versuch es in einer Minute noch einmal.</string>
     <string name="voice_notice_unavailable_title">Sprache ist gerade nicht verfügbar. Versuch es später noch einmal.</string>
@@ -118,11 +118,11 @@
     <string name="voice_settings_using">%1$s wird verwendet</string>
     <string name="voice_settings_add_key">Füge deinen %1$s-Schlüssel unter KI-Modelle hinzu</string>
     <string name="voice_settings_key_missing">Kein API-Schlüssel für %1$s gespeichert</string>
-    <string name="voice_settings_needs_plan">Die Sprachfunktion von Fud AI braucht ein Plus- oder Pro-Abo</string>
+    <string name="voice_settings_needs_plan">Die Sprachfunktion von FlareTrack braucht ein Plus- oder Pro-Abo</string>
     <string name="voice_settings_needs_setup">Schließe Plus oder Pro ab oder füge einen API-Schlüssel von Gemini, OpenAI, xAI oder Qwen hinzu</string>
-    <string name="voice_settings_automatic_footer">Automatisch nutzt den in KI-Modelle gewählten Anbieter, wenn es Gemini, OpenAI, xAI oder Qwen ist und sein Schlüssel gespeichert ist; sonst Fud AI mit einem Plus- oder Pro-Abo. Eigene Schlüssel sind die in KI-Modelle gespeicherten.</string>
+    <string name="voice_settings_automatic_footer">Automatisch nutzt den in KI-Modelle gewählten Anbieter, wenn es Gemini, OpenAI, xAI oder Qwen ist und sein Schlüssel gespeichert ist; sonst FlareTrack mit einem Plus- oder Pro-Abo. Eigene Schlüssel sind die in KI-Modelle gespeicherten.</string>
     <string name="voice_settings_auto_capture">Fotos automatisch aufnehmen</string>
-    <string name="voice_settings_auto_capture_footer">Ist die Kamera offen, macht der Assistent das Foto, sobald er das Essen sieht. Gemini, Qwen und Fud AI sehen die Kamera durchgehend, OpenAI bei jedem Sprechen, xAI und GPT-Live gar nicht.</string>
+    <string name="voice_settings_auto_capture_footer">Ist die Kamera offen, macht der Assistent das Foto, sobald er das Essen sieht. Gemini, Qwen und FlareTrack sehen die Kamera durchgehend, OpenAI bei jedem Sprechen, xAI und GPT-Live gar nicht.</string>
     <string name="voice_settings_confirm_saves">Vor dem Speichern bestätigen</string>
     <string name="voice_settings_confirm_saves_footer">Zeigt eine Karte zur Bestätigung jedes Eintrags und jeder Änderung. Wenn deaktiviert, werden Änderungen sofort gespeichert und können 8 Sekunden lang rückgängig gemacht werden.</string>
     <string name="voice_settings_save_to_coach">Gespräche im Coach speichern</string>
@@ -131,17 +131,17 @@
     <string name="voice_settings_minutes_with_credits">%1$s + %2$s aus Guthaben</string>
     <string name="voice_settings_minutes_footer">Plus enthält 20 Minuten und Pro 100 Minuten pro Monat (UTC). Danach nutzt die Sprachfunktion Credits: 1 Credit pro 15 Sekunden.</string>
     <string name="voice_settings_open_title">Schneller öffnen</string>
-    <string name="voice_settings_open_body">Tippe auf die Kugel auf der Startseite, füge die Kachel „Mit Fud AI sprechen“ zu den Schnelleinstellungen hinzu, halte das App-Symbol gedrückt und wähle „Mit Fud AI sprechen“ oder füge das Widget zum Startbildschirm hinzu. Jede Option startet sofort das Zuhören.</string>
+    <string name="voice_settings_open_body">Tippe auf die Kugel auf der Startseite, füge die Kachel „Mit FlareTrack sprechen“ zu den Schnelleinstellungen hinzu, halte das App-Symbol gedrückt und wähle „Mit FlareTrack sprechen“ oder füge das Widget zum Startbildschirm hinzu. Jede Option startet sofort das Zuhören.</string>
     <string name="voice_settings_add_tile">Kachel zu Schnelleinstellungen hinzufügen</string>
     <string name="voice_settings_add_widget">Widget zum Startbildschirm hinzufügen</string>
-    <string name="voice_settings_privacy_footer">Deine Stimme, Untertitel, die vom Assistenten gesehenen Kamerabilder und die Ergebnisse seiner Aktionen werden an deinen Anbieter gesendet (Google bei Fud AI Plus/Pro).  Der Fud AI-Server speichert Nutzungszähler und Abrechnungsbelege, aber keine Gesprächsinhalte.</string>
+    <string name="voice_settings_privacy_footer">Deine Stimme, Untertitel, die vom Assistenten gesehenen Kamerabilder und die Ergebnisse seiner Aktionen werden an deinen Anbieter gesendet (Google bei FlareTrack Plus/Pro).  Der FlareTrack-Server speichert Nutzungszähler und Abrechnungsbelege, aber keine Gesprächsinhalte.</string>
 
     <!-- Voice preview -->
     <string name="voice_preview_start">Stimme anhören</string>
     <string name="voice_preview_stop">Vorschau stoppen</string>
     <string name="voice_preview_preparing">Vorschau wird vorbereitet…</string>
-    <string name="voice_preview_sample">Hallo, ich bin dein Fud AI-Assistent. So klingt meine Stimme.</string>
+    <string name="voice_preview_sample">Hallo, ich bin dein FlareTrack-Assistent. So klingt meine Stimme.</string>
     <string name="voice_preview_failed">Diese Sprachvorschau konnte nicht abgespielt werden. Bitte versuche es erneut.</string>
     <string name="voice_preview_busy">Beende dein aktuelles Sprachgespräch, bevor du eine Stimme anhörst.</string>
-    <string name="voice_preview_usage">Spielt eine kurze Hörprobe ab, ohne dein Mikrofon zu verwenden. Verbraucht API-Guthaben oder Fud AI-Sprachminuten.</string>
+    <string name="voice_preview_usage">Spielt eine kurze Hörprobe ab, ohne dein Mikrofon zu verwenden. Verbraucht API-Guthaben oder FlareTrack-Sprachminuten.</string>
 </resources>

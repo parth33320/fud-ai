@@ -12,7 +12,7 @@
     <string name="challenge_group_name">그룹 이름</string>
     <string name="challenge_group_code">초대 코드</string>
     <string name="challenge_group_invite">초대</string>
-    <string name="challenge_group_invite_text">Fud AI에서 내 그룹 ‘%1$s’에 참여하세요:\n%2$s\n\n또는 이 코드를 입력하세요: %3$s</string>
+    <string name="challenge_group_invite_text">FlareTrack에서 내 그룹 ‘%1$s’에 참여하세요:\n%2$s\n\n또는 이 코드를 입력하세요: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="other">멤버 %1$d명</item>
     </plurals>

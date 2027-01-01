@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Substituir sua chave salva?</string>
     <string name="ai_sign_in_replace_key_message">Ao entrar, a chave do %1$s que você salvou é substituída.</string>
     <string name="ai_sign_in_replace_sign_in_title">Substituir seu login?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Ao salvar uma chave, você sai do %1$s no Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Ao salvar uma chave, você sai do %1$s no FlareTrack.</string>
     <string name="ai_sign_in_replace">Substituir</string>
     <string name="ai_sign_in_key_left_title">Você saiu</string>
     <string name="ai_sign_in_key_left_message">A chave saiu deste telefone, mas ainda existe na sua conta do OpenRouter. Você pode excluí-la lá.</string>

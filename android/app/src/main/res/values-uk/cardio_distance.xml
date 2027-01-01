@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">Кожен стовпчик — один тиждень. Враховуються і записані, і імпортовані тренування. Тренування, яке є і там, і там, рахується один раз.</string>
     <string name="cardio_pace_note">Що вище лінія, то швидше.</string>
     <string name="cardio_health_access">Відстань тренувань</string>
-    <string name="cardio_health_access_help">Показує відстань тренувань з інших застосунків, їхній темп або швидкість. Fud AI лише читає її.</string>
+    <string name="cardio_health_access_help">Показує відстань тренувань з інших застосунків, їхній темп або швидкість. FlareTrack лише читає її.</string>
 </resources>

@@ -16,7 +16,7 @@ import java.util.zip.ZipOutputStream
 
 /** The archive is not a Fud AI backup, or was written by a newer app version. */
 class CloudBackupFormatException(val needsNewerApp: Boolean) : IllegalArgumentException(
-    if (needsNewerApp) "This backup needs a newer Fud AI" else "Not a Fud AI backup"
+    if (needsNewerApp) "This backup needs a newer FlareTrack" else "Not a FlareTrack backup"
 )
 
 object CloudBackupPolicy {

@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Yadda saxlanmış açar əvəz edilsin?</string>
     <string name="ai_sign_in_replace_key_message">Daxil olmaq saxladığınız %1$s açarını əvəz edir.</string>
     <string name="ai_sign_in_replace_sign_in_title">Girişiniz əvəz edilsin?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Açarı yadda saxlasanız, Fud AI-da %1$s hesabından çıxacaqsınız.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Açarı yadda saxlasanız, FlareTrack-da %1$s hesabından çıxacaqsınız.</string>
     <string name="ai_sign_in_replace">Əvəz et</string>
     <string name="ai_sign_in_key_left_title">Çıxış edildi</string>
     <string name="ai_sign_in_key_left_message">Açar bu telefondan silindi, amma OpenRouter hesabınızda hələ qalır. Onu orada silə bilərsiniz.</string>

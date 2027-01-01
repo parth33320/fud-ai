@@ -50,7 +50,7 @@ class BluetoothScaleResourcesTest {
             }
             // The brand name is never translated.
             for (key in listOf("bluetooth_scale_summary", "bluetooth_scale_enable_footer", "bluetooth_scale_problem_unauthorized")) {
-                assertTrue("$folder $key keeps Fud AI", "Fud AI" in translated.getValue(key))
+                assertTrue("$folder $key keeps FlareTrack", "FlareTrack" in translated.getValue(key))
             }
         }
         assertEquals(listOf("%1\$s"), placeholders(english.getValue("bluetooth_scale_logged")))

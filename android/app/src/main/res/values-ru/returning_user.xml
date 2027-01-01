@@ -1,5 +1,5 @@
 <resources>
-    <string name="returning_entry">Уже пользовались Fud AI?</string>
+    <string name="returning_entry">Уже пользовались FlareTrack?</string>
     <string name="returning_title">С возвращением</string>
     <string name="returning_subtitle">Верните свои приёмы пищи, вес и тренировки или начните с чистого листа.</string>
     <string name="returning_pick_hint">Выберите один вариант или оба.</string>
@@ -7,7 +7,7 @@
     <string name="returning_drive_detail">Полная резервная копия: дневник, фото, тренировки и настройки, если вы раньше включали резервное копирование на Google Диск.</string>
     <string name="returning_drive_note">Вход нужен только для поиска вашей копии.</string>
     <string name="returning_health_title">Импорт из Health Connect</string>
-    <string name="returning_health_detail">Приёмы пищи, вес, процент жира и калории тренировок, которые Fud AI сохранил в Health Connect. Вместе с резервной копией добавится только то, чего в ней нет.</string>
+    <string name="returning_health_detail">Приёмы пищи, вес, процент жира и калории тренировок, которые FlareTrack сохранил в Health Connect. Вместе с резервной копией добавится только то, чего в ней нет.</string>
     <string name="returning_health_update">Сначала установите или обновите Health Connect из Play Store.</string>
     <string name="returning_start_fresh">Начать заново</string>
     <string name="returning_continue_setup">Продолжить настройку</string>
@@ -22,11 +22,11 @@
     <string name="returning_drive_restoring">Восстановление…</string>
     <string name="returning_drive_no_backup">Для этого аккаунта не найдено резервной копии на Google Диске.</string>
     <string name="returning_drive_unreachable">Не удалось подключиться к Google Диску. Проверьте подключение и попробуйте ещё раз.</string>
-    <string name="returning_drive_not_a_backup">Этот файл не является резервной копией Fud AI.</string>
-    <string name="returning_drive_needs_update">Эта копия создана более новой версией Fud AI. Обновите приложение и попробуйте ещё раз.</string>
+    <string name="returning_drive_not_a_backup">Этот файл не является резервной копией FlareTrack.</string>
+    <string name="returning_drive_needs_update">Эта копия создана более новой версией FlareTrack. Обновите приложение и попробуйте ещё раз.</string>
     <string name="returning_drive_setup_missing">В этой резервной копии нет завершённой настройки, поэтому давайте закончим её сейчас.</string>
     <string name="returning_health_importing">Импортируем из Health Connect…</string>
-    <string name="returning_health_nothing">В Health Connect на этом телефоне нет данных Fud AI. Если ваши приёмы пищи ещё на старом телефоне, включите там резервное копирование на Google Диск, а затем восстановите копию здесь.</string>
+    <string name="returning_health_nothing">В Health Connect на этом телефоне нет данных FlareTrack. Если ваши приёмы пищи ещё на старом телефоне, включите там резервное копирование на Google Диск, а затем восстановите копию здесь.</string>
     <string name="returning_health_nothing_new">В резервной копии уже было всё из Health Connect.</string>
     <string name="returning_health_denied">Health Connect не предоставил данные. Подключить его можно позже в настройках.</string>
     <string name="returning_health_read_failed">Не удалось прочитать все данные из Health Connect. Попробуйте ещё раз.</string>

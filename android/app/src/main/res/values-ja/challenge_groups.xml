@@ -12,7 +12,7 @@
     <string name="challenge_group_name">グループ名</string>
     <string name="challenge_group_code">招待コード</string>
     <string name="challenge_group_invite">招待</string>
-    <string name="challenge_group_invite_text">Fud AIのグループ「%1$s」に参加しませんか：\n%2$s\n\nまたは、このコードを入力してください：%3$s</string>
+    <string name="challenge_group_invite_text">FlareTrackのグループ「%1$s」に参加しませんか：\n%2$s\n\nまたは、このコードを入力してください：%3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="other">メンバー%1$d人</item>
     </plurals>

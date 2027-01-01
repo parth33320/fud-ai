@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">¿Reemplazar tu clave guardada?</string>
     <string name="ai_sign_in_replace_key_message">Al iniciar sesión se reemplaza la clave de %1$s que guardaste.</string>
     <string name="ai_sign_in_replace_sign_in_title">¿Reemplazar tu inicio de sesión?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Al guardar una clave se cierra tu sesión de %1$s en Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Al guardar una clave se cierra tu sesión de %1$s en FlareTrack.</string>
     <string name="ai_sign_in_replace">Reemplazar</string>
     <string name="ai_sign_in_key_left_title">Sesión cerrada</string>
     <string name="ai_sign_in_key_left_message">La clave ya no está en este teléfono, pero sigue existiendo en tu cuenta de OpenRouter. Puedes borrarla allí.</string>

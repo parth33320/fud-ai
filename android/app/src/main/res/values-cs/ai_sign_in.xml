@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Nahradit uložený klíč?</string>
     <string name="ai_sign_in_replace_key_message">Přihlášení nahradí tvůj uložený klíč pro %1$s.</string>
     <string name="ai_sign_in_replace_sign_in_title">Nahradit přihlášení?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Uložením klíče se ve Fud AI odhlásíš z %1$s.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Uložením klíče se ve FlareTrack odhlásíš z %1$s.</string>
     <string name="ai_sign_in_replace">Nahradit</string>
     <string name="ai_sign_in_key_left_title">Odhlášeno</string>
     <string name="ai_sign_in_key_left_message">Klíč už v tomto telefonu není, ale na tvém účtu OpenRouter stále existuje. Můžeš ho tam smazat.</string>

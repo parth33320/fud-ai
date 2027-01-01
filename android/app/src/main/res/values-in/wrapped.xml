@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">Wrapped 2026-mu</string>
-    <string name="wrapped_banner_body">Tahunmu bersama Fud AI, cerita demi cerita</string>
+    <string name="wrapped_banner_body">Tahunmu bersama FlareTrack, cerita demi cerita</string>
     <string name="wrapped_previous">Sebelumnya</string>
     <string name="wrapped_next">Berikutnya</string>
     <string name="wrapped_save">Simpan</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">Tidak bisa menyimpan gambar</string>
     <string name="wrapped_share_failed">Tidak bisa membagikan gambar</string>
     <string name="wrapped_progress">Kartu %1$d dari %2$d</string>
-    <string name="wrapped_intro_kicker">Fud AI Wrapped</string>
-    <string name="wrapped_intro_title">2026-mu di Fud AI</string>
+    <string name="wrapped_intro_kicker">FlareTrack Wrapped</string>
+    <string name="wrapped_intro_title">2026-mu di FlareTrack</string>
     <string name="wrapped_intro_body">Yuk, lihat lagi perjalananmu tahun ini</string>
     <string name="wrapped_intro_hint">Ketuk untuk mulai →</string>
     <string name="wrapped_logs_kicker">Tahunmu dalam catatan</string>
@@ -124,7 +124,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">Wrapped 2026-mu sudah siap 🎉</string>
-    <string name="wrapped_notification_body">Lihat tahunmu di Fud AI: makanan teratas, runtunan, dan kepribadian makanmu.</string>
+    <string name="wrapped_notification_body">Lihat tahunmu di FlareTrack: makanan teratas, runtunan, dan kepribadian makanmu.</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">Sembunyikan Wrapped</string>

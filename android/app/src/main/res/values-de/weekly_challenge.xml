@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Weiter</string>
     <string name="challenge_join_action">Challenge beitreten</string>
     <string name="challenge_pending_delete_title">Löschung wartet auf eine Verbindung</string>
-    <string name="challenge_pending_delete_message">Dein Challenge-Profil ist auf diesem Gerät ausgeblendet. Fud AI versucht erneut, das Remote-Profil und die Wochenergebnisse zu löschen, sobald du online bist.</string>
+    <string name="challenge_pending_delete_message">Dein Challenge-Profil ist auf diesem Gerät ausgeblendet. FlareTrack versucht erneut, das Remote-Profil und die Wochenergebnisse zu löschen, sobald du online bist.</string>
     <string name="challenge_retry_deletion">Löschung erneut versuchen</string>
     <string name="challenge_category_overall">Gesamt</string>
     <string name="challenge_rank_format">#%1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Verwende 1–30 Buchstaben, Zahlen, Punkte oder Unterstriche; keine aufeinanderfolgenden oder abschließenden Punkte.</string>
     <string name="challenge_rules_consent">Ich akzeptiere die Community-Regeln und verwende ein respektvolles Profil, das niemanden imitiert.</string>
     <string name="challenge_read_community_rules">Community-Regeln lesen</string>
-    <string name="challenge_age_consent">Ich bestätige, dass ich mindestens 18 Jahre alt bin. Fud AI greift nicht auf mein Geburtsdatum zu und lädt es nicht hoch.</string>
+    <string name="challenge_age_consent">Ich bestätige, dass ich mindestens 18 Jahre alt bin. FlareTrack greift nicht auf mein Geburtsdatum zu und lädt es nicht hoch.</string>
     <string name="challenge_leave_title">Challenge verlassen?</string>
     <string name="challenge_leave_message">Dadurch werden dein Remote-Challenge-Profil und alle Wochenergebnisse gelöscht. Deine privaten Lebensmittel-, Gewichts-, Trainings- und Health-Connect-Daten bleiben auf deinem Gerät.</string>
     <string name="challenge_leave_confirm">Verlassen und löschen</string>

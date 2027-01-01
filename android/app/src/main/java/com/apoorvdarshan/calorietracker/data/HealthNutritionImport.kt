@@ -41,10 +41,8 @@ internal fun nutritionImportCandidates(
     ownPackage: String,
     importedKeys: Set<String>
 ): List<ExternalNutrition> = records.filter {
-    it.originPackage.isNotBlank() && it.originPackage != ownPackage &&
-        it.originPackage != "com.apoorvdarshan.calorietracker" &&
-        it.originPackage != "com.apoorvdarshan.calorietracker.debug" &&
-        it.originPackage != "com.apoorvdarshan.calorietracker.debug2" &&
+    it.originPackage.isNotBlank() &&
+        !com.apoorvdarshan.calorietracker.services.health.isFudAiHealthOrigin(it.originPackage, ownPackage) &&
         it.recordId.isNotBlank() && healthImportKey(it) !in importedKeys
 }.distinctBy(::healthImportKey)
 

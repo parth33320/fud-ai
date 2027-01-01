@@ -1,5 +1,5 @@
 <resources>
-    <string name="returning_entry">पहले Fud AI इस्तेमाल किया है?</string>
+    <string name="returning_entry">पहले FlareTrack इस्तेमाल किया है?</string>
     <string name="returning_title">फिर से स्वागत है</string>
     <string name="returning_subtitle">अपने भोजन, वज़न और वर्कआउट वापस लाएँ, या नए सिरे से शुरू करें।</string>
     <string name="returning_pick_hint">एक या दोनों चुनें।</string>
@@ -7,7 +7,7 @@
     <string name="returning_drive_detail">आपका पूरा बैकअप: डायरी, फ़ोटो, वर्कआउट और सेटिंग्स, अगर आपने पहले Drive बैकअप चालू किया था।</string>
     <string name="returning_drive_note">साइन-इन केवल आपका बैकअप ढूँढने के लिए है।</string>
     <string name="returning_health_title">Health Connect से इंपोर्ट करें</string>
-    <string name="returning_health_detail">भोजन, वज़न, बॉडी फ़ैट और वर्कआउट कैलोरी, जो Fud AI ने Health Connect में सेव की थीं। बैकअप के साथ चुनने पर सिर्फ़ वही जोड़ा जाता है जो बैकअप में नहीं है।</string>
+    <string name="returning_health_detail">भोजन, वज़न, बॉडी फ़ैट और वर्कआउट कैलोरी, जो FlareTrack ने Health Connect में सेव की थीं। बैकअप के साथ चुनने पर सिर्फ़ वही जोड़ा जाता है जो बैकअप में नहीं है।</string>
     <string name="returning_health_update">पहले Play Store से Health Connect इंस्टॉल या अपडेट करें।</string>
     <string name="returning_start_fresh">नए सिरे से शुरू करें</string>
     <string name="returning_continue_setup">सेटअप जारी रखें</string>
@@ -22,11 +22,11 @@
     <string name="returning_drive_restoring">पुनर्स्थापित किया जा रहा है…</string>
     <string name="returning_drive_no_backup">इस खाते के लिए कोई Google Drive बैकअप नहीं मिला।</string>
     <string name="returning_drive_unreachable">Google Drive तक नहीं पहुँच सके। अपना कनेक्शन जाँचें और फिर से कोशिश करें।</string>
-    <string name="returning_drive_not_a_backup">यह फ़ाइल Fud AI बैकअप नहीं है।</string>
-    <string name="returning_drive_needs_update">यह बैकअप Fud AI के नए वर्शन का है। ऐप अपडेट करें, फिर दोबारा कोशिश करें।</string>
+    <string name="returning_drive_not_a_backup">यह फ़ाइल FlareTrack बैकअप नहीं है।</string>
+    <string name="returning_drive_needs_update">यह बैकअप FlareTrack के नए वर्शन का है। ऐप अपडेट करें, फिर दोबारा कोशिश करें।</string>
     <string name="returning_drive_setup_missing">इस बैकअप में पूरा सेटअप नहीं है, इसलिए चलिए इसे अभी पूरा करते हैं।</string>
     <string name="returning_health_importing">Health Connect से इंपोर्ट किया जा रहा है…</string>
-    <string name="returning_health_nothing">इस फ़ोन के Health Connect में Fud AI का कुछ नहीं है। अगर आपके मील अब भी पुराने फ़ोन पर हैं, तो वहाँ Google Drive बैकअप चालू करें, फिर उसे यहाँ रीस्टोर करें।</string>
+    <string name="returning_health_nothing">इस फ़ोन के Health Connect में FlareTrack का कुछ नहीं है। अगर आपके मील अब भी पुराने फ़ोन पर हैं, तो वहाँ Google Drive बैकअप चालू करें, फिर उसे यहाँ रीस्टोर करें।</string>
     <string name="returning_health_nothing_new">आपके बैकअप में Health Connect की हर चीज़ पहले से थी।</string>
     <string name="returning_health_denied">Health Connect ने कोई डेटा साझा नहीं किया। आप इसे बाद में सेटिंग्स में कनेक्ट कर सकते हैं।</string>
     <string name="returning_health_read_failed">Health Connect से सारा डेटा नहीं पढ़ा जा सका। फिर से कोशिश करें।</string>

@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Gespeicherten Schlüssel ersetzen?</string>
     <string name="ai_sign_in_replace_key_message">Die Anmeldung ersetzt deinen gespeicherten Schlüssel für %1$s.</string>
     <string name="ai_sign_in_replace_sign_in_title">Anmeldung ersetzen?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Wenn du einen Schlüssel speicherst, wirst du in Fud AI von %1$s abgemeldet.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Wenn du einen Schlüssel speicherst, wirst du in FlareTrack von %1$s abgemeldet.</string>
     <string name="ai_sign_in_replace">Ersetzen</string>
     <string name="ai_sign_in_key_left_title">Abgemeldet</string>
     <string name="ai_sign_in_key_left_message">Der Schlüssel ist von diesem Handy gelöscht, besteht aber noch in deinem OpenRouter-Konto. Dort kannst du ihn löschen.</string>

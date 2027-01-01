@@ -2,7 +2,7 @@
 <!-- Fud AI Wrapped 2026 (shared/wrapped/README.md): the year-in-review stories and the pop-ups after them. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wrapped_banner_title">你的 2026 年度回顾</string>
-    <string name="wrapped_banner_body">一张张卡片，回顾你在 Fud AI 的一年</string>
+    <string name="wrapped_banner_body">一张张卡片，回顾你在 FlareTrack 的一年</string>
     <string name="wrapped_previous">上一张</string>
     <string name="wrapped_next">下一张</string>
     <string name="wrapped_save">保存</string>
@@ -12,8 +12,8 @@
     <string name="wrapped_save_failed">图片保存失败</string>
     <string name="wrapped_share_failed">图片分享失败</string>
     <string name="wrapped_progress">第 %1$d 张，共 %2$d 张</string>
-    <string name="wrapped_intro_kicker">Fud AI 年度回顾</string>
-    <string name="wrapped_intro_title">你在 Fud AI 的 2026</string>
+    <string name="wrapped_intro_kicker">FlareTrack 年度回顾</string>
+    <string name="wrapped_intro_title">你在 FlareTrack 的 2026</string>
     <string name="wrapped_intro_body">一起回顾你的这一年吧</string>
     <string name="wrapped_intro_hint">轻点开始 →</string>
     <string name="wrapped_logs_kicker">你的年度记录</string>
@@ -124,7 +124,7 @@
 
     <!-- "Your Wrapped is ready" notification -->
     <string name="wrapped_notification_title">你的 2026 年度回顾已就绪 🎉</string>
-    <string name="wrapped_notification_body">在 Fud AI 回顾你的一年：最常吃的食物、连续记录和你的饮食人格。</string>
+    <string name="wrapped_notification_body">在 FlareTrack 回顾你的一年：最常吃的食物、连续记录和你的饮食人格。</string>
 
     <!-- Hiding Wrapped -->
     <string name="wrapped_hide_action">隐藏年度回顾</string>

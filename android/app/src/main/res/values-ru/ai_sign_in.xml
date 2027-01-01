@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">Заменить сохранённый ключ?</string>
     <string name="ai_sign_in_replace_key_message">Вход заменит сохранённый ключ %1$s.</string>
     <string name="ai_sign_in_replace_sign_in_title">Заменить вход?</string>
-    <string name="ai_sign_in_replace_sign_in_message">Если сохранить ключ, вы выйдете из %1$s в Fud AI.</string>
+    <string name="ai_sign_in_replace_sign_in_message">Если сохранить ключ, вы выйдете из %1$s в FlareTrack.</string>
     <string name="ai_sign_in_replace">Заменить</string>
     <string name="ai_sign_in_key_left_title">Вы вышли</string>
     <string name="ai_sign_in_key_left_message">Ключ удалён с этого телефона, но всё ещё есть в вашем аккаунте OpenRouter. Его можно удалить там.</string>

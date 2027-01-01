@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">Cronometru de pauză</string>
-    <string name="settings_rest_timer_footer">Pornește o numărătoare inversă după ce înregistrezi o serie azi. Cu notificările activate, Fud AI te anunță când pauza se termină în fundal.</string>
+    <string name="settings_rest_timer_footer">Pornește o numărătoare inversă după ce înregistrezi o serie azi. Cu notificările activate, FlareTrack te anunță când pauza se termină în fundal.</string>
     <string name="workout_rest_off">Dezactivat</string>
     <string name="workout_rest_label">Pauză</string>
     <string name="workout_rest_add_15">+15 s</string>

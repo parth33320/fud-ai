@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">%1$s tarafından ölçüldü</string>
     <string name="calorie_breakdown_source_resting_profile">Profiline göre, tam gün için</string>
     <string name="calorie_breakdown_workouts">Kaydedilen antrenmanlar</string>
-    <string name="calorie_breakdown_source_workouts">Fud AI tahmini</string>
+    <string name="calorie_breakdown_source_workouts">FlareTrack tahmini</string>
     <string name="calorie_breakdown_not_measured">Bu gün için ölçülen enerji yok.</string>
     <string name="calorie_breakdown_home_note">Ana Sayfa yediklerini tam günlük koruma kalorisiyle karşılaştırır.</string>
     <string name="calorie_breakdown_estimates">Yakılan kaloriler tahmindir ve epey yanılabilir.</string>

@@ -15,7 +15,7 @@
     <string name="health_import_empty">У цьому діапазоні не знайдено нових записів про харчування з інших застосунків. Переконайтеся, що застосунок-джерело передає дані про харчування в Health Connect. Раніше імпортовані записи пропускаються, зокрема видалені зі щоденника.</string>
     <string name="health_import_count">Нових записів: %1$d · %2$d ккал</string>
     <string name="health_import_unnamed">Імпортований прийом їжі</string>
-    <string name="health_import_local_only">Це локальні копії. Зміни та видалення залишаються у Fud AI. Повторний імпорт пропускає раніше імпортовані записи й не оновлює їх.</string>
+    <string name="health_import_local_only">Це локальні копії. Зміни та видалення залишаються у FlareTrack. Повторний імпорт пропускає раніше імпортовані записи й не оновлює їх.</string>
     <string name="health_import_done">Імпортовано записів до щоденника: %1$d.</string>
     <string name="health_import_close">Закрити</string>
     <string name="health_import_range_summary">Запитані дати: з %1$s по %2$s включно. Дата на пристрої: %3$s. Часовий пояс: %4$s.</string>

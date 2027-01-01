@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_rest_timer">休憩タイマー</string>
-    <string name="settings_rest_timer_footer">今日のセットを記録するとカウントダウンが始まります。通知がオンなら、アプリがバックグラウンドにあっても休憩の終了をFud AIがお知らせします。</string>
+    <string name="settings_rest_timer_footer">今日のセットを記録するとカウントダウンが始まります。通知がオンなら、アプリがバックグラウンドにあっても休憩の終了をFlareTrackがお知らせします。</string>
     <string name="workout_rest_off">オフ</string>
     <string name="workout_rest_label">休憩</string>
     <string name="workout_rest_add_15">+15秒</string>

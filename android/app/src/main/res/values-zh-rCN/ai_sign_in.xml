@@ -9,7 +9,7 @@
     <string name="ai_sign_in_replace_key_title">替换已保存的密钥？</string>
     <string name="ai_sign_in_replace_key_message">登录后将替换你保存的 %1$s 密钥。</string>
     <string name="ai_sign_in_replace_sign_in_title">替换当前登录？</string>
-    <string name="ai_sign_in_replace_sign_in_message">保存密钥后，你将在 Fud AI 中退出 %1$s。</string>
+    <string name="ai_sign_in_replace_sign_in_message">保存密钥后，你将在 FlareTrack 中退出 %1$s。</string>
     <string name="ai_sign_in_replace">替换</string>
     <string name="ai_sign_in_key_left_title">已退出登录</string>
     <string name="ai_sign_in_key_left_message">密钥已从这部手机移除，但仍保留在你的 OpenRouter 账户中。你可以在那里删除它。</string>

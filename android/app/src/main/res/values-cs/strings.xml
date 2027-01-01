@@ -1,20 +1,20 @@
 <resources>
     <!-- Widgets -->
-    <string name="app_name">Fud AI</string>
-    <string name="widget_calorie_label">Fud AI Kalorie</string>
+    <string name="app_name">FlareTrack</string>
+    <string name="widget_calorie_label">FlareTrack Kalorie</string>
     <string name="widget_calorie_description">Přehled dnešních kalorií a maker na první pohled.</string>
-    <string name="widget_protein_label">Fud AI Bílkoviny</string>
+    <string name="widget_protein_label">FlareTrack Bílkoviny</string>
     <string name="widget_protein_description">Přehled dnešního příjmu bílkovin na první pohled.</string>
-    <string name="widget_water_label">Fud AI Voda</string>
+    <string name="widget_water_label">FlareTrack Voda</string>
     <string name="widget_water_description">Přehled dnešního pitného režimu na první pohled.</string>
     <string name="widget_nutrients_label">Živiny</string>
     <string name="widget_nutrients_description">Až 8 živin podle tvého výběru v seznamu.</string>
     <string name="widget_log_food_label">Zapsat jídlo</string>
-    <string name="widget_log_food_description">Klepnutím otevřeš Fud AI rovnou ve zvoleném způsobu zápisu.</string>
+    <string name="widget_log_food_description">Klepnutím otevřeš FlareTrack rovnou ve zvoleném způsobu zápisu.</string>
     <string name="widget_log_food_choose">Vyber, který způsob zápisu se otevře po klepnutí na widget.</string>
-    <string name="widget_water_disabled">Zapni sledování vody ve Fud AI</string>
+    <string name="widget_water_disabled">Zapni sledování vody ve FlareTrack</string>
     <string name="widget_open_to_refresh">Otevři aplikaci pro obnovení</string>
-    <string name="widget_refresh_needed_description">Widget Fud AI potřebuje obnovit. Otevři Fud AI.</string>
+    <string name="widget_refresh_needed_description">Widget FlareTrack potřebuje obnovit. Otevři FlareTrack.</string>
     <string name="widget_today">Dnes</string>
     <string name="widget_protein">Bílkoviny</string>
     <string name="widget_calories">Kalorie</string>
@@ -45,7 +45,7 @@
     <string name="kcal_value_format">%1$,d kcal</string>
     <string name="widget_g_left_format">zbývá %1$d g</string>
     <string name="widget_left_format">zbývá %1$s</string>
-    <string name="widget_enable_in_app">Zapni ve Fud AI</string>
+    <string name="widget_enable_in_app">Zapni ve FlareTrack</string>
     <string name="widget_kcal">kcal</string>
     <string name="widget_protein_g">bílkoviny g</string>
     <string name="widget_value_unit_format">%1$d%2$s / %3$d%4$s</string>
@@ -112,10 +112,10 @@
     <string name="usda_fooddata_central">USDA FoodData Central</string>
     <string name="usda_fdc_api_key_placeholder">API klíč (volitelné)</string>
     <string name="usda_fdc_get_key">Získat bezplatný API klíč</string>
-    <string name="usda_fdc_settings_footer">Když Open Food Facts ani tvoje uložené štítky nemají pro naskenovaný čárový kód nutriční hodnoty, Fud AI ho vyhledá v USDA FoodData Central (převážně produkty z USA) s tvým vlastním bezplatným klíčem. Odesílá se jen čárový kód a bez klíče se neodesílá nic.</string>
+    <string name="usda_fdc_settings_footer">Když Open Food Facts ani tvoje uložené štítky nemají pro naskenovaný čárový kód nutriční hodnoty, FlareTrack ho vyhledá v USDA FoodData Central (převážně produkty z USA) s tvým vlastním bezplatným klíčem. Odesílá se jen čárový kód a bez klíče se neodesílá nic.</string>
     <string name="usda_reference_values_title">Referenční hodnoty USDA</string>
     <string name="usda_reference_values_toggle">Používat hodnoty USDA pro odhady AI</string>
-    <string name="usda_reference_values_footer">Když AI pojmenuje odpovídající obecnou potravinu, Fud AI nahradí její odhad kalorií a maker hodnotami z USDA FoodData Central vypočítanými z odhadnuté hmotnosti. Data jsou uložená v aplikaci, takže se neodesílá nic navíc a není potřeba žádný klíč. Hmotnosti porcí zůstávají odhadem.</string>
+    <string name="usda_reference_values_footer">Když AI pojmenuje odpovídající obecnou potravinu, FlareTrack nahradí její odhad kalorií a maker hodnotami z USDA FoodData Central vypočítanými z odhadnuté hmotnosti. Data jsou uložená v aplikaci, takže se neodesílá nic navíc a není potřeba žádný klíč. Hmotnosti porcí zůstávají odhadem.</string>
     <string name="usda_reference_mark_description">Hodnoty z USDA FoodData Central</string>
     <string name="usda_reference_ingredients_caption">Značka USDA označuje ingredience, jejichž kalorie a makra pocházejí z USDA FoodData Central pro odhadnutou hmotnost.</string>
     <string name="usda_reference_single_food_caption">Nutriční hodnoty z USDA FoodData Central: %1$s</string>
@@ -263,7 +263,7 @@
 
     <!-- Onboarding -->
     <string name="onboarding_back">Zpět</string>
-    <string name="onboarding_logo_description">Logo Fud AI</string>
+    <string name="onboarding_logo_description">Logo FlareTrack</string>
     <string name="onboarding_welcome_line1">Jez chytře,</string>
     <string name="onboarding_welcome_line2">žij lépe</string>
     <string name="onboarding_welcome_subtitle">Vyfoť, zapisuj a měj se líp.\nTvoje výživa, jednoduše.</string>
@@ -338,7 +338,7 @@
     <string name="onboarding_health_connect">Propojit</string>
 
     <string name="onboarding_ai_choice_title">Nastav si svou AI</string>
-    <string name="onboarding_ai_choice_subtitle">Vyber, jak chceš ve Fud AI používat AI. Aplikace zůstane v obou případech zdarma.</string>
+    <string name="onboarding_ai_choice_subtitle">Vyber, jak chceš ve FlareTrack používat AI. Aplikace zůstane v obou případech zdarma.</string>
     <string name="onboarding_ai_byok_subtitle">Přidej klíč svého AI poskytovatele — podporujeme Gemini, OpenAI, Groq a další.</string>
     <string name="onboarding_ai_byok_card_title">Použij vlastní klíč</string>
     <string name="onboarding_ai_byok_card_subtitle">Navždy zdarma — neomezeně na tvém klíči. Gemini, OpenAI, Groq a další.</string>
@@ -666,7 +666,7 @@
         <item quantity="other">%1$d vypočtených výdejů · klepnutím zobrazíš nebo smažeš</item>
     </plurals>
     <string name="progress_workout_delete_title">Smazat výdej z tréninku?</string>
-    <string name="progress_workout_delete_message">Tím odstraníš vypočtený výdej z Fud AI i z Health Connect. Plán v deníku tréninků zůstane uložený.</string>
+    <string name="progress_workout_delete_message">Tím odstraníš vypočtený výdej z FlareTrack i z Health Connect. Plán v deníku tréninků zůstane uložený.</string>
     <plurals name="progress_history_count_format">
         <item quantity="one">%1$d záznam · klepnutím zobrazíš nebo smažeš</item>
         <item quantity="few">%1$d záznamy · klepnutím zobrazíš nebo smažeš</item>
@@ -689,7 +689,7 @@
     <string name="progress_steps_no_range">V tomto období nejsou žádná data o krocích</string>
     <string name="progress_steps_footnote">Denní součty kroků z Health Connect.</string>
     <string name="progress_steps_weekly_note">Sloupce ukazují průměrný denní počet kroků za každý týden.</string>
-    <string name="progress_steps_history_note">Health Connect sdílí kroky jen zhruba od 30 dnů před připojením Fud AI, takže starší dny mohou chybět.</string>
+    <string name="progress_steps_history_note">Health Connect sdílí kroky jen zhruba od 30 dnů před připojením FlareTrack, takže starší dny mohou chybět.</string>
     <string name="progress_steps_chart_description">Graf kroků od %1$s do %2$s. Celkem %3$s kroků; nejlepší den %4$s kroků.</string>
     <string name="progress_include_today">Zahrnout dnešek</string>
     <string name="progress_include_today_caption">Graf kalorií a průměry živin</string>
@@ -817,7 +817,7 @@
     <string name="settings_maintenance_from_logs">Podle tvých záznamů</string>
     <string name="settings_maintenance_starting">Počáteční odhad</string>
     <string name="settings_activity_count_all">Počítej veškerý pohyb, nejen kroky.</string>
-    <string name="settings_trains_outside_app">Cvičím mimo Fud AI</string>
+    <string name="settings_trains_outside_app">Cvičím mimo FlareTrack</string>
     <string name="optional_calorie_range">Volitelné rozmezí kalorií</string>
     <string name="calorie_floor">Minimum kalorií (%1$s)</string>
     <string name="calorie_ceiling">Maximum kalorií (%1$s)</string>
@@ -919,7 +919,7 @@
     <string name="settings_water_quick_add_footer">Zobrazuje se v nabídce + pro zapsání vody jedním klepnutím.</string>
     <string name="settings_notif_water_reminder">Připomenutí pití</string>
     <string name="settings_battery_opt">Optimalizace baterie</string>
-    <string name="settings_battery_opt_value">Přidat Fud AI mezi výjimky</string>
+    <string name="settings_battery_opt_value">Přidat FlareTrack mezi výjimky</string>
 
     <string name="settings_ai_provider">Poskytovatel</string>
     <string name="settings_ai_model">Model</string>
@@ -987,7 +987,7 @@
     <string name="settings_rebalance_blocked_title">Nelze dorovnat</string>
     <string name="settings_rebalance_blocked_message">Kalorie jsou zamčené a obě zbylá makra také, takže změnu nemá co vyrovnat. Odemkni kalorie nebo jiné makro a zkus to znovu.</string>
     <string name="settings_adaptive_locks_title">Adaptivní cíle jsou zapnuté</string>
-    <string name="settings_adaptive_locks_message">Pokud chceš zamykat nebo nastavovat vlastní kalorie a makra, vypni Adaptivní cíle. Dokud jsou zapnuté, Fud AI je každý týden přepočítává za tebe.</string>
+    <string name="settings_adaptive_locks_message">Pokud chceš zamykat nebo nastavovat vlastní kalorie a makra, vypni Adaptivní cíle. Dokud jsou zapnuté, FlareTrack je každý týden přepočítává za tebe.</string>
     <string name="settings_recalc_title">Přepočítat cíle?</string>
     <string name="settings_recalc_message">Vrátí kalorie a makra na výchozí hodnoty ze vzorce podle tvé výšky/váhy/aktivity/cíle. Připnutá makra se zruší.</string>
     <string name="settings_recalc_confirm">Přepočítat</string>
@@ -996,14 +996,14 @@
     <string name="settings_invalid_goal_gain">Cíl Přibrat vyžaduje cílovou váhu vyšší, než je ta současná.</string>
     <string name="settings_permission_title">Je potřeba oprávnění</string>
 
-    <string name="settings_notifications_denied">Oprávnění k oznámením bylo zamítnuto. Zapni ho v Nastavení systému → Aplikace → Fud AI → Oznámení, ať ti chodí připomenutí.</string>
+    <string name="settings_notifications_denied">Oprávnění k oznámením bylo zamítnuto. Zapni ho v Nastavení systému → Aplikace → FlareTrack → Oznámení, ať ti chodí připomenutí.</string>
 
     <!-- Notification copy -->
     <string name="notif_weight_log_title">Čas na vážení</string>
     <string name="notif_weight_log_text">Zapiš dnešní váhu, aby graf pokroku zůstal přesný.</string>
     <string name="notif_body_fat_log_title">Kontrola tělesného tuku</string>
     <string name="notif_body_fat_log_text">Zapiš dnešní podíl tělesného tuku a sleduj vývoj složení těla.</string>
-    <string name="settings_health_denied">Health Connect nepovolil přístup. Otevři Health Connect a povol datové typy, které má Fud AI synchronizovat. Cíle podle spálené energie vyžadují Aktivní i Celkové kalorie.</string>
+    <string name="settings_health_denied">Health Connect nepovolil přístup. Otevři Health Connect a povol datové typy, které má FlareTrack synchronizovat. Cíle podle spálené energie vyžadují Aktivní i Celkové kalorie.</string>
     <string name="settings_health_unavailable">Nainstaluj nebo aktualizuj Health Connect z Google Play a pak přepínač zapni znovu.</string>
 
     <!-- Settings sheets / pickers -->
@@ -1113,7 +1113,7 @@
     <string name="notif_summary_title">Dnešní souhrn je připraven</string>
     <string name="notif_summary_text">Klepni a podívej se, jak dnes vyšla makra.</string>
 
-    <string name="widget_all_metrics_label">Fud AI Dnes</string>
+    <string name="widget_all_metrics_label">FlareTrack Dnes</string>
     <string name="widget_all_metrics_description">Dnešní kalorie, bílkoviny, sacharidy a tuky v jednom widgetu.</string>
 
     <!-- Workouts tab (exercise library ported from Delts) -->
@@ -1133,14 +1133,14 @@
     <string name="workout_mine_empty_subtitle">Cviky, které vytvoříš, se zobrazí zde.</string>
     <string name="workout_exercise_take_photo">Pořídit fotku</string>
     <string name="workout_exercise_camera_denied_title">Je potřeba přístup k fotoaparátu</string>
-    <string name="workout_exercise_camera_denied_message">Pokud chceš fotit cviky, povol aplikaci Fud AI přístup k fotoaparátu v nastavení systému.</string>
+    <string name="workout_exercise_camera_denied_message">Pokud chceš fotit cviky, povol aplikaci FlareTrack přístup k fotoaparátu v nastavení systému.</string>
     <string name="workout_exercise_ai_fill">Vyplnit pomocí AI</string>
     <string name="workout_exercise_ai_fill_hint">Funkce Vyplnit pomocí AI odešle tuto fotku tvému poskytovateli AI. Před uložením navržené údaje zkontroluj.</string>
     <string name="filter_all_count">Vše %d</string>
     <string name="hide_details">Skrýt detaily</string>
     <string name="instructions">Provedení</string>
     <string name="watch_on_youtube">Sledovat na YouTube</string>
-    <string name="watch_on_youtube_hint">Otevře vyhledávání na YouTube — nejde o oficiální video Fud AI</string>
+    <string name="watch_on_youtube_hint">Otevře vyhledávání na YouTube — nejde o oficiální video FlareTrack</string>
     <string name="label_category">Kategorie</string>
     <string name="label_equipment">Vybavení</string>
     <string name="label_force">Síla</string>
@@ -1189,15 +1189,15 @@
     <string name="cloud_backup_now">Zálohovat nyní</string>
     <string name="cloud_backup_restore_now">Obnovit nyní</string>
     <string name="cloud_backup_delete">Smazat zálohu v cloudu</string>
-    <string name="cloud_backup_delete_message">Odstraní soubor Fud AI z tvého Disku Google. Tento telefon zůstane beze změny.</string>
+    <string name="cloud_backup_delete_message">Odstraní soubor FlareTrack z tvého Disku Google. Tento telefon zůstane beze změny.</string>
     <string name="cloud_backup_last">Poslední záloha: %1$s</string>
     <string name="cloud_backup_signed_in">Přihlášený účet: %1$s</string>
     <string name="cloud_backup_sign_out">Odhlásit se</string>
     <string name="cloud_backup_switch_account">Přepnout účet Google</string>
     <string name="cloud_backup_turn_on">Zapnout</string>
     <string name="cloud_backup_sign_in_failed">Přihlášení přes Google se nedokončilo. Zkus to znovu.</string>
-    <string name="cloud_backup_error_not_backup">Toto není záloha Fud AI.</string>
-    <string name="cloud_backup_error_needs_newer_app">Tato záloha vyžaduje novější verzi Fud AI.</string>
+    <string name="cloud_backup_error_not_backup">Toto není záloha FlareTrack.</string>
+    <string name="cloud_backup_error_needs_newer_app">Tato záloha vyžaduje novější verzi FlareTrack.</string>
     <string name="cloud_backup_error_no_backup">Na Disku Google nebyla nalezena žádná záloha.</string>
     <string name="cloud_backup_error_sign_in_required">Nejdřív se přihlas k Disku Google.</string>
     <string name="cloud_backup_error_no_token">Google nevrátil přístupový token.</string>
@@ -1260,7 +1260,7 @@
     <string name="cd_open_camera">Otevřít fotoaparát</string>
     <string name="cd_close_camera">Zavřít fotoaparát</string>
     <string name="cd_save_photo">Uložit fotku</string>
-    <string name="gallery_folder_name">Fud AI</string>
+    <string name="gallery_folder_name">FlareTrack</string>
     <string name="photo_saved_to_gallery">Fotka uložena</string>
     <string name="photo_save_failed">Fotku nelze uložit</string>
     <string name="photo_save_permission_denied">Přístup k fotkám zamítnut</string>
@@ -1358,7 +1358,7 @@
     <string name="settings_pace_gain_format">%1$s/týden přírůstek</string>
     <string name="vm_health_connect_needed">Je potřeba Health Connect</string>
     <string name="vm_not_enough_energy">Málo dat o energii</string>
-    <string name="vm_adaptive_on_message">Adaptivní cíle jsou zapnuté. Fud AI provede kontrolu jednou týdně, jakmile bude dost dat o jídle a váze.</string>
+    <string name="vm_adaptive_on_message">Adaptivní cíle jsou zapnuté. FlareTrack provede kontrolu jednou týdně, jakmile bude dost dat o jídle a váze.</string>
     <string name="vm_goals_updated_format">Aktualizováno na %1$s.</string>
     <string name="vm_goals_recalculated">Cíle přepočítány</string>
     <plurals name="import_add_meals_title">
@@ -1401,11 +1401,11 @@
     <string name="notif_channel_body_fat">Připomenutí tělesného tuku</string>
     <string name="notif_channel_body_fat_desc">Denní připomenutí zápisu tělesného tuku.</string>
     <string name="notif_channel_updates">Aktualizace aplikace</string>
-    <string name="notif_channel_updates_desc">Na Google Play je nová verze Fud AI.</string>
+    <string name="notif_channel_updates_desc">Na Google Play je nová verze FlareTrack.</string>
     <string name="notif_channel_water">Připomenutí pití</string>
     <string name="notif_channel_water_desc">Denní připomenutí, ať se napiješ a zapíšeš vodu.</string>
     <string name="notif_water_title">Čas se napít</string>
-    <string name="notif_water_text">Napij se vody a zapiš ji do Fud AI.</string>
+    <string name="notif_water_text">Napij se vody a zapiš ji do FlareTrack.</string>
     <string name="water">Voda</string>
     <string name="water_log_title">Zapsat vodu</string>
     <string name="water_how_much">Kolik vody?</string>
@@ -1417,9 +1417,9 @@
     <string name="water_progress">%1$d / %2$d ml</string>
     <string name="unit_ml">ml</string>
     <string name="notif_update_title">Aktualizace k dispozici</string>
-    <string name="notif_update_text">Nová verze Fud AI je připravena. Klepni pro aktualizaci.</string>
+    <string name="notif_update_text">Nová verze FlareTrack je připravena. Klepni pro aktualizaci.</string>
     <string name="notif_channel_announcements">Oznámení</string>
-    <string name="notif_channel_announcements_desc">Občasné jednorázové novinky od Fud AI, například spuštění na Product Huntu.</string>
+    <string name="notif_channel_announcements_desc">Občasné jednorázové novinky od FlareTrack, například spuštění na Product Huntu.</string>
     <string name="notif_product_hunt_title">Fud AI je teď na Product Huntu 🚀</string>
     <string name="notif_product_hunt_text">Právě jsme spustili! Klepni, zahlasuj a pomoz dalším lidem najít Fud AI.</string>
     <string name="post_update_product_hunt_title">Fud AI je na Product Huntu</string>
@@ -1428,9 +1428,9 @@
     <string name="post_update_meet_dev_title">Seznam se s vývojářem</string>
     <string name="post_update_meet_dev_greeting">Ahoj, já jsem Apoorv 👋</string>
     <string name="post_update_meet_dev_body">Fud AI stavím sám a otevřeně. Přijď pozdravit, podělit se o zpětnou vazbu nebo jen sledovat dění — opravdu to pomáhá.</string>
-    <string name="post_update_outside_workouts_title">Cvičíš mimo Fud AI?</string>
+    <string name="post_update_outside_workouts_title">Cvičíš mimo FlareTrack?</string>
     <string name="settings_not_medical_title">Nejde o lékařské doporučení</string>
-    <string name="settings_not_medical_body" formatted="false">Fud AI je odhadovací nástroj, ne klinický přístroj. Predikční rovnice mají přirozenou chybu (u BMR typicky ±10 %). Před zásadními změnami stravy se poraď s nutričním terapeutem, lékařem nebo sportovním lékařem — zvlášť pokud máš zdravotní potíže, čekáš dítě nebo kojíš, je ti méně než 18, nebo řešíš poruchu příjmu potravy.</string>
+    <string name="settings_not_medical_body" formatted="false">FlareTrack je odhadovací nástroj, ne klinický přístroj. Predikční rovnice mají přirozenou chybu (u BMR typicky ±10 %). Před zásadními změnami stravy se poraď s nutričním terapeutem, lékařem nebo sportovním lékařem — zvlášť pokud máš zdravotní potíže, čekáš dítě nebo kojíš, je ti méně než 18, nebo řešíš poruchu příjmu potravy.</string>
     <string name="settings_waist_cm_format">Pas %1$.0f cm</string>
     <string name="settings_waist_in_format">Pas %1$.0f in</string>
     <string name="export_range_today">Dnes</string>
@@ -1438,8 +1438,8 @@
     <string name="export_range_month">Tento měsíc</string>
     <string name="export_range_all">Za celou dobu</string>
     <string name="export_range_custom">Vlastní</string>
-    <string name="vm_health_connect_needed_msg">Povol Fud AI číst Aktivní a Celkové kalorie v Health Connect a pak Spálenou energii znovu zapni.</string>
-    <string name="vm_not_enough_energy_msg">Fud AI potřebuje alespoň 3 nedávné dny energetických dat z Health Connect, než může použít naměřený výdej.</string>
+    <string name="vm_health_connect_needed_msg">Povol FlareTrack číst Aktivní a Celkové kalorie v Health Connect a pak Spálenou energii znovu zapni.</string>
+    <string name="vm_not_enough_energy_msg">FlareTrack potřebuje alespoň 3 nedávné dny energetických dat z Health Connect, než může použít naměřený výdej.</string>
     <string name="nutrient_short_sat_fat">Nasyc. tuky</string>
     <string name="nutrient_short_vit_a">Vit. A</string>
     <string name="nutrient_short_vit_c">Vit. C</string>
@@ -1522,7 +1522,7 @@
     <string name="home_menu_photo_scan">Foto a skenování</string>
     <string name="home_menu_describe_meal">Popsat jídlo</string>
     <string name="home_menu_reuse_meal">Znovu použít jídlo</string>
-    <string name="settings_health_profile_unsupported">Health Connect může u Fud AI ukazovat schválený přístup, ale Android nepovoluje Health Connect z pracovního profilu, Soukromého prostoru ani klonované aplikace. Nainstaluj a otevři Fud AI v hlavním profilu telefonu.</string>
+    <string name="settings_health_profile_unsupported">Health Connect může u FlareTrack ukazovat schválený přístup, ale Android nepovoluje Health Connect z pracovního profilu, Soukromého prostoru ani klonované aplikace. Nainstaluj a otevři FlareTrack v hlavním profilu telefonu.</string>
     <string name="settings_health_system_unavailable">Systémová služba Health Connect není dostupná. Vyžaduje Android 9 nebo novější; na novějším telefonu nainstaluj aktualizace Androidu a systému Google Play, restartuj a zkus to znovu.</string>
     <string name="settings_get_health_connect">Získat Health Connect</string>
     <string name="notif_summary_deficit">Snědeno %1$d kcal · spáleno %2$d · odhadovaný deficit %3$d kcal</string>
@@ -1578,7 +1578,7 @@
     <string name="ingredients_weight">Hmotnost</string>
     <string name="ingredients_footer">Změny ingrediencí automaticky aktualizují celkové kalorie a makra jídla.</string>
     <string name="recipe_servings_title">Porce v receptu</string>
-    <string name="recipe_servings_footer">Nastav to po přidání všech ingrediencí. Fud AI recept rozdělí, takže zapíšeš 1 porci, a Uložená jídla si tuto velikost porce ponechají.</string>
+    <string name="recipe_servings_footer">Nastav to po přidání všech ingrediencí. FlareTrack recept rozdělí, takže zapíšeš 1 porci, a Uložená jídla si tuto velikost porce ponechají.</string>
     <string name="cd_recipe_servings_fewer">Méně porcí</string>
     <string name="cd_recipe_servings_more">Více porcí</string>
     <string name="combine_action">Sloučit</string>
@@ -1588,7 +1588,7 @@
     <string name="progressive_meal_title">Postupné jídlo</string>
     <string name="progressive_meal_description">Fotka 1 → 2 → 3 sleduje každou ingredienci přidanou na stejný talíř. Viditelné rozdíly na kuchyňské váze se stanou hmotnostmi ingrediencí.</string>
     <string name="progressive_meal_info_title">Jak Postupné jídlo funguje</string>
-    <string name="progressive_meal_info_body">Použij, když každá fotka ukazuje stejný talíř po přidání další ingredience. Zachovej pořadí fotek a nech displej kuchyňské váhy viditelný. Fud AI použije rozdíl mezi po sobě jdoucími údaji váhy k odhadu každé nové ingredience. Nech vypnuté, pokud jsou fotky jen různé úhly stejného jídla.</string>
+    <string name="progressive_meal_info_body">Použij, když každá fotka ukazuje stejný talíř po přidání další ingredience. Zachovej pořadí fotek a nech displej kuchyňské váhy viditelný. FlareTrack použije rozdíl mezi po sobě jdoucími údaji váhy k odhadu každé nové ingredience. Nech vypnuté, pokud jsou fotky jen různé úhly stejného jídla.</string>
     <string name="settings_add_menu_title">Nabídka +</string>
     <string name="settings_add_menu_food_section">Nabídka přidání jídla</string>
     <string name="settings_add_menu_groups">Skupiny</string>
@@ -1607,7 +1607,7 @@
     <string name="settings_quick_actions">Rychlé akce</string>
     <string name="settings_app_icon_shortcuts">Zkratky ikony aplikace</string>
     <string name="settings_quick_action_number">Rychlá akce %1$d</string>
-    <string name="settings_quick_actions_footer">Podrž ikonu Fud AI a použij tyto zkratky. Každý slot přímo otevře vybranou akci.</string>
+    <string name="settings_quick_actions_footer">Podrž ikonu FlareTrack a použij tyto zkratky. Každý slot přímo otevře vybranou akci.</string>
     <string name="about_whisper_notices">Upozornění třetích stran pro Whisper Base</string>
     <string name="about_whisper_notices_load_error">Upozornění třetích stran pro Whisper Base se nepodařilo načíst.</string>
     <string name="import_water_entries">Záznamy vody</string>
@@ -1672,14 +1672,14 @@
     <string name="quick_action_recent">Nedávné</string>
     <string name="quick_action_manual">Ručně</string>
     <string name="coach_transcribing">Přepisuji…</string>
-    <string name="import_error_invalid_file">Toto není platný soubor JSON s deníkem jídel Fud AI.</string>
+    <string name="import_error_invalid_file">Toto není platný soubor JSON s deníkem jídel FlareTrack.</string>
     <string name="import_error_unsupported_format">Tento formát deníku jídel není podporovaný.</string>
     <string name="import_error_no_entries">Vybraný deník neobsahuje žádné záznamy jídla ani vody.</string>
     <string name="import_error_invalid_date">Deník obsahuje neplatné datum nebo čas: %1$s.</string>
     <string name="import_error_invalid_meal">Deník obsahuje neznámý typ jídla: %1$s.</string>
     <string name="import_error_invalid_water">Deník obsahuje neplatný záznam vody.</string>
     <string name="import_error_invalid_entry">Deník obsahuje neplatný záznam jídla: %1$s.</string>
-    <string name="body_measurements_intro" formatted="false">Volitelné. Fud AI z nich odvodí poměr pas/boky, pas/výška, tělesný tuk a konstituci a čte je při přepočtu cílů a v Kouči.</string>
+    <string name="body_measurements_intro" formatted="false">Volitelné. FlareTrack z nich odvodí poměr pas/boky, pas/výška, tělesný tuk a konstituci a čte je při přepočtu cílů a v Kouči.</string>
     <string name="barcode_fallback_name">Čárový kód %1$s</string>
     <string name="exercise_database_metadata">Metadata databáze</string>
     <string name="workout_all_exercises">Všechny cviky</string>
@@ -1729,7 +1729,7 @@
     <string name="workout_text_question_sets">Kolik sérií a opakování %1$s to bylo?</string>
     <string name="workout_rpe_scale_strength">Silová 1–10</string>
     <string name="settings_recalculate_failed_title">Přepočet se nezdařil</string>
-    <string name="settings_recalculate_failed_message">Fud AI se nespojila s tvým poskytovatelem AI, takže se tvé cíle nezměnily. Zkontroluj poskytovatele AI a klíč API v Nastavení a zkus to znovu.</string>
+    <string name="settings_recalculate_failed_message">FlareTrack se nespojila s tvým poskytovatelem AI, takže se tvé cíle nezměnily. Zkontroluj poskytovatele AI a klíč API v Nastavení a zkus to znovu.</string>
     <string name="calculation_open_source_link">Otevřít zdroj</string>
     <string name="about_version_unknown">Neznámá</string>
     <string name="about_update_build">build %1$d</string>
@@ -1795,12 +1795,12 @@
     <string name="voice_qwen_workspace_clear">Vymazat pracovní prostor</string>
     <string name="delete_food_count">Záznamy jídla: %1$d</string>
     <string name="delete_food_health_toggle">Odstranit i odpovídající data o výživě z Health Connect</string>
-    <string name="delete_food_local_warning">Záznamy z náhledu se smažou jen z Fud AI. Kopie v Health Connect zůstanou.</string>
-    <string name="delete_food_health_warning">Záznamy z náhledu se smažou a zároveň se odešle žádost o smazání odpovídajících dat o výživě zapsaných aplikací Fud AI do Health Connect.</string>
-    <string name="delete_food_health_failed">Záznamy jídla se z Fud AI smazaly, ale některé záznamy v Health Connect se nepodařilo odstranit.</string>
+    <string name="delete_food_local_warning">Záznamy z náhledu se smažou jen z FlareTrack. Kopie v Health Connect zůstanou.</string>
+    <string name="delete_food_health_warning">Záznamy z náhledu se smažou a zároveň se odešle žádost o smazání odpovídajících dat o výživě zapsaných aplikací FlareTrack do Health Connect.</string>
+    <string name="delete_food_health_failed">Záznamy jídla se z FlareTrack smazaly, ale některé záznamy v Health Connect se nepodařilo odstranit.</string>
     <string name="delete_food_failed">Mazání záznamů jídla se nepodařilo dokončit. Než to zkusíš znovu, zkontroluj deník.</string>
     <string name="settings_health_water_sync">Zapisovat vodu do Health Connect</string>
-    <string name="settings_health_water_sync_note">Ve výchozím stavu vypnuto. Zapisuje nové a změněné záznamy vody z Fud AI, včetně změn z importu deníku. Vypnutím se už sdílené záznamy neodstraní.</string>
+    <string name="settings_health_water_sync_note">Ve výchozím stavu vypnuto. Zapisuje nové a změněné záznamy vody z FlareTrack, včetně změn z importu deníku. Vypnutím se už sdílené záznamy neodstraní.</string>
     <string name="settings_health_water_import">Počítat vodu z jiných aplikací</string>
     <string name="settings_health_water_import_note">Přidává vodu, kterou jiné aplikace uloží do Health Connect, ode dne, kdy tuto možnost zapneš. Po vypnutí tu už přidaná voda zůstane.</string>
     <string name="failed_meal_draft_save">Uložit jako návrh</string>
@@ -1812,7 +1812,7 @@
     <string name="speech_provider_local_parakeet">Parakeet v3 (v zařízení)</string>
     <string name="speech_provider_local_qwen3_asr">Qwen3-ASR 0.6B (v zařízení)</string>
     <string name="analysis_stage_on_device">Zpracovávám ve tvém zařízení…</string>
-    <string name="cloud_backup_sign_in_unregistered">Google tuto verzi aplikace nerozpoznává a nepovolí jí zálohování na Disk. Pokud pochází z Google Play, kontaktuj prosím podporu Fud AI.</string>
+    <string name="cloud_backup_sign_in_unregistered">Google tuto verzi aplikace nerozpoznává a nepovolí jí zálohování na Disk. Pokud pochází z Google Play, kontaktuj prosím podporu FlareTrack.</string>
     <string name="about_sherpa_notices_load_error">Právní upozornění pro Sherpa-ONNX se nepodařilo načíst.</string>
     <string name="workout_day_push">Tlaky</string>
     <string name="workout_day_pull">Tahy</string>
@@ -1902,7 +1902,7 @@
     <string name="challenge_nutrition_now">%1$s z %2$s · %3$s z %4$s g bílkovin</string>
     <string name="challenge_workout_done">Hotovo</string>
     <string name="challenge_count_health_workouts">Počítat tréninky z Health Connect</string>
-    <string name="challenge_rule_workout">Trénink ve Fud AI, nebo i z Health Connect, pokud to zapneš.</string>
+    <string name="challenge_rule_workout">Trénink ve FlareTrack, nebo i z Health Connect, pokud to zapneš.</string>
     <string name="home_planned">Naplánováno</string>
     <string name="home_planned_hint">Naplánované jídlo se započítá, až tento den nastane.</string>
     <string name="onboarding_target_below_healthy_weight">Tato cílová váha je pod zdravým rozmezím pro tvou výšku. Nejdřív se poraď s lékařem.</string>

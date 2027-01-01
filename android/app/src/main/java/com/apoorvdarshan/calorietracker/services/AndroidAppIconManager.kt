@@ -9,6 +9,7 @@ import com.apoorvdarshan.calorietracker.ui.theme.AppThemeColor
 
 object AndroidAppIconManager {
     private const val TAG = "AndroidAppIconManager"
+    /** The Kotlin namespace the launcher alias classes live in, not the application id (see build.gradle.kts). */
     private const val COMPONENT_NAMESPACE = "com.apoorvdarshan.calorietracker"
 
     private val launcherActivities = mapOf(

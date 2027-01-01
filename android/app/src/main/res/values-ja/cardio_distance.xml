@@ -27,5 +27,5 @@
     <string name="cardio_chart_note">1本の棒が1週間です。記録したワークアウトと読み込んだワークアウトの両方を数えます。両方にあるものは1回だけ数えます。</string>
     <string name="cardio_pace_note">線が高いほど速いペースです。</string>
     <string name="cardio_health_access">ワークアウトの距離</string>
-    <string name="cardio_health_access_help">他のアプリのワークアウトの距離と、ペースまたは速度を表示します。Fud AIは読み取るだけです。</string>
+    <string name="cardio_health_access_help">他のアプリのワークアウトの距離と、ペースまたは速度を表示します。FlareTrackは読み取るだけです。</string>
 </resources>

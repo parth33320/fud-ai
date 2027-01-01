@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Next</string>
     <string name="challenge_join_action">Join challenge</string>
     <string name="challenge_pending_delete_title">Deletion waiting for a connection</string>
-    <string name="challenge_pending_delete_message">Your challenge profile is hidden on this device. Fud AI will retry deleting its remote profile and weekly scores when you are online.</string>
+    <string name="challenge_pending_delete_message">Your challenge profile is hidden on this device. FlareTrack will retry deleting its remote profile and weekly scores when you are online.</string>
     <string name="challenge_retry_deletion">Retry deletion</string>
     <string name="challenge_category_overall">Overall</string>
     <string name="challenge_rank_format">#%1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Use 1–30 letters, numbers, periods, or underscores; no consecutive or final period.</string>
     <string name="challenge_rules_consent">I accept the Community Rules and will use a respectful, non-impersonating profile.</string>
     <string name="challenge_read_community_rules">Read Community Rules</string>
-    <string name="challenge_age_consent">I confirm that I am 18 or older. Fud AI does not access or upload my date of birth.</string>
+    <string name="challenge_age_consent">I confirm that I am 18 or older. FlareTrack does not access or upload my date of birth.</string>
     <string name="challenge_leave_title">Leave the challenge?</string>
     <string name="challenge_leave_message">This deletes your remote challenge profile and all weekly scores. Your private food, weight, workout, and Health Connect data remain on your device.</string>
     <string name="challenge_leave_confirm">Leave &amp; delete</string>

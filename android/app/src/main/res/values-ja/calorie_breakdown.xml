@@ -31,7 +31,7 @@
     <string name="calorie_breakdown_source_measured">%1$sで計測</string>
     <string name="calorie_breakdown_source_resting_profile">プロフィールから算出した1日分</string>
     <string name="calorie_breakdown_workouts">記録した運動</string>
-    <string name="calorie_breakdown_source_workouts">Fud AIによる推定</string>
+    <string name="calorie_breakdown_source_workouts">FlareTrackによる推定</string>
     <string name="calorie_breakdown_not_measured">この日の計測エネルギーはありません。</string>
     <string name="calorie_breakdown_home_note">ホームでは、食べた分を1日分の維持カロリーと比べています。</string>
     <string name="calorie_breakdown_estimates">消費カロリーは推定値で、大きくずれることがあります。</string>

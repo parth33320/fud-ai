@@ -1,11 +1,11 @@
 <resources>
     <!-- Settings › Health &amp; Data › Bluetooth Scale. Shares its words with the iOS app's BluetoothScale.xcstrings. -->
     <string name="bluetooth_scale_title">Bluetooth Scale</string>
-    <string name="bluetooth_scale_summary">Step on your scale while Fud AI is open and your weight is logged for you, with body fat where your scale measures it.</string>
+    <string name="bluetooth_scale_summary">Step on your scale while FlareTrack is open and your weight is logged for you, with body fat where your scale measures it.</string>
     <!-- Beside Bluetooth Scale in Settings when no scale has been chosen yet, and the button that goes there. -->
     <string name="bluetooth_scale_set_up">Set Up</string>
     <string name="bluetooth_scale_enable">Log Weight From My Scale</string>
-    <string name="bluetooth_scale_enable_footer">Works while Fud AI is open. Fud AI only listens to your scale and never changes its settings.</string>
+    <string name="bluetooth_scale_enable_footer">Works while FlareTrack is open. FlareTrack only listens to your scale and never changes its settings.</string>
     <string name="bluetooth_scale_my_scale">My Scale</string>
     <string name="bluetooth_scale_find">Find My Scale</string>
     <string name="bluetooth_scale_searching">Looking for scales…</string>
@@ -24,7 +24,7 @@
     <string name="bluetooth_scale_copied">Copied</string>
     <string name="bluetooth_scale_details_footer">Search while standing on your scale, then copy the details and send them to us so we can add it. They include the names of Bluetooth devices near you.</string>
     <string name="bluetooth_scale_problem_off">Bluetooth is off. Turn it on to read your scale.</string>
-    <string name="bluetooth_scale_problem_unauthorized">Fud AI needs Bluetooth access to read your scale.</string>
+    <string name="bluetooth_scale_problem_unauthorized">FlareTrack needs Bluetooth access to read your scale.</string>
     <string name="bluetooth_scale_problem_unsupported">Bluetooth scales can\'t be used on this device.</string>
     <!-- Beside Log Weight in Progress, and the title of the weigh-in it opens. -->
     <string name="bluetooth_scale_from_scale">From Scale</string>
@@ -36,7 +36,7 @@
     <!-- The one-time introduction. %1$s is the way there: Settings › Health &amp; Data › Bluetooth Scale. -->
     <string name="bluetooth_scale_intro_path">To turn it on, go to %1$s and choose your scale.</string>
     <!-- Android 11 and older only: a Bluetooth search needs Location there. -->
-    <string name="bluetooth_scale_problem_location_permission">This version of Android needs the Location permission to find Bluetooth devices. Fud AI doesn\'t use your location.</string>
+    <string name="bluetooth_scale_problem_location_permission">This version of Android needs the Location permission to find Bluetooth devices. FlareTrack doesn\'t use your location.</string>
     <string name="bluetooth_scale_problem_location_off">Location is off. This version of Android needs it on to find Bluetooth devices.</string>
     <string name="bluetooth_scale_body_fat_note">Body fat is estimated from what the scale measures, where it sends that, and can differ from the scale\'s own app.</string>
     <string name="bluetooth_scale_logged_with_body_fat">Logged %1$s and %2$s body fat from your scale</string>

@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Berikutnya</string>
     <string name="challenge_join_action">Ikuti tantangan</string>
     <string name="challenge_pending_delete_title">Penghapusan menunggu koneksi</string>
-    <string name="challenge_pending_delete_message">Profil tantanganmu disembunyikan di perangkat ini. Fud AI akan mencoba lagi menghapus profil dan skor mingguannya di server saat kamu online.</string>
+    <string name="challenge_pending_delete_message">Profil tantanganmu disembunyikan di perangkat ini. FlareTrack akan mencoba lagi menghapus profil dan skor mingguannya di server saat kamu online.</string>
     <string name="challenge_retry_deletion">Coba hapus lagi</string>
     <string name="challenge_category_overall">Keseluruhan</string>
     <string name="challenge_rank_format">#%1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Gunakan 1–30 huruf, angka, titik, atau garis bawah; tanpa titik berurutan atau titik di akhir.</string>
     <string name="challenge_rules_consent">Saya menyetujui Aturan Komunitas dan akan memakai profil yang sopan dan tidak meniru orang lain.</string>
     <string name="challenge_read_community_rules">Baca Aturan Komunitas</string>
-    <string name="challenge_age_consent">Saya menyatakan bahwa saya berusia 18 tahun atau lebih. Fud AI tidak mengakses atau mengunggah tanggal lahir saya.</string>
+    <string name="challenge_age_consent">Saya menyatakan bahwa saya berusia 18 tahun atau lebih. FlareTrack tidak mengakses atau mengunggah tanggal lahir saya.</string>
     <string name="challenge_leave_title">Keluar dari tantangan?</string>
     <string name="challenge_leave_message">Ini menghapus profil tantanganmu di server dan semua skor mingguan. Data pribadi makanan, berat badan, latihan, dan Health Connect tetap ada di perangkatmu.</string>
     <string name="challenge_leave_confirm">Keluar &amp; hapus</string>

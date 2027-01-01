@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- In-app FlareTrack logo (onboarding, About, notifications): the launcher mark on a rounded charcoal tile. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp" android:height="512dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M24,0h60a24,24 0 0 1 24,24v60a24,24 0 0 1 -24,24h-60a24,24 0 0 1 -24,-24v-60a24,24 0 0 1 24,-24z"
+        android:fillColor="#121212" />
+    <path android:pathData="M19,54 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0" android:fillColor="#00000000"
+        android:strokeColor="#FFB454" android:strokeWidth="6.5" />
+    <path android:pathData="M27,55 L41,55 L48,40 L58,71 L64,49 L69,55 L81,55" android:fillColor="#00000000"
+        android:strokeColor="#FFB454" android:strokeWidth="6.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

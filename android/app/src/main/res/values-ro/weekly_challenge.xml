@@ -12,7 +12,7 @@
     <string name="challenge_page_next">Înainte</string>
     <string name="challenge_join_action">Participă la provocare</string>
     <string name="challenge_pending_delete_title">Ștergerea așteaptă conexiunea</string>
-    <string name="challenge_pending_delete_message">Profilul provocării este ascuns pe acest dispozitiv. Fud AI va încerca din nou să șteargă profilul la distanță și scorurile săptămânale când ești online.</string>
+    <string name="challenge_pending_delete_message">Profilul provocării este ascuns pe acest dispozitiv. FlareTrack va încerca din nou să șteargă profilul la distanță și scorurile săptămânale când ești online.</string>
     <string name="challenge_retry_deletion">Reîncearcă ștergerea</string>
     <string name="challenge_category_overall">General</string>
     <string name="challenge_rank_format">Nr. %1$d</string>
@@ -43,7 +43,7 @@
     <string name="challenge_instagram_handle_error">Folosește 1–30 de litere, cifre, puncte sau linii de subliniere; fără puncte consecutive sau finale.</string>
     <string name="challenge_rules_consent">Accept Regulile comunității și voi folosi un profil respectuos, fără uzurparea identității.</string>
     <string name="challenge_read_community_rules">Citește Regulile comunității</string>
-    <string name="challenge_age_consent">Confirm că am cel puțin 18 ani. Fud AI nu accesează și nu încarcă data mea de naștere.</string>
+    <string name="challenge_age_consent">Confirm că am cel puțin 18 ani. FlareTrack nu accesează și nu încarcă data mea de naștere.</string>
     <string name="challenge_leave_title">Ieși din provocare?</string>
     <string name="challenge_leave_message">Aceasta șterge profilul la distanță al provocării și toate scorurile săptămânale. Datele private despre alimente, greutate, antrenamente și Health Connect rămân pe dispozitiv.</string>
     <string name="challenge_leave_confirm">Ieși și șterge</string>

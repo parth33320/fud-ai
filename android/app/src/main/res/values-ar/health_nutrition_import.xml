@@ -15,7 +15,7 @@
     <string name="health_import_empty">لم يُعثر على سجلات تغذية جديدة من تطبيقات أخرى في هذا النطاق. تأكد من أن تطبيق المصدر قد شارك بيانات التغذية مع Health Connect. يتم تخطي السجلات المستوردة سابقًا، بما فيها التي حُذفت من يومياتك.</string>
     <string name="health_import_count">%1$d سجلات جديدة · %2$d سعرة</string>
     <string name="health_import_unnamed">وجبة مستوردة</string>
-    <string name="health_import_local_only">هذه نسخ محلية. تبقى التعديلات وعمليات الحذف في Fud AI. تكرار الاستيراد يتخطى السجلات المستوردة سابقًا ولا يحدّثها.</string>
+    <string name="health_import_local_only">هذه نسخ محلية. تبقى التعديلات وعمليات الحذف في FlareTrack. تكرار الاستيراد يتخطى السجلات المستوردة سابقًا ولا يحدّثها.</string>
     <string name="health_import_done">تم استيراد %1$d سجلات إلى يومياتك.</string>
     <string name="health_import_close">إغلاق</string>
     <string name="health_import_range_summary">التواريخ المطلوبة: من %1$s إلى %2$s ضمنًا. تاريخ الجهاز: %3$s. المنطقة الزمنية: %4$s.</string>

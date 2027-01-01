@@ -12,7 +12,7 @@
     <string name="challenge_group_name">Numele grupului</string>
     <string name="challenge_group_code">Cod de invitație</string>
     <string name="challenge_group_invite">Invită</string>
-    <string name="challenge_group_invite_text">Intră în grupul meu „%1$s” din Fud AI:\n%2$s\n\nSau introdu acest cod: %3$s</string>
+    <string name="challenge_group_invite_text">Intră în grupul meu „%1$s” din FlareTrack:\n%2$s\n\nSau introdu acest cod: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="one">%1$d membru</item>
         <item quantity="few">%1$d membri</item>

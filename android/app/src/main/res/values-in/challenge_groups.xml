@@ -12,7 +12,7 @@
     <string name="challenge_group_name">Nama Grup</string>
     <string name="challenge_group_code">Kode undangan</string>
     <string name="challenge_group_invite">Undang</string>
-    <string name="challenge_group_invite_text">Gabung ke grupku “%1$s” di Fud AI:\n%2$s\n\nAtau masukkan kode ini: %3$s</string>
+    <string name="challenge_group_invite_text">Gabung ke grupku “%1$s” di FlareTrack:\n%2$s\n\nAtau masukkan kode ini: %3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="other">%1$d anggota</item>
     </plurals>

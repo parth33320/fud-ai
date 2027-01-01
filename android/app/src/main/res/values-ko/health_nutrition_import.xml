@@ -15,7 +15,7 @@
     <string name="health_import_empty">이 범위에서 다른 앱의 새 영양 기록을 찾지 못했습니다. 원본 앱이 Health Connect와 영양 정보를 공유했는지 확인하세요. 이전에 가져온 기록은 일기에서 삭제한 기록을 포함해 건너뜁니다.</string>
     <string name="health_import_count">새 기록 %1$d개 · %2$dkcal</string>
     <string name="health_import_unnamed">가져온 식사</string>
-    <string name="health_import_local_only">이것은 로컬 사본입니다. 편집과 삭제는 Fud AI 안에만 적용됩니다. 가져오기를 반복하면 이전에 가져온 기록은 건너뛰며 업데이트하지 않습니다.</string>
+    <string name="health_import_local_only">이것은 로컬 사본입니다. 편집과 삭제는 FlareTrack 안에만 적용됩니다. 가져오기를 반복하면 이전에 가져온 기록은 건너뛰며 업데이트하지 않습니다.</string>
     <string name="health_import_done">일기에 기록 %1$d개를 가져왔습니다.</string>
     <string name="health_import_close">닫기</string>
     <string name="health_import_range_summary">요청한 날짜: %1$s~%2$s(양일 포함). 기기 날짜: %3$s. 시간대: %4$s.</string>

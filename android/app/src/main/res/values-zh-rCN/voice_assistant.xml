@@ -2,10 +2,10 @@
 <!-- Voice assistant: the orb, its overlay and cards, Settings → Voice Assistant,
      and the Quick Settings tile, launcher shortcut and widget. -->
 <resources>
-    <string name="voice_talk_to_fud_ai">与 Fud AI 对话</string>
+    <string name="voice_talk_to_fud_ai">与 FlareTrack 对话</string>
     <string name="voice_shortcut_short">对话</string>
     <string name="voice_shortcut_disabled">此快捷方式不可用。</string>
-    <string name="voice_widget_description">打开 Fud AI 并开始与助手语音对话。</string>
+    <string name="voice_widget_description">打开 FlareTrack 并开始与助手语音对话。</string>
 
     <!-- Providers -->
     <string name="voice_provider_automatic">自动</string>
@@ -72,7 +72,7 @@
 
     <!-- Notices -->
     <string name="voice_action_try_again">重试</string>
-    <string name="voice_action_talk_again">与 Fud AI 对话</string>
+    <string name="voice_action_talk_again">与 FlareTrack 对话</string>
     <string name="voice_action_see_plans">查看 Plus 和 Pro 方案</string>
     <string name="voice_action_buy_credits">购买点数</string>
     <string name="voice_action_add_key">添加 API 密钥</string>
@@ -80,23 +80,23 @@
     <string name="voice_action_voice_settings">语音助手</string>
     <string name="voice_action_open_settings">打开设置</string>
     <string name="voice_notice_setup_title">语音助手</string>
-    <string name="voice_notice_setup_body">开口即可记录餐食、扫描食物和条形码，并询问你的进展。语音助手需要 Fud AI Plus 或 Pro 订阅，或你自己的 Gemini、OpenAI、xAI 或 Qwen API 密钥。</string>
+    <string name="voice_notice_setup_body">开口即可记录餐食、扫描食物和条形码，并询问你的进展。语音助手需要 FlareTrack Plus 或 Pro 订阅，或你自己的 Gemini、OpenAI、xAI 或 Qwen API 密钥。</string>
     <string name="voice_notice_missing_key_title">添加你的 %1$s 密钥</string>
     <string name="voice_notice_missing_key_body">语音助手已设为 %1$s，需要你的 API 密钥。请在“AI 模型”中添加，或在语音助手设置中选择其他提供商。</string>
-    <string name="voice_notice_subscription_title">Fud AI 语音需要 Plus 或 Pro 订阅</string>
-    <string name="voice_notice_subscription_body">Fud AI 托管语音包含在 Plus（每月 20 分钟）和 Pro（每月 100 分钟）中。你也可以使用自己的 Gemini、OpenAI、xAI 或 Qwen 密钥。</string>
+    <string name="voice_notice_subscription_title">FlareTrack 语音需要 Plus 或 Pro 订阅</string>
+    <string name="voice_notice_subscription_body">FlareTrack 托管语音包含在 Plus（每月 20 分钟）和 Pro（每月 100 分钟）中。你也可以使用自己的 Gemini、OpenAI、xAI 或 Qwen 密钥。</string>
     <string name="voice_notice_minutes_title">语音时长已用完</string>
     <string name="voice_notice_minutes_body">本月订阅方案的语音时长已用完。购买点数即可继续对话（每分钟 4 点），或使用你自己的 Gemini、OpenAI、xAI 或 Qwen 密钥。</string>
     <string name="voice_notice_limit_title">已达到对话时限</string>
     <string name="voice_notice_limit_body">本次对话已达到 15 分钟上限。开始新的对话即可继续。</string>
     <string name="voice_notice_mic_title">需要麦克风权限</string>
-    <string name="voice_notice_mic_body">请在系统设置中允许 Fud AI 使用麦克风，以便与助手对话。</string>
+    <string name="voice_notice_mic_body">请在系统设置中允许 FlareTrack 使用麦克风，以便与助手对话。</string>
     <string name="voice_notice_mic_busy_title">麦克风不可用。</string>
     <string name="voice_notice_mic_busy_body">其他应用可能正在使用麦克风。请关闭该应用后重试。</string>
     <string name="voice_notice_key_rejected_title">%1$s 拒绝了该密钥</string>
     <string name="voice_notice_key_rejected_body">请在“AI 模型”中检查你的 %1$s API 密钥、计费状态以及实时语音模型的访问权限。</string>
     <string name="voice_notice_unauthorized_title">无法验证你的套餐</string>
-    <string name="voice_notice_unauthorized_body">Fud AI 无法验证你的订阅。请在“设置 → AI 接入”中尝试“恢复购买”。</string>
+    <string name="voice_notice_unauthorized_body">FlareTrack 无法验证你的订阅。请在“设置 → AI 接入”中尝试“恢复购买”。</string>
     <string name="voice_notice_busy_title">请求过多</string>
     <string name="voice_notice_busy_body">当前语音会话过多。请一分钟后再试。</string>
     <string name="voice_notice_unavailable_title">语音暂时不可用。请稍后再试。</string>
@@ -117,11 +117,11 @@
     <string name="voice_settings_using">正在使用 %1$s</string>
     <string name="voice_settings_add_key">在“AI 模型”中添加你的 %1$s 密钥</string>
     <string name="voice_settings_key_missing">未保存 %1$s API 密钥</string>
-    <string name="voice_settings_needs_plan">Fud AI 语音需要 Plus 或 Pro 订阅</string>
+    <string name="voice_settings_needs_plan">FlareTrack 语音需要 Plus 或 Pro 订阅</string>
     <string name="voice_settings_needs_setup">订阅 Plus 或 Pro，或添加 Gemini、OpenAI、xAI 或 Qwen API 密钥</string>
-    <string name="voice_settings_automatic_footer">“自动”会在 AI 模型中所选的提供商为 Gemini、OpenAI、xAI 或 Qwen 且已保存密钥时使用它；否则使用 Plus 或 Pro 订阅的 Fud AI。自己的密钥即保存在 AI 模型中的密钥。</string>
+    <string name="voice_settings_automatic_footer">“自动”会在 AI 模型中所选的提供商为 Gemini、OpenAI、xAI 或 Qwen 且已保存密钥时使用它；否则使用 Plus 或 Pro 订阅的 FlareTrack。自己的密钥即保存在 AI 模型中的密钥。</string>
     <string name="voice_settings_auto_capture">自动拍照</string>
-    <string name="voice_settings_auto_capture_footer">相机打开时，助手一看到食物就会拍照。Gemini、Qwen 和 Fud AI 会持续看到相机画面；OpenAI 在你每次说话时看到；xAI 和 GPT-Live 看不到。</string>
+    <string name="voice_settings_auto_capture_footer">相机打开时，助手一看到食物就会拍照。Gemini、Qwen 和 FlareTrack 会持续看到相机画面；OpenAI 在你每次说话时看到；xAI 和 GPT-Live 看不到。</string>
     <string name="voice_settings_confirm_saves">保存前确认</string>
     <string name="voice_settings_confirm_saves_footer">显示卡片以确认每次记录或更改。关闭后，更改会立即保存，并可在 8 秒内撤销。</string>
     <string name="voice_settings_save_to_coach">将对话保存到教练</string>
@@ -130,17 +130,17 @@
     <string name="voice_settings_minutes_with_credits">%1$s + 积分可用 %2$s</string>
     <string name="voice_settings_minutes_footer">Plus 每月包含 20 分钟，Pro 每月包含 100 分钟（UTC）。超出后，语音将使用点数：每 15 秒 1 点。</string>
     <string name="voice_settings_open_title">更快打开</string>
-    <string name="voice_settings_open_body">点击首页的光球，将“与 Fud AI 对话”磁贴添加到快捷设置，长按应用图标并选择“与 Fud AI 对话”，或将小组件添加到主屏幕。每种方式都会立即开始聆听。</string>
+    <string name="voice_settings_open_body">点击首页的光球，将“与 FlareTrack 对话”磁贴添加到快捷设置，长按应用图标并选择“与 FlareTrack 对话”，或将小组件添加到主屏幕。每种方式都会立即开始聆听。</string>
     <string name="voice_settings_add_tile">添加快捷设置磁贴</string>
     <string name="voice_settings_add_widget">添加主屏幕小组件</string>
-    <string name="voice_settings_privacy_footer">你的语音、字幕、助手看到的相机画面及操作结果会发送给你使用的提供商（Fud AI Plus/Pro 使用 Google）。Fud AI 的服务器保留用量计数和计费凭证，不保存对话内容。</string>
+    <string name="voice_settings_privacy_footer">你的语音、字幕、助手看到的相机画面及操作结果会发送给你使用的提供商（FlareTrack Plus/Pro 使用 Google）。FlareTrack 的服务器保留用量计数和计费凭证，不保存对话内容。</string>
 
     <!-- Voice preview -->
     <string name="voice_preview_start">试听声音</string>
     <string name="voice_preview_stop">停止试听</string>
     <string name="voice_preview_preparing">正在准备试听…</string>
-    <string name="voice_preview_sample">你好，我是你的 Fud AI 助手。这就是我的声音。</string>
+    <string name="voice_preview_sample">你好，我是你的 FlareTrack 助手。这就是我的声音。</string>
     <string name="voice_preview_failed">无法播放此声音示例，请重试。</string>
     <string name="voice_preview_busy">试听声音前，请先结束当前的语音对话。</string>
-    <string name="voice_preview_usage">播放一段简短的示例，不使用麦克风。会消耗 API 额度或 Fud AI 语音分钟数。</string>
+    <string name="voice_preview_usage">播放一段简短的示例，不使用麦克风。会消耗 API 额度或 FlareTrack 语音分钟数。</string>
 </resources>

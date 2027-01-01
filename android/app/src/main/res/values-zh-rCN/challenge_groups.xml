@@ -12,7 +12,7 @@
     <string name="challenge_group_name">群组名称</string>
     <string name="challenge_group_code">邀请码</string>
     <string name="challenge_group_invite">邀请</string>
-    <string name="challenge_group_invite_text">加入我在 Fud AI 的群组“%1$s”：\n%2$s\n\n或输入此邀请码：%3$s</string>
+    <string name="challenge_group_invite_text">加入我在 FlareTrack 的群组“%1$s”：\n%2$s\n\n或输入此邀请码：%3$s</string>
     <plurals name="challenge_group_members">
         <item quantity="other">%1$d 位成员</item>
     </plurals>
