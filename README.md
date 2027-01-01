@@ -25,10 +25,67 @@
 </p>
 
 <p align="center">
-  <a href="#what-you-can-do">What you can do</a> · <a href="#on-every-screen">Get it</a> · <a href="#new-in-this-version">What’s new</a> · <a href="#everything-it-does">Everything it does</a> · <a href="#bring-your-own-ai">Your own AI</a> · <a href="#privacy">Privacy</a> · <a href="#questions">Questions</a> · <a href="#build-it-yourself">Build it</a>
+  <a href="#autoimmune-flare--nutrition-tracking-nourish-edition">Autoimmune (NOURISH)</a> · <a href="#what-you-can-do">What you can do</a> · <a href="#on-every-screen">Get it</a> · <a href="#new-in-this-version">What’s new</a> · <a href="#everything-it-does">Everything it does</a> · <a href="#bring-your-own-ai">Your own AI</a> · <a href="#privacy">Privacy</a> · <a href="#questions">Questions</a> · <a href="#build-it-yourself">Build it</a>
 </p>
 
 ---
+
+> [!NOTE]
+> **This is a fork.** [`parth33320/fud-ai`](https://github.com/parth33320/fud-ai) adds autoimmune flare tracking to [Fud AI](https://github.com/apoorvdarshan/fud-ai) by Apoorv Darshan, which is MIT licensed. Everything below this section describes the upstream app, which this fork keeps intact. See [License and credits](#license-and-credits).
+
+## Autoimmune Flare & Nutrition Tracking (NOURISH Edition)
+
+Fud AI's meal logging, plus tools to see which foods come before your flares and to bring clear numbers to your clinician. It lives in the **Flare** tab, with Early Flare Watch and Trigger Radar cards on Home.
+
+> [!IMPORTANT]
+> For self-tracking and discussion with your clinician. It is not a medical device and does not diagnose, treat or predict disease. Patterns in one person's data are not proof of cause. Talk to your clinician before changing your diet or treatment.
+
+**Supported conditions (7):** Rheumatoid Arthritis, Systemic Lupus (SLE), Crohn's / Ulcerative Colitis, Sjogren's Syndrome, Systemic Sclerosis, Myasthenia Gravis, Hashimoto's Thyroiditis. The chosen condition is shown on the Clinician Brief; RAPID3 and PROMIS-29 are the shared measures across all of them.
+
+**Dietary trigger flags (8):** Nightshades, Gluten, Dairy, Added sugar, Seed oils, Emulsifiers, High FODMAP, Alcohol. The AI tags each photo, voice or text meal, and you can switch any flag on or off by hand.
+
+**Clinical and daily tracking**
+- **Daily check-in:** joint pain, fatigue and gut symptoms (0–10), optional CRP (mg/L) and ESR (mm/hr), and a spoken check-in ("pain 6, fatigue 7, gut 2"). Joint pain of 6 or more marks a flare day.
+- **RAPID3:** ten function items (0–3, divided by 3), pain and patient global (0–10 each), for a 0–30 score. 12 or more is a flare; bands are Remission ≤ 3, Low ≤ 6, Moderate ≤ 12, High > 12.
+- **PROMIS-29:** 7 domains of 4 items plus 0–10 pain intensity. A worsening of 5.0 T-score points or more is flagged. T-scores are a linear approximation (mean 50, SD 10), not the licensed HealthMeasures lookup tables, so use them for trends only.
+
+**Early Flare Watch and biometrics**
+- Overnight HRV, resting heart rate and sleep from Health Connect on Android (HRV as RMSSD) or Apple Health on iOS (HRV as SDNN, which Apple Health records instead).
+- Baseline: the median of the 7 days before today (today left out), needing at least 3 days.
+- Prodrome: HRV more than 15% below baseline **and** resting heart rate more than 5 bpm above it shows the Early Flare Watch card on Home.
+- Confounders: sleep under 5.5 hours, or HRV more than 20% below baseline with no trigger meal in the 72 hours before.
+
+**Trigger Radar and the 14-day elimination test**
+- Counts each trigger eaten 24 to 72 hours before flare days versus calm days.
+- A flare day that sleep or stress may explain counts 0.6 (a 40% discount) and is labelled *Confounder Adjusted*.
+- Confidence (0–100%) is the excess exposure on flare days, scaled by how many flare days support it: 60% or more is *Likely trigger*, 25% or more *Possible*, lower is *Cleared: safe*, and fewer than 3 exposed days is *Not enough data*. A risk ratio is shown alongside.
+- **Patient View:** ranked cards, a 72-hour lag timeline and the confounded days. **Researcher View:** the de-identified N-of-1 table and CRP/ESR on flare vs. calm days.
+- **14-day elimination test:** start one for the top suspect, with a day-by-day countdown.
+
+**Interoperability and clinical exports**
+- De-identified **HL7 FHIR R4 Bundle** (JSON): RAPID3 `LOINC 90028-2`, PROMIS-29 `75418-4`, CRP `1988-5` (mg/L), ESR `4537-7` (mm/h), with the patient as `Patient/deidentified`. (`71969-0` is deliberately not used for RAPID3: it is the PROMIS-10 Global Mental Health T-score.)
+- One-page **Clinician Brief PDF:** condition, period, top suspected triggers, confounder notes, latest RAPID3, PROMIS-29, CRP and ESR, and the disclaimer.
+
+**Accessibility and lean defaults**
+- **Flare Mode:** a low-glare, high-contrast theme (WCAG AAA): near-black `#0A0A0A` / `#181818`, warm off-white text and a warm amber `#FFB454` accent everywhere, with larger touch targets and one-tap voice check-in.
+- **Lean 5-tab bar:** Home, Flare, Progress, Coach, Settings. Workouts is hidden by default and can be turned back on in Settings › Tab Bar.
+- **Privacy-first defaults:** launch pop-ups and promotions (Wrapped, follow and review prompts, what's new, the welcome video), the floating mascot, Weight Study and the Connect to ChatGPT / Computer and Support rows are off or hidden by default. Settings › *Announcements on launch* and *Show baseline extras* bring them back; no upstream code is removed.
+- **30-day demo:** Settings › Data Management › *Load 30-Day Synthetic Patient Cohort* loads a planted example ending today (Nightshades as the trigger, Dairy and Gluten safe, two sleep-confounded flares). *Reset Demo Data* removes only the demo entries.
+
+**Platform status and testing**
+
+| | Android | iOS |
+|---|---|---|
+| Features above | All | All engines and screens; the Settings declutter switches (*Show baseline extras*) are Android only |
+| Unit tests | Pass (`testDebugUnitTest`; the failures that already exist upstream are listed in the testing policy) | Written to the same test vectors (RAPID3, PROMIS-29, baseline, attribution, trigger flags); not yet run: the `xcode-27` runner has not picked up a job yet |
+| UI tests | `AutoimmuneEndToEndTest`: 13 tests pass on an emulator | Not yet run |
+
+How to test: [Manual end-to-end checklist](docs/MANUAL_E2E_TESTING.md) · [Testing policy](.kiro/steering/testing-policy.md)
+
+No NIH, HHS or OADR logos are used, and no endorsement is implied.
+
+---
+
 
 <p align="center">Most calorie apps make you search a list. This one listens.</p>
 
@@ -564,4 +621,4 @@ Its Dun & Bradstreet D-U-N-S Number is **311099925**, issued on **28 October 202
 
 ## License and credits
 
-MIT License. See [LICENSE](LICENSE). Exercise data, muscle glyphs, food photos and barcode nutrition data come from open projects: [ASSET_CREDITS.md](ASSET_CREDITS.md).
+MIT License. See [LICENSE](LICENSE). Fud AI is by [Apoorv Darshan](https://github.com/apoorvdarshan/fud-ai); this fork's autoimmune features are released under the same MIT license. Exercise data, muscle glyphs, food photos and barcode nutrition data come from open projects: [ASSET_CREDITS.md](ASSET_CREDITS.md).
